@@ -1,0 +1,30 @@
+## Sección 1 - Generalidades del Proyecto
+### 1.1 Descripción del problema y solución software
+### 1.2 Personas y roles del proyecto
+### 1.3 Público objetivo y contexto
+### 1.4 Descripción del proceso de interacción
+### 1.5 Glosario de términos
+
+## Sección 2 - Determinación de Necesidades
+### 2.1 Requisitos funcionales
+### 2.2 Exploración de antecedentes
+## Sección 3 - User Story Mapping y Backlog del Producto
+### 3.1 Story mapping
+### 3.2 Backlog
+### 3.2 Sprint 1 planning
+
+
+## Sección 4 - Diseño de la Arquitectura
+### 4.1 Alcance
+### 4.2 Dimensiones del sistema y requisitos no funcionales
+### 4.3 Modelado del dominio
+### 4.4 Descripción de los componentes
+### 4.5 Diagrama de componentes del sistema
+
+## Sección 5 - Diseño de Interfaces 
+### 5.1 Prototipo
+### 5.2 Prueba de prototipo
+
+## Sección 6 - Acuerdos con el Cliente y Evidencias de Reuniones
+### 6.1 Acuerdos
+### 6.2 Evidencias
