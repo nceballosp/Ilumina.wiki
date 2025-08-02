@@ -1,8 +1,19 @@
 ## Sección 1 - Generalidades del Proyecto
 ### 1.1 Descripción del problema y solución software
+
 ### 1.2 Personas y roles del proyecto
+| Integrantes               | Correo                  | Rol                |
+|---------------------------|-------------------------|--------------------|
+| Natalia Ceballos Posada   | nceballosp@eafit.edu.co | Scrum Master       |
+| Eduardo Piñeros Manjarres | eapinerosm@eafit.edu.co | Programador/Tester |
+| Juan José Vásquez Gomez   | jjvasquezg@eafit.edu.co | Programador/Tester |
+| Sara Zuluaga Trujillo     | szuluagat@eafit.edu.co  | UX/Front           |
+| Santiago Álvarez Peña     | salvarezp4@eafit.edu.co | Arquitecto/Diseño  |
+
 ### 1.3 Público objetivo y contexto
+
 ### 1.4 Descripción del proceso de interacción
+
 ### 1.5 Glosario de términos
 
 ## Sección 2 - Determinación de Necesidades
