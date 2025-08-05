@@ -34,7 +34,7 @@
 
 ## Sección 5 - Diseño de Interfaces 
 ### 5.1 Prototipo
-### Logo y nombre>
+### Logo y nombre
 https://www.canva.com/design/DAGu2FOY7DM/OHtnooax-L7Em6fQIuCk4A/view?utm_content=DAGu2FOY7DM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf3754685a1
 
 ### Mockup incial interface
