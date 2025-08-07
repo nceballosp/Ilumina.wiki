@@ -38,10 +38,24 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 ## Sección 5 - Diseño de Interfaces 
 ### 5.1 Prototipo
 ### Logo y nombre
-![Ilumina Logo](https://github.com/user-attachments/assets/0c65e15c-2de4-465f-a619-4cb1924f7a8a)
+![Ilumina Logo](https://github.com/user-attachments/assets/5aedb12f-1ca4-4f0c-b757-87ef91aaff5c)
 
-### Mockup incial interface
-[Mockups](https://miro.com/welcomeonboard/RUUwdWg4bDlqTVArb3ZqVDM4UjVLNStjZkMwZVR4SE1pTUNHb2VqZjhEVVhnOTN4ODZhdlBxSXRkckc5aDkrT21MeFVmNlRwd0p1L01iMHJ5VHI2SUxIbVc5WWVxdlRGdjVOdjNTRS92d3pLOEFSS3FJTno5ci9LSEx0RDgrU0tQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=614608173549)
+### Mockups iniciales
+**Login**  
+  
+![Login](https://github.com/user-attachments/assets/245bfa41-9faa-4ebd-9c99-68f090682d9c)
+***
+**Generación de Reportes**  
+  
+![Report](https://github.com/user-attachments/assets/8c105e81-03c5-43a3-b1ea-d2b974f10b83)
+***
+**Tablas**  
+  
+![Tables](https://github.com/user-attachments/assets/86c5178f-20ab-43cd-8565-ccad87db385d)
+***
+**Dashboard**  
+  
+![Dashboards](https://github.com/user-attachments/assets/223ded8b-53dd-4c0e-a506-8663a8989a89)
 
 ### 5.2 Prueba de prototipo
 
