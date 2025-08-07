@@ -1,8 +1,8 @@
-## Sección 1 - Generalidades del Proyecto
-### 1.1 Descripción del problema y solución software
+# Sección 1 - Generalidades del Proyecto
+## 1.1 Descripción del problema y solución software
 El proceso de calcular, enviar, gestionar y evaluar presupuestos para la escuela de ciencias e ingeniería es un proceso muy manual, que involucra que nuestra cliente Kelly gestione varios archivos de Excel para calcular los presupuestos de cada centro de costo, luego enviar la información del presupuesto a cada uno de los centros por correo, redactando cada correo a mano, dándole seguimiento a la respuesta de los centros en caso de necesitarse una reevaluación de los gastos. La idea es hacer un software que no solo junte todas estas actividades en una sola aplicación, sino también que las automatice, permitiéndole a Kelly reducir su carga de trabajo y utilizar una sola aplicación para calcular y/o reevaluar los presupuestos y enviar los correos.
 
-### 1.2 Personas y roles del proyecto
+## 1.2 Personas y roles del proyecto
 | Integrantes               | Correo                  | Rol                   |
 |---------------------------|-------------------------|-----------------------|
 | Natalia Ceballos Posada   | nceballosp@eafit.edu.co | Scrum Master/Tester   |
@@ -11,32 +11,32 @@ El proceso de calcular, enviar, gestionar y evaluar presupuestos para la escuela
 | Sara Zuluaga Trujillo     | szuluagat@eafit.edu.co  | Diseño de Producto/UX |
 | Santiago Álvarez Peña     | salvarezp4@eafit.edu.co | Arquitecto/Diseño     |
 
-### 1.3 Público objetivo y contexto
+## 1.3 Público objetivo y contexto
 Nuestro público objetivo son contadores que buscan reducir su carga de trabajo manual, muchas veces estos cálculos son realizados en hojas de Excel, solución la cual es muy efectiva pero puede representar varios problemas al momento de trabajar en equipo o automatizar los procesos de una manera efectiva, nuestro software busca solucionar estos problemas ofreciendo una plataforma que reúna estos procesos en una sola aplicación y también ofrezca una forma de automatizar dichos procesos.
 
-### 1.4 Descripción del proceso de interacción
+## 1.4 Descripción del proceso de interacción
 Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos de la escuela de ciencias e ingeniería, para esto utiliza una plataforma que le provee la universidad llamada Sipres, la cual le exporta a Excel los datos que necesita para poder calcular los presupuestos, luego de que tiene el presupuesto planeado para cada centro de gasto necesita escribir correos manualmente para informar a cada centro de gasto su presupuesto planeado para el siguiente periodo, luego tiene que estar pendiente de la respuesta a los correos en caso de que los centros de gasto expresen una necesidad de reevaluar el presupuesto, lo cual significa hacer modificaciones en distintos gastos para ajustar las cuentas.
 
-### 1.5 Glosario de términos
+## 1.5 Glosario de términos
 
-## Sección 2 - Determinación de Necesidades
-### 2.1 Requisitos funcionales
-### 2.2 Exploración de antecedentes
+# Sección 2 - Determinación de Necesidades
+## 2.1 Requisitos funcionales
+## 2.2 Exploración de antecedentes
 
-## Sección 3 - User Story Mapping y Backlog del Producto
-### 3.1 Story mapping
-### 3.2 Backlog
-### 3.2 Sprint 1 planning
+# Sección 3 - User Story Mapping y Backlog del Producto
+## 3.1 Story mapping
+## 3.2 Backlog
+## 3.2 Sprint 1 planning
 
-## Sección 4 - Diseño de la Arquitectura
-### 4.1 Alcance
-### 4.2 Dimensiones del sistema y requisitos no funcionales
-### 4.3 Modelado del dominio
-### 4.4 Descripción de los componentes
-### 4.5 Diagrama de componentes del sistema
+# Sección 4 - Diseño de la Arquitectura
+## 4.1 Alcance
+## 4.2 Dimensiones del sistema y requisitos no funcionales
+## 4.3 Modelado del dominio
+## 4.4 Descripción de los componentes
+## 4.5 Diagrama de componentes del sistema
 
-## Sección 5 - Diseño de Interfaces 
-### 5.1 Prototipo
+# Sección 5 - Diseño de Interfaces 
+## 5.1 Prototipo
 ### Logo y nombre
 ![Ilumina Logo](https://github.com/user-attachments/assets/5aedb12f-1ca4-4f0c-b757-87ef91aaff5c)
 
@@ -57,8 +57,48 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
   
 ![Dashboards](https://github.com/user-attachments/assets/223ded8b-53dd-4c0e-a506-8663a8989a89)
 
-### 5.2 Prueba de prototipo
+## 5.2 Prueba de prototipo
 
-## Sección 6 - Acuerdos con el Cliente y Evidencias de Reuniones
-### 6.1 Acuerdos
-### 6.2 Evidencias
+# Sección 6 - Acuerdos con el Cliente y Evidencias de Reuniones
+## 6.1 Acuerdos
+
+Para el Sprint 0 se acordó con el cliente presentarle una base de en lo que esperamos se convierta Ilumina, le propusimos Tecnologías, Distintas soluciones e incluso una posible reestructuración de algunos procesos para mejorar la eficiencia de estos.
+Nuestra cliente acepto y está abierta a escuchar cada una de las sugerencias que le planteemos a lo largo del desarrollo, con tal de que estas cumplan con lo que ella busca.
+
+## 6.2 Reuniones
+
+### Primera Reunión  
+
+**Fecha y hora**
+- Julio 30, 2025 de 02:00 PM a 3:00 PM.  
+  
+**Herramientas o Técnicas**
+- Hicimos uso de teams para la creación de la reunión de manera virtual.  
+  
+**Conflictos o Problemas**
+- Durante la reunión no se presentó ningun tipo de problema.  
+  
+**Asunto**
+- Nuestra clienta se encargó de explicarnos más a fondo el problema, luego se discutió entre el equipo como abordar este, también se realizo una pequeña indagación sobre las posibles tecnologías que se pueden usar para llegar a una solución y se comenzó a trabajar en la presentación del sprint 0 para el día 05 de agosto.  
+  
+**Evidencia**
+    
+![first-meeting](https://github.com/user-attachments/assets/bbf3ec6c-1fba-43b3-9ed5-3119ce75b6dd)
+***
+### Segunda Reunión  
+
+**Fecha y hora**
+- Agosto 04, 2025 de 04:30 PM a 5:30 PM.  
+  
+**Herramientas o Técnicas**
+- Hicimos uso de teams para la creación de la reunión de manera virtual.  
+  
+**Conflictos o Problemas**
+- Durante la reunión no se presentó ningun tipo de problema. El equipo se encuentra conforme con el trabajo que hemos estado haciendo y como lo hemos estado haciendo, también el equipo se encuentra contento con el proyecto.  
+  
+**Asunto**
+- Se explicaron de manera más detallada los procesos involucrados en el problema, también se le expuso a nuestra clienta de una manera más organizada y estructurada una posible solución. Luego de esto pasamos a dividir obligaciones con respecto a la wiki del proyecto y comenzar con esta.  
+  
+**Evidencia**
+    
+![second-meeting](https://github.com/user-attachments/assets/e7689fc3-ecf2-46a4-8602-1bff714aad82)
