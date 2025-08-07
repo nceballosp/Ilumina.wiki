@@ -38,10 +38,10 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 ## Sección 5 - Diseño de Interfaces 
 ### 5.1 Prototipo
 ### Logo y nombre
-https://www.canva.com/design/DAGu2FOY7DM/OHtnooax-L7Em6fQIuCk4A/view?utm_content=DAGu2FOY7DM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf3754685a1
+![Ilumina Logo](https://github.com/user-attachments/assets/0c65e15c-2de4-465f-a619-4cb1924f7a8a)
 
 ### Mockup incial interface
-https://miro.com/welcomeonboard/RUUwdWg4bDlqTVArb3ZqVDM4UjVLNStjZkMwZVR4SE1pTUNHb2VqZjhEVVhnOTN4ODZhdlBxSXRkckc5aDkrT21MeFVmNlRwd0p1L01iMHJ5VHI2SUxIbVc5WWVxdlRGdjVOdjNTRS92d3pLOEFSS3FJTno5ci9LSEx0RDgrU0tQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=614608173549
+[Mockups](https://miro.com/welcomeonboard/RUUwdWg4bDlqTVArb3ZqVDM4UjVLNStjZkMwZVR4SE1pTUNHb2VqZjhEVVhnOTN4ODZhdlBxSXRkckc5aDkrT21MeFVmNlRwd0p1L01iMHJ5VHI2SUxIbVc5WWVxdlRGdjVOdjNTRS92d3pLOEFSS3FJTno5ci9LSEx0RDgrU0tQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=614608173549)
 
 ### 5.2 Prueba de prototipo
 
