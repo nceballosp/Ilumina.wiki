@@ -4,7 +4,8 @@
 
 Ilumina es una **aplicación web** interna de la **Universidad Eafit** precisamente de la **Escuela de Ciencias Aplicadas e Ingeniería**. Ilumina está encargada de ayudar en distintos procesos de presupuestación de la escuela, hace eficaces procesos extensos y repetitivos, además de que tiene la capacidad de reunir mucha información de manera comoda e intuitiva para así ayudar a que la manipulación de datos importantes y masivos de la escuela sea mucho más sencilla.
 
-## 📖 Tabla de contenidos
+# 📖 Tabla de contenidos
 
-### Sprints
 - [Sprint 0](Sprint-0)
+
+- [Presentaciones](Presentaciones)
