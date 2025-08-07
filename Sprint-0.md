@@ -62,7 +62,7 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 # Sección 6 - Acuerdos con el Cliente y Evidencias de Reuniones
 ## 6.1 Acuerdos
 
-Para el Sprint 0 se acordó con el cliente presentarle una base de en lo que esperamos se convierta Ilumina, le propusimos Tecnologías, Distintas soluciones e incluso una posible reestructuración de algunos procesos para mejorar la eficiencia de estos.
+Para el Sprint 0 se acordó con el cliente presentarle una base de lo que esperamos se convierta Ilumina, le propusimos Tecnologías, Distintas soluciones e incluso una posible reestructuración de algunos procesos para mejorar la eficiencia de estos.
 Nuestra cliente acepto y está abierta a escuchar cada una de las sugerencias que le planteemos a lo largo del desarrollo, con tal de que estas cumplan con lo que ella busca.
 
 ## 6.2 Reuniones
