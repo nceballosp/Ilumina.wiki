@@ -6,5 +6,5 @@ Ilumina es una **aplicación web** interna de la **Universidad Eafit** precisame
 
 ## 📖 Tabla de contenidos
 
-- [Sprint 0](Sprint-0)
-- [Presentaciones](Presentaciones)
+- ### [Sprint 0](Sprint-0)
+- ### [Presentaciones](Presentaciones)
