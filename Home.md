@@ -1,4 +1,4 @@
-> ###  Welcome to the Ilumina app wiki! 📣
+> Welcome to the Ilumina app wiki! 📣
 
 ![Ilumina Logo](https://github.com/user-attachments/assets/5aedb12f-1ca4-4f0c-b757-87ef91aaff5c)
 
@@ -7,4 +7,4 @@ Ilumina es una **aplicación web** interna de la **Universidad Eafit** precisame
 ## 📖 Tabla de contenidos
 
 ### Sprints
-- [Sprint 0](#sprint-0)
+- [Sprint 0](Sprint-0)
