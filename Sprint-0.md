@@ -58,6 +58,7 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 ![Dashboards](https://github.com/user-attachments/assets/223ded8b-53dd-4c0e-a506-8663a8989a89)
 
 ## 5.2 Prueba de prototipo
+Nuestra cliente aceptó la propuesta incial de diseño de la interfaz presentada. Lo único que se resaltó, es que faltó el botón para que ella pueda subir archivos. Una funcionalidad que expandiremos en los proximos spints. 
 
 # Sección 6 - Acuerdos con el Cliente y Evidencias de Reuniones
 ## 6.1 Acuerdos
