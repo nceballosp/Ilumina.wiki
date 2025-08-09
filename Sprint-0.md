@@ -23,6 +23,32 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 ## 2.1 Requisitos funcionales
 ## 2.2 Exploración de antecedentes
 
+### 📊 Cuadro Comparativo: *Ilumina* vs. Competencia
+
+| Característica / Funcionalidad                | **Ilumina (Nuestra App)**                           | **QuickBooks / Xero / Zoho Books**                  | **Wave**                       | **Excel Tradicional**               |
+|-----------------------------------------------|-----------------------------------------------------|------------------------------------------------------|--------------------------------|--------------------------------------|
+| **Enfoque**                                    | Gestión financiera interna para universidades       | Contabilidad empresarial general                     | Contabilidad para pequeñas empresas | Hojas de cálculo individuales        |
+| **Centralización de documentos**              | ✅ Todo en un solo sistema                          | ⚠️ Limitado (requiere adjuntos o links externos)     | ⚠️ Limitado                    | ❌ Documentos dispersos              |
+| **Presupuestos personalizados**               | ✅ Ajustable a necesidades contables específicas     | ✅ Sí, pero con lógica contable estándar              | ⚠️ Básico                     | ⚠️ Manual y propenso a errores       |
+| **Dashboards financieros visuales**           | ✅ Personalizados para contabilidad universitaria    | ✅ Avanzados pero genéricos                           | ⚠️ Limitado                    | ❌ No disponible directamente         |
+| **Interfaz amigable para contadores**         | ✅ Diseñado para su flujo de trabajo con Excel       | ⚠️ Requiere curva de aprendizaje                      | ✅ Sencilla pero básica        | ✅ Familiar pero poco escalable      |
+| **CRUD de datos financieros/documentos**      | ✅ Adaptado a sus procesos internos                 | ⚠️ Estructura fija de entidades contables            | ❌ No configurable             | ✅ Pero sin control ni trazabilidad  |
+| **Multiusuario con roles**                    | ✅ Sí, desde el diseño inicial                       | ✅ Sí, pero según plan de pago                         | ⚠️ Limitado                    | ❌ Solo uso individual o compartido  |
+| **Automatización / reglas personalizadas**    | ⚙️ En desarrollo para fases futuras                  | ✅ Avanzada (conciliación, reglas de flujo)           | ❌ Muy básica                  | ❌ Completamente manual              |
+| **Importación desde Excel / CSV**             | ✅ Planeado para facilitar transición                | ✅ Sí, requiere mapeo de datos                        | ⚠️ Limitado                    | N/A                                 |
+| **Costo**                                     | 💰 Bajo (uso institucional o interno)               | 💵 Suscripción mensual por usuario                   | ✅ Gratuito (con límites)      | ✅ Sin costo, pero sin soporte       |
+| **Escalabilidad / Personalización**           | ✅ Totalmente adaptable por el equipo de desarrollo  | ⚠️ Limitada al ecosistema del proveedor               | ❌ No configurable             | ❌ Difícil de escalar                |
+
+---
+
+### 🏆 Valor diferencial de *Ilumina*
+
+- Pensada **por y para el entorno académico-administrativo**.
+- Facilita la **transición digital desde Excel**, sin complejidad innecesaria.
+- Ofrece **visibilidad financiera clara** mediante dashboards diseñados con feedback directo de la contadora.
+- Escalable, segura, y **sin dependencia de plataformas externas**.
+
+
 # Sección 3 - User Story Mapping y Backlog del Producto
 ## 3.1 Story mapping
 ## 3.2 Backlog
