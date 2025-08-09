@@ -23,7 +23,7 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 ## 2.1 Requisitos funcionales
 ## 2.2 Exploración de antecedentes
 
-### 📊 Cuadro Comparativo: *Ilumina* vs. Competencia
+### Cuadro Comparativo: *Ilumina* vs. Competencia
 
 | Característica / Funcionalidad                | **Ilumina (Nuestra App)**                           | **QuickBooks / Xero / Zoho Books**                  | **Wave**                       | **Excel Tradicional**               |
 |-----------------------------------------------|-----------------------------------------------------|------------------------------------------------------|--------------------------------|--------------------------------------|
@@ -41,7 +41,7 @@ Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos
 
 ---
 
-### 🏆 Valor diferencial de *Ilumina*
+### Valor diferencial de *Ilumina*
 
 - Pensada **por y para el entorno académico-administrativo**.
 - Facilita la **transición digital desde Excel**, sin complejidad innecesaria.
