@@ -84,7 +84,7 @@ Nuestra cliente acepto y está abierta a escuchar cada una de las sugerencias qu
   
 **Evidencia**
     
-![first-meeting](https://github.com/user-attachments/assets/bbf3ec6c-1fba-43b3-9ed5-3119ce75b6dd)
+![first-meeting](https://github.com/user-attachments/assets/a0982805-e0d1-43f9-b04f-fdc984306fc4)
 ***
 ### Segunda Reunión  
 
