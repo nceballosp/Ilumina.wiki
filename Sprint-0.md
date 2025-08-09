@@ -12,15 +12,47 @@ El proceso de calcular, enviar, gestionar y evaluar presupuestos para la escuela
 | Santiago Álvarez Peña     | salvarezp4@eafit.edu.co | Arquitecto/Diseño     |
 
 ## 1.3 Público objetivo y contexto
-Nuestro público objetivo son contadores que buscan reducir su carga de trabajo manual, muchas veces estos cálculos son realizados en hojas de Excel, solución la cual es muy efectiva pero puede representar varios problemas al momento de trabajar en equipo o automatizar los procesos de una manera efectiva, nuestro software busca solucionar estos problemas ofreciendo una plataforma que reúna estos procesos en una sola aplicación y también ofrezca una forma de automatizar dichos procesos.
+Nuestro público objetivo son contadores que buscan reducir su carga de trabajo manual, muchas veces estos cálculos son realizados en hojas de Excel, solución la cual es muy efectiva pero puede representar varios problemas al momento de trabajar en equipo o automatizar los procesos de una manera efectiva, nuestro software busca solucionar estos problemas ofreciendo una plataforma que reúna estos procesos en una sola aplicación y también ofrezca una forma de automatizar dichos procesos. En este caso estamos haciendo esta aplicación específicamente para los siguientes usuarios que se encargan de hacer el presupuesto de la escuela de ciencias aplicadas e ingenierías de la universidad EAFIT:
+
+- **Kelly:** Nuestra cliente que busca reducir su carga de trabajo para calcular presupuestos para cada centro de costos, para ello utiliza Excel, archivos se deberían poder importar dentro de nuestro sistema.
+- **Líder centro de costos:** Reciben los presupuestos calculados para su centro de costos enviados por Kelly, ellos en su área están encargados de decidir si hay que reevaluar su presupuesto.
+- **Auxiliar:** Ayudan a Kelly a ajustar los presupuestos de manera que todos los saldos se mantengan en positivo.
+- **Administrador:** Este usuario está encargado de gestionar el resto de usuarios así como sus accesos y permisos dentro de la aplicación.
 
 ## 1.4 Descripción del proceso de interacción
-Nuestro cliente empieza por calcular los presupuestos para cada centro de gastos de la escuela de ciencias e ingeniería, para esto utiliza una plataforma que le provee la universidad llamada Sipres, la cual le exporta a Excel los datos que necesita para poder calcular los presupuestos, luego de que tiene el presupuesto planeado para cada centro de gasto necesita escribir correos manualmente para informar a cada centro de gasto su presupuesto planeado para el siguiente periodo, luego tiene que estar pendiente de la respuesta a los correos en caso de que los centros de gasto expresen una necesidad de reevaluar el presupuesto, lo cual significa hacer modificaciones en distintos gastos para ajustar las cuentas.
+- **Kelly:** Kelly sube los archivos de Excel con los datos extraídos de Sipres, luego la aplicación realiza los cálculos de los presupuestos para cada centro de costos, y se le muestra a Kelly en una tabla que puede editar para ajustar los presupuestos manualmente en caso de necesitarlo, luego se le mostrará una interfaz para enviar los correos a cada centro de costo. Luego tendrá otra interfaz que le permita revisar si algún centro de costo ha propuesto alguna modificación.
+- **Líder centro de costos:** Adjuntado en el correo se encontrará un link para permitir que visualicen el presupuesto y propongan modificaciones.
+- **Auxiliar:** Tienen acceso a la vista con los presupuestos calculados para poder ayudar a Kelly en caso de necesitar modificaciones manuales.
+- **Administrador:** Tiene acceso a toda la aplicación y una interfaz que le permita gestionar los usuarios y sus permisos.
 
 ## 1.5 Glosario de términos
+- **Centro de costos:** Unidad administrativa o académica de la universidad a la que se asigna un presupuesto independiente para la gestión de sus recursos.
+- **Presupuesto:** Estimación de ingresos y gastos para un periodo determinado (generalmente un año), asignada a un centro de costos.
+- **Sipres:** Plataforma de la universidad donde se descargan y se suben los datos de los presupuestos.
+- **IPC (Índice de Precios al Consumidor):** Indicador económico utilizado para calcular incrementos presupuestales según inflación proyectada.
+- **Ejecución presupuestal:** Grado en que un centro de costos ha utilizado los recursos asignados, expresado en valores y porcentajes.
+- **Cuenta negativa:** Situación en la que una cuenta presupuestal presenta un saldo menor a cero, requiriendo ajuste o saneamiento.
+- **Saneamiento presupuestal:** Proceso de ajustar las cuentas negativas para que presenten saldo positivo, generalmente transfiriendo recursos desde otras cuentas.
+- **Automatización:** Proceso de realizar tareas de manera automática mediante el software, reduciendo intervención manual.
 
 # Sección 2 - Determinación de Necesidades
 ## 2.1 Requisitos funcionales
+- RF01: Como Kelly, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
+- RF02: Como Kelly, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
+- RF03: Como Kelly, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
+- RF04: Como Kelly, quiero gestionar respuestas o solicitudes para reevaluar ciertos presupuestos dentro de la misma aplicación para darle seguimiento de forma organizada.
+- RF05: Como Kelly, quiero crear archivos personalizados para cada auxiliar, para facilitar su trabajo.
+- RF06: Como Kelly, quiero descargar el reporte acumulado de ejecución de Sipers y filtrar los valores negativos, para poder generar saneamientos rápidamente.
+- RF07: Como Kelly , quiero automatizar el envío de correos con las cuentas en negativo para facilitar el proceso de saneamiento.
+- RF08: Como Kelly, quiero ver un dashboard de análisis presupuestal por centro de costos, para tener claridad sobre ejecución, margen, rentabilidad y cuentas no ejecutadas.
+- RF09: Como líder de centro de costos, quiero acceder a mi presupuesto desde un portal o correo automático, para revisarlo sin depender de múltiples archivos adjuntos.
+- RF10: Como líder de centro de costos, quiero enviar comentarios o solicitudes de modificación directamente desde la aplicación, para no tener que responder correos individuales.
+- RF11: Como líder de centro de costos, quiero ver un resumen visual (dashboard) de la ejecución presupuestal de mi centro, para darle seguimiento a la ejecución de recursos.
+- RF12: Como auxiliar, quiero recibir alertas o notificaciones sobre presupuestos pendientes o solicitudes de modificación, para darle seguimiento rápidamente.
+- RF13: Como auxiliar, quiero ver los reportes de ejecución y cuentas negativas de los centros que gestiono, para coordinar con los líderes acciones de saneamiento.
+- RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
+- RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+
 ## 2.2 Exploración de antecedentes
 
 ### Cuadro Comparativo: *Ilumina* vs. Competencia
