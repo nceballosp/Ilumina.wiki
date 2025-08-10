@@ -83,12 +83,36 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 
 # Sección 3 - User Story Mapping y Backlog del Producto
 ## 3.1 Story mapping
+<img width="1350" height="500" alt="image" src="https://github.com/user-attachments/assets/7b78730b-501e-4451-bd03-aa81551b5f17" />
+
+[User Story Mapping](https://docs.google.com/spreadsheets/d/1878aArvhLI_pweJ2R_rwWIpUX14vjD1gjN_NYYu65Y8/edit?usp=sharing)
+
 ## 3.2 Backlog
+<img width="1156" height="750" alt="image" src="https://github.com/user-attachments/assets/6a57846c-7d6a-4289-a91d-28a3e781e770" />
+
+[Backlog](https://github.com/users/nceballosp/projects/3)
+
 ## 3.2 Sprint 1 planning
+Para el siguiente sprint la idea es completar las siguientes historias de usuario, como se muestra en el Story Mapping.
+- RF01: Como Kelly, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
+- RF02: Como Kelly, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
+- RF03: Como Kelly, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
+- RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
+- RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+- RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
+
+Los criterios de aceptación y las personas asignadas están en el backlog.
 
 # Sección 4 - Diseño de la Arquitectura
 ## 4.1 Alcance
 ## 4.2 Dimensiones del sistema y requisitos no funcionales
+
+- RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
+- RNF02: El sistema debe poder generar y enviar los presupuestos por centro de costo por correo en menos de 5 minutos.
+- RNF03: El sistema debe soportar al menos 10 usuarios simultáneos sin degradación del rendimiento.
+- RNF04: El sistema debe estar disponible al menos el 99.9% del tiempo
+- RNF05: La configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
+
 ## 4.3 Modelado del dominio
 ## 4.4 Descripción de los componentes
 ## 4.5 Diagrama de componentes del sistema
@@ -116,7 +140,7 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 ![Dashboards](https://github.com/user-attachments/assets/223ded8b-53dd-4c0e-a506-8663a8989a89)
 
 ## 5.2 Prueba de prototipo
-Nuestra cliente aceptó la propuesta incial de diseño de la interfaz presentada. Lo único que se resaltó, es que faltó el botón para que ella pueda subir archivos. Una funcionalidad que expandiremos en los proximos spints. 
+Nuestra cliente aceptó la propuesta inicial de diseño de la interfaz presentada. Lo único que se resaltó, es que faltó el botón para que ella pueda subir archivos. Una funcionalidad que expandiremos en los próximos sprints. 
 
 # Sección 6 - Acuerdos con el Cliente y Evidencias de Reuniones
 ## 6.1 Acuerdos
@@ -135,7 +159,7 @@ Nuestra cliente acepto y está abierta a escuchar cada una de las sugerencias qu
 - Hicimos uso de teams para la creación de la reunión de manera virtual.  
   
 **Conflictos o Problemas**
-- Durante la reunión no se presentó ningun tipo de problema.  
+- Durante la reunión no se presentó ningún tipo de problema.  
   
 **Asunto**
 - Nuestra clienta se encargó de explicarnos más a fondo el problema, luego se discutió entre el equipo como abordar este, también se realizo una pequeña indagación sobre las posibles tecnologías que se pueden usar para llegar a una solución y se comenzó a trabajar en la presentación del sprint 0 para el día 05 de agosto.  
@@ -153,7 +177,7 @@ Nuestra cliente acepto y está abierta a escuchar cada una de las sugerencias qu
 - Hicimos uso de teams para la creación de la reunión de manera virtual.  
   
 **Conflictos o Problemas**
-- Durante la reunión no se presentó ningun tipo de problema. El equipo se encuentra conforme con el trabajo que hemos estado haciendo y como lo hemos estado haciendo, también el equipo se encuentra contento con el proyecto.  
+- Durante la reunión no se presentó ningún tipo de problema. El equipo se encuentra conforme con el trabajo que hemos estado haciendo y como lo hemos estado haciendo, también el equipo se encuentra contento con el proyecto.  
   
 **Asunto**
 - Se explicaron de manera más detallada los procesos involucrados en el problema, también se le expuso a nuestra clienta de una manera más organizada y estructurada una posible solución. Luego de esto pasamos a dividir obligaciones con respecto a la wiki del proyecto y comenzar con esta.  
