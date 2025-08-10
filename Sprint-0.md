@@ -83,12 +83,12 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 
 # Sección 3 - User Story Mapping y Backlog del Producto
 ## 3.1 Story mapping
-<img width="1350" height="500" alt="image" src="https://github.com/user-attachments/assets/7b78730b-501e-4451-bd03-aa81551b5f17" />
+<img width="1729" height="756" alt="image" src="https://github.com/user-attachments/assets/cc310717-3d88-4c1e-b462-0f0844198324" />
 
 [User Story Mapping](https://docs.google.com/spreadsheets/d/1878aArvhLI_pweJ2R_rwWIpUX14vjD1gjN_NYYu65Y8/edit?usp=sharing)
 
 ## 3.2 Backlog
-<img width="1156" height="750" alt="image" src="https://github.com/user-attachments/assets/6a57846c-7d6a-4289-a91d-28a3e781e770" />
+<img width="1282" height="901" alt="image" src="https://github.com/user-attachments/assets/317c21dc-4552-4c2b-9305-38a6e9332a4d" />
 
 [Backlog](https://github.com/users/nceballosp/projects/3)
 
