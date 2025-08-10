@@ -83,12 +83,12 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 
 # Sección 3 - User Story Mapping y Backlog del Producto
 ## 3.1 Story mapping
-<img width="1729" height="756" alt="image" src="https://github.com/user-attachments/assets/cc310717-3d88-4c1e-b462-0f0844198324" />
+<img width="1729" alt="image" src="https://github.com/user-attachments/assets/cc310717-3d88-4c1e-b462-0f0844198324" />
 
 [User Story Mapping](https://docs.google.com/spreadsheets/d/1878aArvhLI_pweJ2R_rwWIpUX14vjD1gjN_NYYu65Y8/edit?usp=sharing)
 
 ## 3.2 Backlog
-<img width="1282" height="901" alt="image" src="https://github.com/user-attachments/assets/317c21dc-4552-4c2b-9305-38a6e9332a4d" />
+<img width="1282" alt="image" src="https://github.com/user-attachments/assets/317c21dc-4552-4c2b-9305-38a6e9332a4d" />
 
 [Backlog](https://github.com/users/nceballosp/projects/3)
 
@@ -138,6 +138,8 @@ Los criterios de aceptación y las personas asignadas están en el backlog.
 **Dashboard**  
   
 ![Dashboards](https://github.com/user-attachments/assets/223ded8b-53dd-4c0e-a506-8663a8989a89)
+
+[Mockups](https://miro.com/welcomeonboard/RUUwdWg4bDlqTVArb3ZqVDM4UjVLNStjZkMwZVR4SE1pTUNHb2VqZjhEVVhnOTN4ODZhdlBxSXRkckc5aDkrT21MeFVmNlRwd0p1L01iMHJ5VHI2SUxIbVc5WWVxdlRGdjVOdjNTRS92d3h6RVBhYk1UQzM0SUF1ckR0eW11UWZnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=281301683803)
 
 ## 5.2 Prueba de prototipo
 Nuestra cliente aceptó la propuesta inicial de diseño de la interfaz presentada. Lo único que se resaltó, es que faltó el botón para que ella pueda subir archivos. Una funcionalidad que expandiremos en los próximos sprints. 
