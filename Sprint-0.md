@@ -109,6 +109,43 @@ El producto mínimo viable de Ilumina será una aplicación web que contará con
 
 ## 4.2 Dimensiones del sistema y requisitos no funcionales
 
+> **Suposiciones de tamaño** (app pequeña) basadas en el caso de la Escuela de Ciencias e Ingeniería.
+
+### Dimensiones del sistema
+
+- **Usuarios y concurrencia**
+  - Usuarios totales estimados: **25–50**  
+    - 1 Admin, 1–2 Kelly (operación), **2–6** Auxiliares, **20–40** Líderes de Centro de Costo.
+  - Concurrencia pico: **8–12** usuarios simultáneos (RNF03).
+  - Sesiones diarias: **60–120**.
+
+- **Carga de trabajo y peticiones**
+  - Promedio de peticiones: **0.3–0.8 RPS** (requests/second).
+  - Picos en eventos (importación y envíos): hasta **3 RPS** durante intervalos cortos.
+  - Envíos por lote: **20–50 correos** por período (orquestado con tareas asíncronas).
+
+- **Volumen de datos**
+  - Centros de costo: **10–30**.
+  - Líneas por presupuesto: **50–200** → total por período: **500–6,000** líneas.
+  - Tamaño típico de Excel: **5–20 MB** por archivo.
+  - Crecimiento anual en BD: **< 500 MB** (histórico de versiones y logs incluidos).
+
+- **Tiempos objetivo**
+  - **Respuesta API** (operaciones de lectura/escritura usuales): **p95 < 500 ms**, **p99 < 1 s**.
+  - **Render de vistas** en frontend: **p90 < 2 s**.
+  - **Cálculo/actualización de presupuestos** tras importación: **< 60 s** para el conjunto del período.
+  - **Importación de Excel** (validación + parseo): **< 10 s** para archivos hasta 20 MB.
+  - **Envío de presupuestos por correo** (lote completo): **< 5 min** (RNF02), ejecutado en background.
+
+- **Disponibilidad y continuidad**
+  - Disponibilidad objetivo: **99.9%** anual (RNF04).
+  - **Backups** diarios; **RPO** ≤ 24 h; **RTO** ≤ 4 h.
+  - Mantenimientos planificados fuera de horario laboral.
+
+---
+
+### Requisitos no funcionales
+
 - RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
 - RNF02: El sistema debe poder generar y enviar los presupuestos por centro de costo por correo en menos de 5 minutos.
 - RNF03: El sistema debe soportar al menos 10 usuarios simultáneos sin degradación del rendimiento.
