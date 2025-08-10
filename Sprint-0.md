@@ -181,15 +181,43 @@ El sistema se compone de varios **módulos** o **componentes** que trabajan de f
 
 ### Justificación del diseño
 
-- **Separación de capas**: La división entre *Frontend* y *Backend* permite un desarrollo independiente de la interfaz y la lógica de negocio, facilitando la escalabilidad y mantenibilidad.
+- **Gestión de Presupuestos (Frontend)**:  
+  Componente del lado del cliente encargado de mostrar los presupuestos calculados para cada centro de costo. Permite la edición manual de valores, visualización de estados y envío para aprobación. Está diseñado para interactuar exclusivamente con el **Controlador de Presupuestos** del backend a través de la API REST.
 
-- **Backend modular**: La lógica del servidor está organizada en componentes (*controladores*) que encapsulan funciones específicas: gestión de presupuestos, flujo de trabajo, usuarios y carga de datos.
+- **Gestión de Propuestas (Frontend)**:  
+  Interfaz que utilizan principalmente los líderes de centro de costo para visualizar el presupuesto que se les ha asignado y proponer modificaciones. Permite enviar cambios al backend, donde el **Controlador de Flujo de Trabajo** los procesa y los deja en estado pendiente para revisión.
 
-- **Persistencia centralizada**: Se utiliza una base de datos **PostgreSQL** para asegurar integridad de datos, soporte a transacciones y facilidad de consultas complejas.
+- **Envío de Notificaciones (Frontend)**:  
+  Módulo que facilita la preparación y envío de comunicaciones (generalmente por correo) a los distintos centros de costo. Se conecta al **Controlador de Flujo de Trabajo** en el backend, que orquesta el envío real a través del servicio de correo.
 
-- **Interoperabilidad**: La **API REST** facilita la integración con otros sistemas y la reutilización de servicios.
+- **Gestión de Usuarios (Frontend)**:  
+  Pantalla de administración de usuarios y roles. El administrador puede crear, editar o eliminar usuarios, así como asignarles permisos. Este componente consume servicios del **Controlador de Usuarios**.
 
-- **Procesos asíncronos**: El uso de **Celery** para el envío masivo de notificaciones evita bloqueos en la aplicación y mejora la experiencia del usuario.
+---
+
+- **Controlador de Presupuestos (Backend)**:  
+  Módulo del servidor que centraliza toda la lógica para crear, calcular, editar y versionar presupuestos. Valida la información recibida desde el frontend y actualiza la base de datos PostgreSQL con los cambios correspondientes.
+
+- **Controlador de Flujo de Trabajo (Backend)**:  
+  Gestiona el ciclo de vida de las propuestas de modificación enviadas por los usuarios. Registra solicitudes, las marca como aprobadas o rechazadas y genera notificaciones. También se comunica con el **Servicio de Correo (SMTP/API)** para los envíos masivos o individuales.
+
+- **Controlador de Usuarios (Backend)**:  
+  Responsable de la autenticación y autorización de usuarios. Administra roles, permisos y tokens JWT para mantener la seguridad del sistema.
+
+- **Controlador de Importación de Datos (Backend)**:  
+  Recibe y procesa los archivos Excel provenientes de Sipres. Valida la estructura y los datos, y transforma la información en registros de presupuestos y líneas en la base de datos. Hace uso de librerías como `pandas` y `openpyxl`.
+
+---
+
+- **Base de Datos (PostgreSQL)**:  
+  Sistema de gestión de base de datos relacional que almacena de forma persistente todos los datos críticos del sistema: usuarios, roles, presupuestos, líneas, estados, propuestas y notificaciones. Garantiza integridad, transacciones seguras y consultas eficientes.
+
+- **Servicio de Correo (SMTP/API)**:  
+  Componente externo que envía los mensajes generados por el **Controlador de Flujo de Trabajo**. Puede implementarse mediante un servidor SMTP institucional o servicios en la nube como SendGrid o Amazon SES.
+
+- **Fuente de Datos Excel (Sipres)**:  
+  Origen de la información inicial para el cálculo de presupuestos. Los archivos exportados desde Sipres son la materia prima que el **Controlador de Importación de Datos** procesa para generar registros en el sistema.
+
 
 ---
 
