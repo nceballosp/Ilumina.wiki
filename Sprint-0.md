@@ -37,21 +37,21 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 
 # Sección 2 - Determinación de Necesidades
 ## 2.1 Requisitos funcionales
-- RF01: Como Kelly, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
-- RF02: Como Kelly, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
-- RF03: Como Kelly, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
-- RF04: Como Kelly, quiero gestionar respuestas o solicitudes para reevaluar ciertos presupuestos dentro de la misma aplicación para darle seguimiento de forma organizada.
-- RF05: Como Kelly, quiero crear archivos personalizados para cada auxiliar, para facilitar su trabajo.
-- RF06: Como Kelly, quiero descargar el reporte acumulado de ejecución de Sipers y filtrar los valores negativos, para poder generar saneamientos rápidamente.
-- RF07: Como Kelly , quiero automatizar el envío de correos con las cuentas en negativo para facilitar el proceso de saneamiento.
-- RF08: Como Kelly, quiero ver un dashboard de análisis presupuestal por centro de costos, para tener claridad sobre ejecución, margen, rentabilidad y cuentas no ejecutadas.
-- RF09: Como líder de centro de costos, quiero acceder a mi presupuesto desde un portal o correo automático, para revisarlo sin depender de múltiples archivos adjuntos.
-- RF10: Como líder de centro de costos, quiero enviar comentarios o solicitudes de modificación directamente desde la aplicación, para no tener que responder correos individuales.
-- RF11: Como líder de centro de costos, quiero ver un resumen visual (dashboard) de la ejecución presupuestal de mi centro, para darle seguimiento a la ejecución de recursos.
-- RF12: Como auxiliar, quiero recibir alertas o notificaciones sobre presupuestos pendientes o solicitudes de modificación, para darle seguimiento rápidamente.
-- RF13: Como auxiliar, quiero ver los reportes de ejecución y cuentas negativas de los centros que gestiono, para coordinar con los líderes acciones de saneamiento.
-- RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
-- RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+- RF01: El sistema debe automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
+- RF02: El sistema debe generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
+- RF03: El sistema debe enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes.
+- RF04: El sistema debe permitir gestionar respuestas o solicitudes para reevaluar ciertos presupuestos dentro de la misma aplicación para darle seguimiento de forma organizada.
+- RF05: El sistema debe crear archivos personalizados para cada auxiliar, para facilitar su trabajo.
+- RF06: El sistema debe permitir descargar el reporte acumulado de ejecución de Sipres y filtrar los valores negativos, para poder generar saneamientos rápidamente.
+- RF07: El sistema debe automatizar el envío de correos con las cuentas en negativo para facilitar el proceso de saneamiento.
+- RF08: El sistema debe mostrar un dashboard de análisis presupuestal por centro de costos, para tener claridad sobre ejecución, margen, rentabilidad y cuentas no ejecutadas.
+- RF09: El sistema debe permitir el acceso a al presupuesto de cada líder de centro de costos desde un portal o correo automático, para revisarlo sin depender de múltiples archivos adjuntos.
+- RF10: El sistema debe permitir a los lideres de centros de costos enviar comentarios o solicitudes de modificación directamente desde la aplicación, para no tener que responder correos individuales.
+- RF11:El sistema debe mostrar un resumen visual (dashboard) de la ejecución presupuestal para cada centro de costo, para darle seguimiento a la ejecución de recursos.
+- RF12: El sistema debe enviar alertas o notificaciones a los auxiliares sobre presupuestos pendientes o solicitudes de modificación, para darle seguimiento rápidamente.
+- RF13: El sistema debe mostrar los reportes de ejecución y cuentas negativas de los centros que gestiono, para coordinar con los líderes acciones de saneamiento.
+- RF14: El sistema debe permitir a los administradores gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
+- RF15: El sistema debe permitir configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
 
 ## 2.2 Exploración de antecedentes
 
