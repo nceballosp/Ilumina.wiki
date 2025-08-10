@@ -115,9 +115,8 @@ El producto mínimo viable de Ilumina será una aplicación web que contará con
 - RNF04: El sistema debe estar disponible al menos el 99.9% del tiempo
 - RNF05: La configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
 
-## 4.3 Model
+## 4.3 Modelado del dominio
 ![Diagrama de dominio](https://github.com/user-attachments/assets/9430a03d-0ea7-4f80-8ee8-a233a9f6bf69)
-ado del dominio
 
 ## 4.4 Descripción de los componentes
 
