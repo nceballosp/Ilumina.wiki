@@ -115,8 +115,9 @@ El producto mínimo viable de Ilumina será una aplicación web que contará con
 - RNF04: El sistema debe estar disponible al menos el 99.9% del tiempo
 - RNF05: La configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
 
-## 4.3 Modelado del dominio
-<img width="1030" height="559" alt="Diagrama de Dominio" src="https://github.com/user-attachments/assets/15aad055-db71-434e-b686-64fd115b67f3" />
+## 4.3 Model
+![Diagrama de dominio](https://github.com/user-attachments/assets/9430a03d-0ea7-4f80-8ee8-a233a9f6bf69)
+ado del dominio
 
 ## 4.4 Descripción de los componentes
 
@@ -176,8 +177,7 @@ El sistema se compone de varios **módulos** o **componentes** que trabajan de f
   - **Django ORM** para el mapeo objeto-relacional.
 
 ## 4.5 Diagrama de componentes del sistema
-
-<img width="831" height="541" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/2b433ad8-d066-42a4-b0c4-4a01f6026195" />
+![Diagrama de componentes blanco](https://github.com/user-attachments/assets/b2b12a54-ec20-4fa5-930c-0bb91f7f53a9)
 
 ### Justificación del diseño
 
