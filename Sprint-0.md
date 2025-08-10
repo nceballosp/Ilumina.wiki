@@ -105,6 +105,8 @@ Los criterios de aceptación y las personas asignadas están en el backlog.
 
 # Sección 4 - Diseño de la Arquitectura
 ## 4.1 Alcance
+El producto mínimo viable de Ilumina será una aplicación web que contará con un dashboard en el que nuestro cliente podrá cargar, modificar y visualizar archivos, los cuales serán procesados y automatizados para lograr una solución óptima al problema. Se busca construir una aplicación relativamente pequeña, pero con una arquitectura que le permita escalar fácilmente gracias a tecnologías como Django, React, entre otras, y al enfoque que se le dará al desarrollo.
+
 ## 4.2 Dimensiones del sistema y requisitos no funcionales
 
 - RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
@@ -114,8 +116,90 @@ Los criterios de aceptación y las personas asignadas están en el backlog.
 - RNF05: La configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
 
 ## 4.3 Modelado del dominio
+<img width="1030" height="559" alt="Diagrama de Dominio" src="https://github.com/user-attachments/assets/15aad055-db71-434e-b686-64fd115b67f3" />
+
 ## 4.4 Descripción de los componentes
+
+El sistema se compone de varios **módulos** o **componentes** que trabajan de forma independiente pero que se comunican entre sí mediante **interfaces bien definidas** (API REST).
+
+---
+
+### 1. Interfaz de Usuario (Frontend)
+- **Función**: Proporcionar a los distintos usuarios (Kelly, líderes de centro de costo, auxiliares, administrador) una interfaz gráfica para cargar archivos, consultar presupuestos, hacer modificaciones y enviar/revisar notificaciones.
+- **Tecnologías**:  
+  - **React.js** para la construcción de interfaces de usuario dinámicas y modulares.  
+  - **Vite** como *bundler* para optimizar el rendimiento en desarrollo y producción.  
+  - **Axios** para la comunicación con la API REST del backend.  
+  - **Bootstrap/TailwindCSS** para el diseño responsivo y estandarizado.
+
+---
+
+### 2. API de Gestión de Presupuestos (Backend)
+- **Función**: Recibir solicitudes del frontend, procesar los datos importados desde Excel, calcular los presupuestos por centro de costo y administrar su ciclo de vida (creación, edición, historial de versiones, estados).
+- **Tecnologías**:  
+  - **Django** como framework principal de backend.  
+  - **Django REST Framework (DRF)** para la creación de endpoints RESTful.  
+  - **Pandas** para manipulación y procesamiento de datos de Excel.
+
+---
+
+### 3. Módulo de Flujo de Trabajo
+- **Función**: Gestionar las propuestas de modificación realizadas por los líderes de centro de costo, permitir a Kelly y a los auxiliares revisarlas, y enviar notificaciones automáticas o manuales.
+- **Tecnologías**:  
+  - **Django + DRF** para la lógica de negocio y la exposición de endpoints.  
+  - **Celery** para tareas en segundo plano (envío masivo de correos).  
+  - **SMTP o API de correo (SendGrid, Amazon SES)** para el envío de notificaciones por email.
+
+---
+
+### 4. Módulo de Gestión de Usuarios y Roles
+- **Función**: Controlar la autenticación (login) y autorización (permisos) de los usuarios. Definir roles como Administrador, Kelly, Auxiliar y Líder de Centro de Costo.
+- **Tecnologías**:  
+  - **Django Authentication System** para gestión de credenciales.  
+  - **Django REST Framework SimpleJWT** para autenticación basada en *tokens JWT*.
+
+---
+
+### 5. Módulo de Importación de Datos
+- **Función**: Cargar y validar archivos Excel exportados desde Sipres, interpretar su estructura y convertirlos en registros de presupuesto y líneas de presupuesto.
+- **Tecnologías**:  
+  - **Django** para la lógica de negocio de importación.  
+  - **Pandas** para el procesamiento de datos tabulares.  
+  - **openpyxl** para la lectura y escritura de archivos Excel.
+
+---
+
+### 6. Base de Datos
+- **Función**: Almacenar de forma persistente la información de presupuestos, usuarios, roles, propuestas, notificaciones y registros de importación.
+- **Tecnologías**:  
+  - **PostgreSQL** como motor de base de datos relacional.  
+  - **Django ORM** para el mapeo objeto-relacional.
+
 ## 4.5 Diagrama de componentes del sistema
+
+<img width="831" height="541" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/2b433ad8-d066-42a4-b0c4-4a01f6026195" />
+
+### Justificación del diseño
+
+- **Separación de capas**: La división entre *Frontend* y *Backend* permite un desarrollo independiente de la interfaz y la lógica de negocio, facilitando la escalabilidad y mantenibilidad.
+
+- **Backend modular**: La lógica del servidor está organizada en componentes (*controladores*) que encapsulan funciones específicas: gestión de presupuestos, flujo de trabajo, usuarios y carga de datos.
+
+- **Persistencia centralizada**: Se utiliza una base de datos **PostgreSQL** para asegurar integridad de datos, soporte a transacciones y facilidad de consultas complejas.
+
+- **Interoperabilidad**: La **API REST** facilita la integración con otros sistemas y la reutilización de servicios.
+
+- **Procesos asíncronos**: El uso de **Celery** para el envío masivo de notificaciones evita bloqueos en la aplicación y mejora la experiencia del usuario.
+
+---
+
+#### Cumplimiento de requisitos no funcionales prioritarios
+
+- **Escalabilidad**: Arquitectura desacoplada que permite desplegar el frontend y el backend en servidores separados o en la nube.  
+- **Mantenibilidad**: Código organizado por componentes y módulos.  
+- **Seguridad**: Autenticación con *JWT* y control de acceso por roles.  
+- **Rendimiento**: Procesamiento de archivos y cálculos optimizado con librerías especializadas como *Pandas*.  
+
 
 # Sección 5 - Diseño de Interfaces 
 ## 5.1 Prototipo
