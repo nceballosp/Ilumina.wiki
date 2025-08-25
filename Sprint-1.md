@@ -108,7 +108,7 @@
 * _*Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar_
 
 
-# Sección 8 - Calidad del Software
+# 8. Sección 8 - Calidad del Software
 ## 8.1 Estándar de Nombramiento
 * _El proyecto sigue un estándar oficial del lenguaje/framework/comunidad?_
 * _¿Se documentó en la Wiki el estándar seguido y su justificación?_
