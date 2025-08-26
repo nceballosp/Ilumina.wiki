@@ -1,6 +1,6 @@
 # Sección 1 - Generalidades del Proyecto
 ## 1.1 Descripción del problema y solución software
-El proceso de calcular, enviar, gestionar y evaluar presupuestos para la escuela de ciencias e ingeniería es un proceso muy manual, que involucra que nuestra cliente Kelly gestione varios archivos de Excel para calcular los presupuestos de cada centro de costo, luego enviar la información del presupuesto a cada uno de los centros por correo, redactando cada correo a mano, dándole seguimiento a la respuesta de los centros en caso de necesitarse una reevaluación de los gastos. La idea es hacer un software que no solo junte todas estas actividades en una sola aplicación, sino también que las automatice, permitiéndole a Kelly reducir su carga de trabajo y utilizar una sola aplicación para calcular y/o reevaluar los presupuestos y enviar los correos.
+El proceso de calcular, enviar, gestionar y evaluar presupuestos para la escuela de ciencias e ingeniería es un proceso muy manual, que involucra que nuestra cliente, que es la persona que hace todo este presupuesto, gestione varios archivos de Excel para calcular los presupuestos de cada centro de costo, luego enviar la información del presupuesto a cada uno de los centros por correo, redactando cada correo a mano, dándole seguimiento a la respuesta de los centros en caso de necesitarse una reevaluación de los gastos. La idea es hacer un software que no solo junte todas estas actividades en una sola aplicación, sino también que las automatice, permitiéndole a nuestra cliente reducir su carga de trabajo y utilizar una sola aplicación para calcular y/o reevaluar los presupuestos y enviar los correos.
 
 ## 1.2 Personas y roles del proyecto
 | Integrantes               | Correo                  | Rol                   |
@@ -14,15 +14,15 @@ El proceso de calcular, enviar, gestionar y evaluar presupuestos para la escuela
 ## 1.3 Público objetivo y contexto
 Nuestro público objetivo son contadores que buscan reducir su carga de trabajo manual, muchas veces estos cálculos son realizados en hojas de Excel, solución la cual es muy efectiva pero puede representar varios problemas al momento de trabajar en equipo o automatizar los procesos de una manera efectiva, nuestro software busca solucionar estos problemas ofreciendo una plataforma que reúna estos procesos en una sola aplicación y también ofrezca una forma de automatizar dichos procesos. En este caso estamos haciendo esta aplicación específicamente para los siguientes usuarios que se encargan de hacer el presupuesto de la escuela de ciencias aplicadas e ingenierías de la universidad EAFIT:
 
-- **Kelly:** Nuestra cliente que busca reducir su carga de trabajo para calcular presupuestos para cada centro de costos, para ello utiliza Excel, archivos se deberían poder importar dentro de nuestro sistema.
-- **Líder centro de costos:** Reciben los presupuestos calculados para su centro de costos enviados por Kelly, ellos en su área están encargados de decidir si hay que reevaluar su presupuesto.
-- **Auxiliar:** Ayudan a Kelly a ajustar los presupuestos de manera que todos los saldos se mantengan en positivo.
+- **Contadores:** Nuestra cliente que busca reducir su carga de trabajo para calcular presupuestos para cada centro de costos, para ello utiliza Excel, archivos se deberían poder importar dentro de nuestro sistema.
+- **Líder centro de costos:** Reciben los presupuestos calculados para su centro de costos enviados por nuestra cliente, ellos en su área están encargados de decidir si hay que reevaluar su presupuesto.
+- **Auxiliar:** Ayudan a nuestra cliente a ajustar los presupuestos de manera que todos los saldos se mantengan en positivo.
 - **Administrador:** Este usuario está encargado de gestionar el resto de usuarios así como sus accesos y permisos dentro de la aplicación.
 
 ## 1.4 Descripción del proceso de interacción
-- **Kelly:** Kelly sube los archivos de Excel con los datos extraídos de Sipres, luego la aplicación realiza los cálculos de los presupuestos para cada centro de costos, y se le muestra a Kelly en una tabla que puede editar para ajustar los presupuestos manualmente en caso de necesitarlo, luego se le mostrará una interfaz para enviar los correos a cada centro de costo. Luego tendrá otra interfaz que le permita revisar si algún centro de costo ha propuesto alguna modificación.
+- **Contador:** El contador, en este caso nuestra cliente, sube los archivos de Excel con los datos extraídos de Sipres, luego la aplicación realiza los cálculos de los presupuestos para cada centro de costos, y se le muestra a nuestra cliente en una tabla que puede editar para ajustar los presupuestos manualmente en caso de necesitarlo, luego se le mostrará una interfaz para enviar los correos a cada centro de costo. Luego tendrá otra interfaz que le permita revisar si algún centro de costo ha propuesto alguna modificación.
 - **Líder centro de costos:** Adjuntado en el correo se encontrará un link para permitir que visualicen el presupuesto y propongan modificaciones.
-- **Auxiliar:** Tienen acceso a la vista con los presupuestos calculados para poder ayudar a Kelly en caso de necesitar modificaciones manuales.
+- **Auxiliar:** Tienen acceso a la vista con los presupuestos calculados para poder ayudar a nuestra cliente en caso de necesitar modificaciones manuales.
 - **Administrador:** Tiene acceso a toda la aplicación y una interfaz que le permita gestionar los usuarios y sus permisos.
 
 ## 1.5 Glosario de términos
@@ -94,9 +94,9 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 
 ## 3.2 Sprint 1 planning
 Para el siguiente sprint la idea es completar las siguientes historias de usuario, como se muestra en el Story Mapping.
-- RF01: Como Kelly, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
-- RF02: Como Kelly, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
-- RF03: Como Kelly, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
+- RF01: Como contador, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
+- RF02: Como contador, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
+- RF03: Como contador, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
 - RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
 - RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
 - RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
@@ -115,7 +115,7 @@ El producto mínimo viable de Ilumina será una aplicación web que contará con
 
 - **Usuarios y concurrencia**
   - Usuarios totales estimados: **25–50**  
-    - 1 Admin, 1–2 Kelly (operación), **2–6** Auxiliares, **20–40** Líderes de Centro de Costo.
+    - 1 Admin, 1–2 contador (operación), **2–6** Auxiliares, **20–40** Líderes de Centro de Costo.
   - Concurrencia pico: **8–12** usuarios simultáneos (RNF03).
   - Sesiones diarias: **60–120**.
 
@@ -162,7 +162,7 @@ El sistema se compone de varios **módulos** o **componentes** que trabajan de f
 ---
 
 ### 1. Interfaz de Usuario (Frontend)
-- **Función**: Proporcionar a los distintos usuarios (Kelly, líderes de centro de costo, auxiliares, administrador) una interfaz gráfica para cargar archivos, consultar presupuestos, hacer modificaciones y enviar/revisar notificaciones.
+- **Función**: Proporcionar a los distintos usuarios (contador, líderes de centro de costo, auxiliares, administrador) una interfaz gráfica para cargar archivos, consultar presupuestos, hacer modificaciones y enviar/revisar notificaciones.
 - **Tecnologías**:  
   - **React.js** para la construcción de interfaces de usuario dinámicas y modulares.  
   - **Vite** como *bundler* para optimizar el rendimiento en desarrollo y producción.  
@@ -181,7 +181,7 @@ El sistema se compone de varios **módulos** o **componentes** que trabajan de f
 ---
 
 ### 3. Módulo de Flujo de Trabajo
-- **Función**: Gestionar las propuestas de modificación realizadas por los líderes de centro de costo, permitir a Kelly y a los auxiliares revisarlas, y enviar notificaciones automáticas o manuales.
+- **Función**: Gestionar las propuestas de modificación realizadas por los líderes de centro de costo, permitir a los contadores y a los auxiliares revisarlas, y enviar notificaciones automáticas o manuales.
 - **Tecnologías**:  
   - **Django + DRF** para la lógica de negocio y la exposición de endpoints.  
   - **Celery** para tareas en segundo plano (envío masivo de correos).  
@@ -190,7 +190,7 @@ El sistema se compone de varios **módulos** o **componentes** que trabajan de f
 ---
 
 ### 4. Módulo de Gestión de Usuarios y Roles
-- **Función**: Controlar la autenticación (login) y autorización (permisos) de los usuarios. Definir roles como Administrador, Kelly, Auxiliar y Líder de Centro de Costo.
+- **Función**: Controlar la autenticación (login) y autorización (permisos) de los usuarios. Definir roles como Administrador, Contador, Auxiliar y Líder de Centro de Costo.
 - **Tecnologías**:  
   - **Django Authentication System** para gestión de credenciales.  
   - **Django REST Framework SimpleJWT** para autenticación basada en *tokens JWT*.
