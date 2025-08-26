@@ -113,6 +113,36 @@
 * _El proyecto sigue un estándar oficial del lenguaje/framework/comunidad?_
 * _¿Se documentó en la Wiki el estándar seguido y su justificación?_
 
+### Control de Versiones
+- Los commits deben ser claros sobre que cambios se hicieron.
+
+### Estándares de Código
+#### Modelos 
+- Los nombres de las clases deben ir en singular
+
+#### Vistas
+- Usar `class-based views`
+- Usar el ORM de Django y `QuerySet`
+- Poner solo CRUD en las vistas, evitar poner mucha lógica de negocio(usar `utils.py`)
+
+#### Templates
+- Extender del template `base.html`
+- Evitar hacer consultas a la base de datos
+
+#### Rutas
+- No poner logica en las rutas.
+
+#### Variables y Clases
+- Usar nombres claros para las variables.
+- Las variables y clases deben estar en ingles.
+- Usar `PascalCase` para las clases.
+- Usar `snake_case` para las variables.
+- Usar Mayusculas para las constantes
+
+
+### Estructura del Proyecto
+- Seguir la estructura recomendada de Django
+
 ## 8.2 Análisis Estático de Código
 * _¿Se utiliza al menos una herramienta de análisis estático correctamente integrada al flujo de trabajo y configurada por el equipo?_
 * _¿Se documentó en la Wiki la configuración usada para la(s) herramienta(s) y su justificación?_
