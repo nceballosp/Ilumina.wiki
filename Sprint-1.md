@@ -1,17 +1,22 @@
 # 1. Sección 1 - Resumen ejecutivo
 ## 1.1 Descripción del Negocio
-* _Claridad y concisión en la descripción del negocio._
-* _¿Se comprende la propuesta de valor?_
-* _¿Está claro el problema que resuelve el negocio?_
+El proceso de presupuestación en la Escuela de Ciencias Aplicadas e Ingeniería de EAFIT es muy manual, ya que requiere consolidar demasiados datos en un Excel, generar presupuestos para más de 100 centros de costos, enviar correos personalizados a coordinadores y dar seguimiento a solicitudes de modificación.
+
+La propuesta de valor de este software es automatizar toda la planeación, envío, gestión y análisis presupuestal en una sola aplicación y así darle una solución personalizada a nuestro cliente.
+
+Esto permite que todas las personas que están involucradas en la generación del presupuesto tengan una menor carga operativa, y de esta forma minimizar errores manuales y aumentar la eficiencia del proceso presupuestal.
 
 ## 1.2 Fundadores/Equipo de Gestión
 * _Experiencia relevante del equipo._
 * _Coherencia y complementariedad de habilidades_
 
 ## 1.3 Productos/Servicios
-* _Innovación y diferenciación de los productos/servicios._
-* _¿Están alineados con las necesidades del mercado_
-* _objetivo?_
+*Producto:* Plataforma web que automatiza el proceso presupuestal.
+
+Es un producto innovador y diferente ya que tiene la integración con Sipres, que es una plataforma propia de la universidad. Aparte de esto tiene la generación automática de presupuestos para múltiples centros de costos, envío automático de correos con plantillas personalizadas, dashboard visual de ejecución y rentabilidad y finalmente gestión de solicitudes y reevaluaciones dentro de la aplicación.
+
+Innovación: actualmente el proceso se hace en Excel y correos, la app unifica todo esto y automatiza.
+Alineación con el mercado: dirigido a contadores y administradores de universidades u organizaciones con múltiples centros de costos o que tengan un área de contabilidad.
 
 ## 1.4 Mercado Objetivo
 * _Identificación clara del mercado objetivo_
@@ -31,7 +36,7 @@
 * _Relevancia de la historia para entender el negocio._
 * _Destacar los hitos importantes en el desarrollo del negocio._
 
-## 2.2 Mision y Vision
+## 2.2 Misión y Visión
 * _Claridad con la propuesta de valor._
 * _Dirección para el negocio a largo plazo._
 
