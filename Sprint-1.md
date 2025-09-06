@@ -23,22 +23,6 @@ Alineación con el mercado: dirigido a contadores y administradores de universid
 * _Identificación clara del mercado objetivo_
 * _Análisis de fortalezas y debilidades comparativas._
 
-**Usuarios:**
-- Contador (responsable de presupuestos).
-- Auxiliares de presupuestos.
-- Líderes de centros de costos.
-- Administrador del sistema.
-
-**Organización objetivo:** 
-- Escuela de Ciencias Aplicadas e Ingeniería de EAFIT (con potencial de escalar a otras facultades y universidades).
-
-**Fortalezas comparativas:**
-- Solución hecha a la medida del proceso de presupuestos universitarios.
-- Ahorro de tiempo significativo y reducción de errores.
-
-**Debilidades:**
-- Alta dependencia inicial de integración con Sipres.
-- Curva de aprendizaje de los usuarios que vienen de Excel.
 
 ## 1.5 Competencia
 * _Claridad y realismo de los objetivos establecidos._
