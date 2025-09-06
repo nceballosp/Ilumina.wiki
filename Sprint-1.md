@@ -1,5 +1,6 @@
 # 1. Sección 1 - Resumen ejecutivo
 ## 1.1 Descripción del Negocio
+
 El proceso de presupuestación en la Escuela de Ciencias Aplicadas e Ingeniería de EAFIT es muy manual, ya que requiere consolidar demasiados datos en un Excel, generar presupuestos para más de 100 centros de costos, enviar correos personalizados a coordinadores y dar seguimiento a solicitudes de modificación.
 
 La propuesta de valor de este software es automatizar toda la planeación, envío, gestión y análisis presupuestal en una sola aplicación y así darle una solución personalizada a nuestro cliente.
@@ -7,31 +8,66 @@ La propuesta de valor de este software es automatizar toda la planeación, enví
 Esto permite que todas las personas que están involucradas en la generación del presupuesto tengan una menor carga operativa, y de esta forma minimizar errores manuales y aumentar la eficiencia del proceso presupuestal.
 
 ## 1.2 Fundadores/Equipo de Gestión
-* _Experiencia relevante del equipo._
-* _Coherencia y complementariedad de habilidades_
+
+**Experiencia:**
+
+El equipo cuenta con conocimientos en metodologías ágiles, UX y desarrollo de software.
+
+**Complementariedad**: 
+
+El equipo cubre gestión, desarrollo, diseño y arquitectura, lo que asegura visión integral del proyecto.
 
 ## 1.3 Productos/Servicios
+
 **Producto:** Plataforma web que automatiza el proceso presupuestal.
 
-Es un producto innovador y diferente ya que tiene la integración con Sipres, que es una plataforma propia de la universidad. Aparte de esto tiene la generación automática de presupuestos para múltiples centros de costos, envío automático de correos con plantillas personalizadas, dashboard visual de ejecución y rentabilidad y finalmente gestión de solicitudes y reevaluaciones dentro de la aplicación.
+Es un producto innovador y diferente ya que tiene la integración con Sipres, que es una plataforma propia de la universidad. Aparte de esto tiene la generación automática de presupuestos para múltiples centros de costos, envío automático de correos con plantillas personalizadas, dashboard visual de ejecución y rentabilidad y finalmente gestión de solicitudes y reevaluaciones dentro de la aplicación. Todo esto se hacia en Excel y por medio de correos, la idea de nuestro producto es unificar todo esto en una sola aplicación.
 
-Innovación: actualmente el proceso se hace en Excel y correos, la app unifica todo esto y automatiza.
-
-Alineación con el mercado: dirigido a contadores y administradores de universidades u organizaciones con múltiples centros de costos o que tengan un área de contabilidad.
+El producto esta alineado con el mercado ya que esta dirigido a contadores y administradores de universidades u organizaciones con múltiples centros de costos o que tengan un área de contabilidad. Todos estos usuarios pueden tener procesos muy manuales, por lo que nuestro producto les puede servir.
 
 ## 1.4 Mercado Objetivo
-* _Identificación clara del mercado objetivo_
-* _Análisis de fortalezas y debilidades comparativas._
 
+**Usuarios directos:**
+
+- Contador (responsable de presupuestos).
+- Auxiliares de presupuestos.
+- Líderes de centros de costos.
+- Administrador del sistema.
+
+En este caso nuestro mercado objetivo es muy especifico, la escuela de ciencias aplicadas e ingeniería de EAFIT, pero nos gustaría que escalara a otras facultades, universidades o incluso a organizaciones con área de contabilidad.
+
+**Fortalezas:**
+
+- Solución hecha específicamente teniendo en cuenta el proceso de presupuesto hecho por la escuela.
+- Ahorro de tiempo significativo y reducción de errores.
+
+**Debilidades:**
+
+- Resistencia al cambio de parte de los usuarios.
 
 ## 1.5 Competencia
-* _Claridad y realismo de los objetivos establecidos._
-* _Coherencia entre los objetivos a corto y largo plazo_
+
+Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplicaciones muy usadas para todo lo que incluye hacer cuentas.
+
+**Diferenciación:**
+
+- Adaptación específica al flujo de presupuestos de EAFIT.
+- Menor complejidad
+- Todo esta en una misma aplicación.
+- Enfoque en automatización de tareas repetitivas y comunicación entre roles.
 
 ## 1.6 Objetivos a Corto y Largo Plazo
-* _Claridad y realismo de los objetivos establecidos._
-* _Coherencia entre los objetivos a corto y largo plazo._
 
+**Corto plazo:**
+
+- Construir un MVP funcional, que genere presupuestos y los envíe por correo automático.
+- Validar la aplicación con los usuarios involucrados.
+- Reducir el tiempo que se invierte en el proceso de presupuestación.
+
+**Largo plazo:**
+
+- Escalar la solución a otras facultades dentro de EAFIT.
+- Ofrecer la aplicación como **producto** para otras universidades u organizaciones.
 
 # 2. Sección 2 - Descripción del Negocio
 ## 2.1 Historia y Antecedentes
