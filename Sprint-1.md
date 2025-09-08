@@ -102,8 +102,6 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 
 # 4. Sección 4 - Producto o Servicio
 ## 4.1 Descripción del Producto/Servicio
-* _Claridad en la descripción de características y funcionalidades._
-* _¿Se destacan los beneficios clave para el cliente?_
 
 ### Funcionalidades clave (ligadas a RF):
 
@@ -115,27 +113,117 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 * Dashboards por centro (ejecución, margen, rentabilidad) (RF08, RF11).
 * Usuarios, roles y parámetros de cálculo (IPC, licencias) autogestionables (RF14, RF15).
 
+### Beneficios clave por rol:
+
+* Contador/a: 70–90% menos trabajo manual (plantillas, envíos, seguimiento); menos errores por consolidación automática.
+* Líder de centro: Revisión desde un link único, sin adjuntos dispersos; trazabilidad de solicitudes.
+* Auxiliar: Archivos personalizados y tablero de pendientes; foco en saneamientos.
+* Administrador: Control de accesos/roles y configuración de fórmulas sin depender de TI.
+
 ## 4.2 Propuesta de Valor
 * _Claridad en la propuesta de valor única._
 * _¿Se muestra cómo el producto/servicio resuelve el problema del cliente?_
 
+* Antes: Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
+* Después con Ilumina: Todo en una sola app, flujos guiados, automatizaciones (importación, cálculo, envíos, alertas) y trazabilidad end-to-end.
+* Único y diferencial: Integración con Sipres, dashboards específicos para contabilidad universitaria y flujo de aprobación integrado por rol.
+* Resultado: Menos tiempo operativo, menos errores, mejor visibilidad y decisiones más rápidas.
+
 ## 4.3 Ciclo de la Vida del Producto
 * _Comprensión del ciclo de vida del producto / servicio._
 * _¿Se proponen estrategias para cada etapa del ciclo de vida?_
+
+### Introducción (MVP en una escuela):
+
+* Alcance: RF01–RF03, RF09–RF11, RF14–RF15, RNF01–RNF03.
+* Acciones: pilotos guiados, capacitación a contadores/líderes, soporte cercano, KPIs base (tiempo de consolidación, tiempo de envío, % respuestas en plazo).
+
+### Crecimiento (más facultades):
+
+* Multi-tenant, parametrización avanzada (códigos/planes contables), colas/escala Celery, cuotas y auditoría.
+* Acciones: onboarding estandarizado, playbooks, acuerdos internos de servicio.
+
+### Madurez:
+
+* Reglas de automatización avanzadas (ej. saneamientos sugeridos), analítica histórica y comparativos anuales, SSO institucional.
+* Acciones: governance de datos, reportes ejecutivos, finanzas de producto.
+
+### Extensión / Renovación:
+
+* Integraciones adicionales (p. ej., BI institucional), API pública controlada, librería de plantillas.
+* Plan de sunset/migración si se reemplaza Sipres o cambia normativa.
 
 # 5. Sección 5 - Implementación 
 ## 5.1 Cronograma
 * _Realismo y detalle del cronograma._
 * _¿Se identifican hitos clave y se asignan plazos realistas?_
 
+### Plan sugerido (18 semanas / 9 sprints quincenales):
+
+* S1 (Sem 1–2): RF14, RNF01, setup proyecto (CI/CD, Docker), modelos base (usuarios/roles), diseño UI núcleo.
+* S2 (Sem 3–4): RF01 (importar/consolidar Sipres), validaciones y logs; RNF03 básico (pruebas de concurrencia).
+* S3 (Sem 5–6): RF02 (generación por centro), versionado básico, descarga/preview.
+* S4 (Sem 7–8): RF03, RF09 (envío automático + links firmados), Celery + backend de correo (SES/SendGrid).
+* S5 (Sem 9–10): RF04, RF10, RF12 (gestión de solicitudes, comentarios, alertas), tablero de pendientes de auxiliares.
+* S6 (Sem 11–12): RF06–RF07–RF13 (negativos/saneamientos + envío), RF08–RF11 (dashboards), RF15 (parámetros IPC/licencias).
+* S7 (Sem 13–14): Hardening & performance (p95 API <500 ms, ≥10 concurrentes), observabilidad (logs, métricas, alertas), backups/DR; validación RNF02–RNF04.
+* S8 (Sem 15–16): Piloto/UAT con usuarios reales (1–2 centros), fixes priorizados, manuales y capacitación por rol, revisión de permisos.
+* S9 (Sem 17–18): Go-live controlado + hypercare, monitoreo y post-mortem de salida, definición de backlog v1.1 (multi-facultad opcional).
+
 ## 5.2 Hitos Clave
 * _Importancia y coherencia de los hitos establecidos._
 * _¿Son medibles y alcanzables?_
+
+* H1 – Autenticación & Roles operativos (fin S1): usuarios pueden iniciar sesión y operar según rol (RF14, RNF01).
+* H2 – Ingesta desde Sipres validada (fin S2): 1 archivo de 20 MB se importa y consolida en <10 s con reportes de error (RF01, tiempos objetivo).
+* H3 – Presupuestos por centro generados (fin S3): lote de 30 centros en <60 s, con versionado básico (RF02).
+* H4 – Envío automático por correo (fin S4): lote de 30 correos con adjuntos/links en <5 min vía tareas background; reintentos y tracking (RF03, RNF02).
+* H5 – Flujo de reevaluaciones (fin S5): líder comenta/propone, contador/auxiliar resuelve; alertas automáticas (RF04, RF10, RF12).
+* H6 – Saneamientos & Dashboards (fin S6): filtro de negativos, envío a responsables, dashboard de ejecución/rentabilidad por centro; parámetros editables (RF06–RF08–RF11–RF13–RF15).
+* H7 – Estabilidad & desempeño (fin S7): p95 API <500 ms, 10 usuarios simultáneos sin degradación, observabilidad y disponibilidad simulada (RNF03–RNF04).
+* H8 – UAT/piloto aprobado (fin S8): piloto con usuarios reales (1–2 centros), ≥80% de tareas exitosas, manuales y capacitación por rol cerrados.
+* H9 – Go-live controlado (fin S9): despliegue estable, hypercare 1–2 semanas, post-mortem de salida y backlog v1.1 definido.
 
 ## 5.3 Recursos Necesarios
 * _Identificación clara de recursos necesarios._
 * _¿Se justifica adecuadamente cada recurso?_
 
+### Recursos y justificación:
+
+* Humanos (core del equipo actual):
+Backend (1–2 devs): DRF, Celery, modelado de dominio e integraciones Sipres → crítico para RF01–RF07–RF15.
+
+* Frontend (1 dev + apoyo UX): React/Vite, estados, tablas editables y dashboards → RF02–RF04, RF08–RF11.
+
+* Arquitectura/DevOps (0.5 FTE): CI/CD, contenedores, observabilidad, seguridad JWT → RNF01–RNF04.
+
+* QA/Tester (0.5 FTE): pruebas funcionales, carga y UAT con contadora → reduce riesgo de regresiones.
+
+### Infra & servicios:
+
+* PostgreSQL gestionado (capacidad ~1 GB inicial) → ACID, consultas eficientes (todas las entidades).
+
+* Worker asíncrono (Celery + Redis/RabbitMQ) → envíos masivos y jobs de importación (RNF02).
+
+* Servicio de correo (SES/SendGrid) → entregabilidad, métricas y reintentos (RF03, RF07).
+
+* Almacenamiento de archivos (S3/minio) → Excel fuente, adjuntos y artefactos generados (RF01–RF03).
+
+* Observabilidad (Sentry/ELK + métricas) → diagnóstico de errores y SLOs (RNF03–RNF04).
+
+* CI/CD (GitHub Actions/GitLab CI) → despliegues consistentes; calidad y velocidad de iteración.
+
+* Autenticación JWT + rotación de claves → seguridad y cumplimiento (RNF01).
+
+### Herramientas de desarrollo:
+
+* Pandas + openpyxl → parseo/validación y escritura de Excel a escala (RF01–RF02–RF06).
+
+* Librería de gráficos (Recharts/Chart.js) → dashboards (RF08–RF11).
+
+### Gestión del cambio / capacitación:
+
+Manual rápido por rol + sesiones cortas (1–2 h) → reduce resistencia al cambio y asegura adopción (KPIs de uso).
 
 # 6. Sección 6 - Desarrollo Sprint 1
 ## 6.1 Cumplimiento Funcional
