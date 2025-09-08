@@ -121,8 +121,9 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 * Administrador: Control de accesos/roles y configuración de fórmulas sin depender de TI.
 
 ## 4.2 Propuesta de Valor
-* _Claridad en la propuesta de valor única._
-* _¿Se muestra cómo el producto/servicio resuelve el problema del cliente?_
+
+Nuestra propuesta de valor más grande es hacer un software 100% personalizado para nuestros clientes
+y que durante todo nuestro proceso podamos ver con claridad la evolución, nuestra diferenciación y nuestros resultados.
 
 * Antes: Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
 * Después con Ilumina: Todo en una sola app, flujos guiados, automatizaciones (importación, cálculo, envíos, alertas) y trazabilidad end-to-end.
@@ -130,8 +131,9 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 * Resultado: Menos tiempo operativo, menos errores, mejor visibilidad y decisiones más rápidas.
 
 ## 4.3 Ciclo de la Vida del Producto
-* _Comprensión del ciclo de vida del producto / servicio._
-* _¿Se proponen estrategias para cada etapa del ciclo de vida?_
+
+A continuación mostraremos el ciclo de vida de nuestro producto y servicio, dejando
+claro que si se proponen estrategias para cada etapa del ciclo de vida.
 
 ### Introducción (MVP en una escuela):
 
@@ -155,8 +157,6 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 
 # 5. Sección 5 - Implementación 
 ## 5.1 Cronograma
-* _Realismo y detalle del cronograma._
-* _¿Se identifican hitos clave y se asignan plazos realistas?_
 
 ### Plan sugerido (18 semanas / 9 sprints quincenales):
 
@@ -171,8 +171,6 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 * S9 (Sem 17–18): Go-live controlado + hypercare, monitoreo y post-mortem de salida, definición de backlog v1.1 (multi-facultad opcional).
 
 ## 5.2 Hitos Clave
-* _Importancia y coherencia de los hitos establecidos._
-* _¿Son medibles y alcanzables?_
 
 * H1 – Autenticación & Roles operativos (fin S1): usuarios pueden iniciar sesión y operar según rol (RF14, RNF01).
 * H2 – Ingesta desde Sipres validada (fin S2): 1 archivo de 20 MB se importa y consolida en <10 s con reportes de error (RF01, tiempos objetivo).
@@ -185,19 +183,17 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 * H9 – Go-live controlado (fin S9): despliegue estable, hypercare 1–2 semanas, post-mortem de salida y backlog v1.1 definido.
 
 ## 5.3 Recursos Necesarios
-* _Identificación clara de recursos necesarios._
-* _¿Se justifica adecuadamente cada recurso?_
 
 ### Recursos y justificación:
 
 * Humanos (core del equipo actual):
-Backend (1–2 devs): DRF, Celery, modelado de dominio e integraciones Sipres → crítico para RF01–RF07–RF15.
+Backend (1 devs): DRF, Celery, modelado de dominio e integraciones Sipres → crítico para RF01–RF07–RF15.
 
 * Frontend (1 dev + apoyo UX): React/Vite, estados, tablas editables y dashboards → RF02–RF04, RF08–RF11.
 
-* Arquitectura/DevOps (0.5 FTE): CI/CD, contenedores, observabilidad, seguridad JWT → RNF01–RNF04.
+* Arquitectura/DevOps (1): CI/CD, contenedores, observabilidad, seguridad JWT → RNF01–RNF04.
 
-* QA/Tester (0.5 FTE): pruebas funcionales, carga y UAT con contadora → reduce riesgo de regresiones.
+* QA/Tester (1): pruebas funcionales, carga y UAT con contadora → reduce riesgo de regresiones.
 
 ### Infra & servicios:
 
