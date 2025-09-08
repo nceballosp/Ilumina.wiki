@@ -105,6 +105,16 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 * _Claridad en la descripción de características y funcionalidades._
 * _¿Se destacan los beneficios clave para el cliente?_
 
+### Funcionalidades clave (ligadas a RF):
+
+* Importar & consolidar Sipres (RF01) y generar archivos por centro (RF02).
+* Envío automático de correos con adjuntos y links de revisión (RF03, RF09).
+* Portal para líderes con visualización, comentarios y solicitudes de cambio (RF10).
+* Gestión de reevaluaciones y notificaciones/alertas (RF04, RF12).
+* Detección y envío de cuentas negativas para saneamiento (RF06, RF07, RF13).
+* Dashboards por centro (ejecución, margen, rentabilidad) (RF08, RF11).
+* Usuarios, roles y parámetros de cálculo (IPC, licencias) autogestionables (RF14, RF15).
+
 ## 4.2 Propuesta de Valor
 * _Claridad en la propuesta de valor única._
 * _¿Se muestra cómo el producto/servicio resuelve el problema del cliente?_
