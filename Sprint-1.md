@@ -92,29 +92,38 @@ Ser la solución líder en gestión presupuestal instituciones académicas, ofre
 
 # 3. Sección 3 - Análisis del Mercado
 ## 3.1 Investigación de Mercado
-* _Profundidad y amplitud de la investigación._
 En el sprint pasado, se hizo una investigación exhaustiva sobre 3 diferentes software que pueden ser usados para procesos presupuestales. Estas fueron: excel, QuickBooks, y wave. Se compararon las diferentes cosas que ofrecía cada una con Ilumina, nuestra propuesta de solución. 
-* _¿Se muestran fuentes fiables y actualizadas?_
+
 
 ## 3.2 Segmentación del Mercado 
-* _Claridad en la segmentación del mercado._
-* _Se identifican segmentos específicos y sus necesidades?_
+**Por tipo de institución:**
+* Universidades grandes con múltiples facultades.
+* Instituciones u organizaciones con área de contabilidad.
+
+**Por roles de usuario:**
+* Responsables de presupuestos, que requieren eficiencia y precisión.
+* Auxiliares contables, que apoyan en ajustes y saneamientos.
+* Líderes de centros de costos, que necesitan claridad, acceso rápido y posibilidad de retroalimentar presupuestos.
+* Administradores de sistemas, que controlan accesos y configuraciones.
 
 ## 3.3 Clientes Objetivo 
-* _Comprensión profunda de los clientes objetivo._
-Principalmente está pensado para contadores o personas que estén manejando procesos presupuestales. Cabe aclarar que en este momento el proyecto está diseñado de manera bastante específica ya que es para las necesidades puntuales de nuestra cliente. 
-* _¿Se muestran insights relevantes sobre sus comportamientos y preferencias?_
+Principalmente está pensado para contadores o personas que estén manejando procesos presupuestales. En este momento el proyecto está diseñado de manera específica para las necesidades de nuestra cliente y de la escuela de ciencias aplicadas e ingenierías.
+
+Los clientes secundarios son los actores que interactúan con esos presupuestos.
+
+**Insights:**
+* Los responsables de presupuesto, valoran automatización y reducción de carga manual.
+* Los líderes de centros de costos prefieren interfaces simples y poder visualizar los datos de una mejor forma.
 
 ## 3.4 Análisis de Competencia
-* _Complejidad y detalle del análisis de competencia._
 Aunque sí hay aplicaciones que pueden ser usadas para presupuestos, no satisfacen completamente las necesidades de nuestra cliente. Nuestra propuesta de solución está basada en problemas puntuales que se generan en este proceso. Además, estas aplicaciones no tienen manera de conectarse con los sistemas de la universidad, por lo que no es posible integrarlas de la manera en la que la cliente las necesita. 
-* _¿Se identifican puntos fuertes y débiles de los competidores?_
+
 Principalmente la falta de posibilidad de integrar los sistemas existentes con los de la universidad. Pero se pueden usar como complemento a la hora de hacer las tareas necesarias. Por ejemplo, Excel es una herramienta clave para hacer todos los cálculos y almacenar la información. El problema, es que parte de la información debe ser manipulada y organizada a mano, lo cual se puede prestar para muchos errores. 
 
-# **Sección 4 – Producto o Servicio**
 
+# **Sección 4 – Producto o Servicio**
 ## **4.1 Descripción del Producto/Servicio**
-**Ilumina** es una aplicación web enfocada en contabilidad universitaria que centraliza y automatiza el ciclo de **presupuestación por centro de costos**. La contadora deja de depender de múltiples archivos de Excel y correos manuales y pasa a operar desde una sola plataforma: **importar datos desde Sipres**, **calcular y versionar presupuestos**, **enviarlos a cada líder**, **recibir solicitudes de ajuste** y **darles seguimiento**.
+**Ilumina** es una aplicación web enfocada en contabilidad universitaria que centraliza y automatiza el ciclo de presupuestación por centro de costos. La contadora deja de depender de múltiples archivos de Excel y correos manuales y pasa a operar desde una sola plataforma: importar datos desde Sipres, calcular y versionar presupuestos, enviarlos a cada líder, recibir solicitudes de ajuste y darles seguimiento.
 
 **Funciones clave**
 - **Ingesta desde Sipres** (vía archivos exportados): validación, consolidación y normalización en una base presupuestal única.
@@ -136,9 +145,9 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 
 ## **4.2 Propuesta de Valor**
 - **Antes:** Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
-- **Con Ilumina:** una sola app con **flujos guiados**, automatizaciones (ingesta, cálculo, envíos, alertas) y **trazabilidad de punta a punta**.
-- **Diferencial:** conocimiento del contexto **Sipres**, dashboards y métricas específicas para contabilidad universitaria, y **flujo de aprobación** por rol.
-- **Resultado:** menos tiempo operativo, menos errores, mejor visibilidad y **decisiones más rápidas**.
+- **Con Ilumina:** Todo en una sola app, automatizaciones (ingesta, cálculo, envíos, alertas) y mayor trazabilidad.
+- **Diferencial:** Conocimiento del contexto Sipres, dashboards y métricas específicas para contabilidad universitaria.
+- **Resultado:** Menos tiempo operativo, menos errores, mejor visibilidad y decisiones más rápidas.
 
 ---
 
@@ -249,12 +258,23 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 
 # 6. Sección 6 - Desarrollo Sprint 1
 ## 6.1 Cumplimiento Funcional
-* _¿Las historias de usuario planeadas para el Sprint 1 fueron implementadas correctamente en el MVP1?_
+Los requisitos que teníamos planeadas para este sprint eran los siguientes:
+* RF01: Como contador, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
+* RF02: Como contador, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
+* RF03: Como contador, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
+* RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
+* RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+* RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
+
+No se alcanzaron a completar el RF03, RF14 ni el RNF01, también, consideramos que no era necesario para el MVP. Sin embargo se completo el RNF05: El sistema debe permitir la configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
+
 
 ## 6.2 Gestión Técnico del Desarrollo
-* _Se usaron adecuadamente las herramientas de desarrollo como git?_
-* _¿El repositorio contiene todo el código correspondiente al MVP 1?_
+Usamos herramientas de control de versiones y prácticas recomendadas de desarrollo colaborativo.
 
+Se utilizó Git como sistema de control de versiones, trabajamos en distintas ramas lo que permitió separar el desarrollo de nuevas funcionalidades y corrección de errores (develop) antes de integrarse a la rama principal (main).
+
+El equipo trabajó con un repositorio central en GitHub lo que facilitó la colaboración y el seguimiento de cambios históricos.
 
 # 7. Sección 7 - Casos de Prueba
 ## 7.1 Casos de Pruebas
