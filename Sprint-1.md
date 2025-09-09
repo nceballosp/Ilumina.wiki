@@ -71,19 +71,23 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 
 # 2. Sección 2 - Descripción del Negocio
 ## 2.1 Historia y Antecedentes
-* _Relevancia de la historia para entender el negocio._
-Nuestro cliente de manera global es la Universidad EAFIT, pero específicamente el proceso se debe hacer para los presupuestos de la escuela de ciencias aplicadas e ingeniería de EAFIT. 
-* _Destacar los hitos importantes en el desarrollo del negocio._
+El proceso presupuestal de la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EAFIT ha sido por mucho tiempo manual. La gestión del presupuesto ha recaído en nuestra cliente, quien se encarga de hacer todo el este proceso manualmente, que puede ser tedioso o se puede prestar para que haya errores.
+
+El hito que marca el inicio de este negocio es la decisión de transformar este proceso manual en una solución tecnológica automatizada de todo este proceso.
 
 ## 2.2 Misión y Visión
-* _Claridad con la propuesta de valor._
-Construir una plataforma web que ayude con las tareas relacionadas con el proceso presupuestal y simplifique las tareas de este. 
-* _Dirección para el negocio a largo plazo._
-Escalar la solución a otras facultades de la universidad. Además, poder estandarizar los procesos de la aplicación para poder ofrecerla como producto a otras universidades u organizaciones. 
+**Misión:**
+Construir una plataforma web que automatice las tareas relacionadas con el proceso presupuestal y simplifique las tareas de este, reduciendo la carga manual y mejorando la toma de decisiones financieras.
+
+**Visión:**
+Ser la solución líder en gestión presupuestal instituciones académicas, ofreciendo una plataforma, escalable y fácil de usar que transforme procesos financieros manuales en procesos mas automatizados.
 
 ## 2.3 Valores
-* _Coherencia entre los valores declarados y la operativa del negocio._
-* _¿Se reflejan los valores en la cultura empresarial?_
+* **Eficiencia:** Reducimos tiempo y esfuerzo en tareas manuales.
+* **Transparencia:** Promovemos visibilidad y trazabilidad en el manejo de presupuestos.
+* **Colaboración:** Facilitamos el trabajo coordinado entre los diferentes usuarios de la pagina.
+* **Confiabilidad:** Garantizamos seguridad en los datos y estabilidad en la operación del sistema.
+* **Innovación:** Transformamos un proceso tradicional en un proceso automatizado y fácil de usar.
 
 
 # 3. Sección 3 - Análisis del Mercado
