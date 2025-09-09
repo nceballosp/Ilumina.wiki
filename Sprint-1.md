@@ -72,11 +72,14 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 # 2. Sección 2 - Descripción del Negocio
 ## 2.1 Historia y Antecedentes
 * _Relevancia de la historia para entender el negocio._
+Nuestro cliente de manera global es la Universidad EAFIT, pero específicamente el proceso se debe hacer para los presupuestos de la escuela de ciencias aplicadas e ingeniería de EAFIT. 
 * _Destacar los hitos importantes en el desarrollo del negocio._
 
 ## 2.2 Misión y Visión
 * _Claridad con la propuesta de valor._
+Construir una plataforma web que ayude con las tareas relacionadas con el proceso presupuestal y simplifique las tareas de este. 
 * _Dirección para el negocio a largo plazo._
+Escalar la solución a otras facultades de la universidad. Además, poder estandarizar los procesos de la aplicación para poder ofrecerla como producto a otras universidades u organizaciones. 
 
 ## 2.3 Valores
 * _Coherencia entre los valores declarados y la operativa del negocio._
@@ -94,11 +97,14 @@ Nuestra competencia son aplicaciones como QuickBooks, wave o Excel que son aplic
 
 ## 3.3 Clientes Objetivo 
 * _Comprensión profunda de los clientes objetivo._
+Principalmente está pensado para contadores o personas que estén manejando procesos presupuestales. Cabe aclarar que en este momento el proyecto está diseñado de manera bastante específica ya que es para las necesidades puntuales de nuestra cliente. 
 * _¿Se muestran insights relevantes sobre sus comportamientos y preferencias?_
 
 ## 3.4 Análisis de Competencia
 * _Complejidad y detalle del análisis de competencia._
+Aunque sí hay aplicaciones que pueden ser usadas para presupuestos, no satisfacen completamente las necesidades de nuestra cliente. Nuestra propuesta de solución está basada en problemas puntuales que se generan en este proceso. Además, estas aplicaciones no tienen manera de conectarse con los sistemas de la universidad, por lo que no es posible integrarlas de la manera en la que la cliente las necesita. 
 * _¿Se identifican puntos fuertes y débiles de los competidores?_
+Principalmente la falta de posibilidad de integrar los sistemas existentes con los de la universidad. Pero se pueden usar como complemento a la hora de hacer las tareas necesarias. Por ejemplo, Excel es una herramienta clave para hacer todos los cálculos y almacenar la información. El problema, es que parte de la información debe ser manipulada y organizada a mano, lo cual se puede prestar para muchos errores. 
 
 # 4. Sección 4 - Producto o Servicio
 ## 4.1 Descripción del Producto/Servicio
