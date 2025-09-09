@@ -89,6 +89,7 @@ Escalar la solución a otras facultades de la universidad. Además, poder estand
 # 3. Sección 3 - Análisis del Mercado
 ## 3.1 Investigación de Mercado
 * _Profundidad y amplitud de la investigación._
+En el sprint pasado, se hizo una investigación exhaustiva sobre 3 diferentes software que pueden ser usados para procesos presupuestales. Estas fueron: excel, QuickBooks, y wave. Se compararon las diferentes cosas que ofrecía cada una con Ilumina, nuestra propuesta de solución. 
 * _¿Se muestran fuentes fiables y actualizadas?_
 
 ## 3.2 Segmentación del Mercado 
