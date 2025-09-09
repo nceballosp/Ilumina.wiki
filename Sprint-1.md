@@ -178,7 +178,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 ## **Sección 5 – Implementación**
 
 ## **5.1 Plan de trabajo (enfoque de corto plazo: siguiente incremento)**
-**Evito “9 sprints”.** Presento **fases** con entregables claros y medibles.
 
 **Fase A — Base funcional y seguridad (1–2 semanas)**  
 - Autenticación con **Django Auth** (sesiones/cookies), CSRF y permisos por rol.  
