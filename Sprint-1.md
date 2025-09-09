@@ -110,17 +110,15 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 # 4. Sección 4 - Producto o Servicio
 ## 4.1 Descripción del Producto/Servicio
 
-### Funcionalidades clave (ligadas a RF):
+Ilumina tiene varias funcionalidades claves y beneficios muy notorios para nuestros clientes, entre las funcionalidades tenemos las siguientes:
+* El sistema va a tener una integración con Sipres lo cual es una grán ventaja de especificidad operativa para nuestro cliente.
+* El sistema tendrá la posibilidad de hacer envios automáticos de correos, esto para agilizar procesos muy manuales y repetitivos.
+* El sistema contará con un portal para líderes con opciónes reservadas que les permitirá operar con mayor comodidad.
+* El sistema tendrá un sistema de notificaciones y alertas personalizadas por nuestros clientes, que les permitan un nivel más de especificidad.
+* El sistema contará con un dashboard personalizado que le permitirá a nuestros clientes un mayor control a la hora de hacer sus actividades y además les permitirá el acceso a la información de forma mucho más comoda.
+* El sistema contará con una gestión robusta de los usuarios, roles y parámetros de calculos.
 
-* Importar & consolidar Sipres (RF01) y generar archivos por centro (RF02).
-* Envío automático de correos con adjuntos y links de revisión (RF03, RF09).
-* Portal para líderes con visualización, comentarios y solicitudes de cambio (RF10).
-* Gestión de reevaluaciones y notificaciones/alertas (RF04, RF12).
-* Detección y envío de cuentas negativas para saneamiento (RF06, RF07, RF13).
-* Dashboards por centro (ejecución, margen, rentabilidad) (RF08, RF11).
-* Usuarios, roles y parámetros de cálculo (IPC, licencias) autogestionables (RF14, RF15).
-
-### Beneficios clave por rol:
+Como vemos, estas funcionalidades que describen de manera muy general nuestro sistema brindan muchos beneficios a nuestros clientes. Además de habér beneficios más especificos como lo siguientes: 
 
 * Contador/a: 70–90% menos trabajo manual (plantillas, envíos, seguimiento); menos errores por consolidación automática.
 * Líder de centro: Revisión desde un link único, sin adjuntos dispersos; trazabilidad de solicitudes.
@@ -130,7 +128,7 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 ## 4.2 Propuesta de Valor
 
 Nuestra propuesta de valor más grande es hacer un software 100% personalizado para nuestros clientes
-y que durante todo nuestro proceso podamos ver con claridad la evolución, nuestra diferenciación y nuestros resultados.
+y que durante todo nuestro proceso podamos ver con claridad la evolución, nuestra diferenciación y nuestros resultados, a continuación mencionaré algunos puntos claves que agregan valor a nuestro producto.
 
 * Antes: Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
 * Después con Ilumina: Todo en una sola app, flujos guiados, automatizaciones (importación, cálculo, envíos, alertas) y trazabilidad end-to-end.
@@ -140,27 +138,23 @@ y que durante todo nuestro proceso podamos ver con claridad la evolución, nuest
 ## 4.3 Ciclo de la Vida del Producto
 
 A continuación mostraremos el ciclo de vida de nuestro producto y servicio, dejando
-claro que si se proponen estrategias para cada etapa del ciclo de vida.
+claro que sí se proponen estrategias para cada etapa del ciclo de vida.
 
-### Introducción (MVP en una escuela):
+### Introducción (MVP):
 
-* Alcance: RF01–RF03, RF09–RF11, RF14–RF15, RNF01–RNF03.
-* Acciones: pilotos guiados, capacitación a contadores/líderes, soporte cercano, KPIs base (tiempo de consolidación, tiempo de envío, % respuestas en plazo).
+* Lograr hacer un sistema sencillo que cubra las acciones más basicas del sistema, como la integración con sipres, cálculos básicos e importantes, envío de correos masivos.
 
-### Crecimiento (más facultades):
+### Crecimiento:
 
-* Multi-tenant, parametrización avanzada (códigos/planes contables), colas/escala Celery, cuotas y auditoría.
-* Acciones: onboarding estandarizado, playbooks, acuerdos internos de servicio.
+* El objetvio de este ciclo es poder crecer con el mvp hecho, haciendo modificaciones relevantes pactadas con el cliente, mejorando e integrando nuevas funcionalidades a nuestro sistema.
 
 ### Madurez:
 
-* Reglas de automatización avanzadas (ej. saneamientos sugeridos), analítica histórica y comparativos anuales, SSO institucional.
-* Acciones: governance de datos, reportes ejecutivos, finanzas de producto.
+* Una vez tengamos un sistema bien construido, procederemos a darle los últimos retoques a nuestro sistemas, haciéndolo mas escalable y mejorandole requisitos no funcionales como el rendimiento en si del sistema rendimiento.
 
 ### Extensión / Renovación:
 
-* Integraciones adicionales (p. ej., BI institucional), API pública controlada, librería de plantillas.
-* Plan de sunset/migración si se reemplaza Sipres o cambia normativa.
+* Ya para este punto tendremos un buen sistema y maduro, cumpliendo la funcionalidad a la que fué creada y con un exelente rendimiento en el mercado, para este ciclo buscaremos ampliar el alcance de los clientes que puedan usar esta aplicación, integrandole APIs que puedan ser valiosas a nuestro sistema y haciendo una solución un poco más generica pero útil.
 
 # 5. Sección 5 - Implementación 
 ## 5.1 Cronograma
@@ -168,14 +162,14 @@ claro que si se proponen estrategias para cada etapa del ciclo de vida.
 ### Plan sugerido (18 semanas / 9 sprints quincenales):
 
 * S1 (Sem 1–2): RF14, RNF01, setup proyecto (CI/CD, Docker), modelos base (usuarios/roles), diseño UI núcleo.
-* S2 (Sem 3–4): RF01 (importar/consolidar Sipres), validaciones y logs; RNF03 básico (pruebas de concurrencia).
+* S2 (Sem 3–4): RF01 Implementación con Sipres.
 * S3 (Sem 5–6): RF02 (generación por centro), versionado básico, descarga/preview.
-* S4 (Sem 7–8): RF03, RF09 (envío automático + links firmados), Celery + backend de correo (SES/SendGrid).
+* S4 (Sem 7–8): RF03, RF09 implementar el envío automaticos de correos y automatizarlo
 * S5 (Sem 9–10): RF04, RF10, RF12 (gestión de solicitudes, comentarios, alertas), tablero de pendientes de auxiliares.
-* S6 (Sem 11–12): RF06–RF07–RF13 (negativos/saneamientos + envío), RF08–RF11 (dashboards), RF15 (parámetros IPC/licencias).
-* S7 (Sem 13–14): Hardening & performance (p95 API <500 ms, ≥10 concurrentes), observabilidad (logs, métricas, alertas), backups/DR; validación RNF02–RNF04.
-* S8 (Sem 15–16): Piloto/UAT con usuarios reales (1–2 centros), fixes priorizados, manuales y capacitación por rol, revisión de permisos.
-* S9 (Sem 17–18): Go-live controlado + hypercare, monitoreo y post-mortem de salida, definición de backlog v1.1 (multi-facultad opcional).
+* S6 (Sem 11–12): RF06–RF07–RF13 implementar la dashboard con todas sus funcionalidades RF15 (parámetros IPC/licencias).
+* S7 (Sem 13–14): Validación de requisitos no funcionales, en donde nos encargaremos en mejorar el rendimiento de la página.
+* S8 (Sem 15–16): pruebas antes de salir al mercado, con usuarios y datos generados y también con usuario y datos reales.
+* S9 (Sem 17–18): Una vez se tenga seguridad de nuestro sistema se procederá a desplegar, con un nivel de automatización alto, usando docker y técnicas que nos ofrece github como GitHub Container Registry para tener un control muy alto del versionado y los despliegues y actualizaciones de nuestra aplicación.
 
 ## 5.2 Hitos Clave
 
@@ -194,25 +188,21 @@ claro que si se proponen estrategias para cada etapa del ciclo de vida.
 ### Recursos y justificación:
 
 * Humanos (core del equipo actual):
-Backend (1 devs): DRF, Celery, modelado de dominio e integraciones Sipres → crítico para RF01–RF07–RF15.
+Backend (1 desarrollador): Django, modelado de dominio e integraciones Sipres → crítico para RF01–RF07–RF15.
 
-* Frontend (1 dev + apoyo UX): React/Vite, estados, tablas editables y dashboards → RF02–RF04, RF08–RF11.
+* Frontend (1 desarrollador + apoyo UX): React/Vite, Tailwindcss, estados, tablas editables y dashboards → RF02–RF04, RF08–RF11.
 
-* Arquitectura/DevOps (1): CI/CD, contenedores, observabilidad, seguridad JWT → RNF01–RNF04.
+* Arquitectura/DevOps (1 arquitecto): CI/CD, contenedores, observabilidad, seguridad JWT, despliegue del sistema → RNF01–RNF04.
 
-* QA/Tester (1): pruebas funcionales, carga y UAT con contadora → reduce riesgo de regresiones.
+* QA/Tester (1 tester): pruebas funcionales, carga y UAT con contadora → reduce riesgo de regresiones.
 
 ### Infra & servicios:
 
 * PostgreSQL gestionado (capacidad ~1 GB inicial) → ACID, consultas eficientes (todas las entidades).
 
-* Worker asíncrono (Celery + Redis/RabbitMQ) → envíos masivos y jobs de importación (RNF02).
-
-* Servicio de correo (SES/SendGrid) → entregabilidad, métricas y reintentos (RF03, RF07).
+* Servicio de correo (SMTP por outlook) → entregabilidad, métricas y reintentos (RF03, RF07).
 
 * Almacenamiento de archivos (S3/minio) → Excel fuente, adjuntos y artefactos generados (RF01–RF03).
-
-* Observabilidad (Sentry/ELK + métricas) → diagnóstico de errores y SLOs (RNF03–RNF04).
 
 * CI/CD (GitHub Actions/GitLab CI) → despliegues consistentes; calidad y velocidad de iteración.
 
@@ -223,10 +213,6 @@ Backend (1 devs): DRF, Celery, modelado de dominio e integraciones Sipres → cr
 * Pandas + openpyxl → parseo/validación y escritura de Excel a escala (RF01–RF02–RF06).
 
 * Librería de gráficos (Recharts/Chart.js) → dashboards (RF08–RF11).
-
-### Gestión del cambio / capacitación:
-
-Manual rápido por rol + sesiones cortas (1–2 h) → reduce resistencia al cambio y asegura adopción (KPIs de uso).
 
 # 6. Sección 6 - Desarrollo Sprint 1
 ## 6.1 Cumplimiento Funcional
