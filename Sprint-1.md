@@ -175,7 +175,7 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 
 ---
 
-## **Sección 5 – Implementación**
+# **Sección 5 – Implementación**
 
 ## **5.1 Plan de trabajo (enfoque de corto plazo: siguiente incremento)**
 
