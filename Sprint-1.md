@@ -107,112 +107,142 @@ Aunque sí hay aplicaciones que pueden ser usadas para presupuestos, no satisfac
 * _¿Se identifican puntos fuertes y débiles de los competidores?_
 Principalmente la falta de posibilidad de integrar los sistemas existentes con los de la universidad. Pero se pueden usar como complemento a la hora de hacer las tareas necesarias. Por ejemplo, Excel es una herramienta clave para hacer todos los cálculos y almacenar la información. El problema, es que parte de la información debe ser manipulada y organizada a mano, lo cual se puede prestar para muchos errores. 
 
-# 4. Sección 4 - Producto o Servicio
-## 4.1 Descripción del Producto/Servicio
+## **Sección 4 – Producto o Servicio**
 
-Ilumina tiene varias funcionalidades claves y beneficios muy notorios para nuestros clientes, entre las funcionalidades tenemos las siguientes:
-* El sistema va a tener una integración con Sipres lo cual es una grán ventaja de especificidad operativa para nuestro cliente.
-* El sistema tendrá la posibilidad de hacer envios automáticos de correos, esto para agilizar procesos muy manuales y repetitivos.
-* El sistema contará con un portal para líderes con opciónes reservadas que les permitirá operar con mayor comodidad.
-* El sistema tendrá un sistema de notificaciones y alertas personalizadas por nuestros clientes, que les permitan un nivel más de especificidad.
-* El sistema contará con un dashboard personalizado que le permitirá a nuestros clientes un mayor control a la hora de hacer sus actividades y además les permitirá el acceso a la información de forma mucho más comoda.
-* El sistema contará con una gestión robusta de los usuarios, roles y parámetros de calculos.
+## **4.1 Descripción del Producto/Servicio**
+**Ilumina** es una aplicación web enfocada en contabilidad universitaria que centraliza y automatiza el ciclo de **presupuestación por centro de costos**. La contadora deja de depender de múltiples archivos de Excel y correos manuales y pasa a operar desde una sola plataforma: **importar datos desde Sipres**, **calcular y versionar presupuestos**, **enviarlos a cada líder**, **recibir solicitudes de ajuste** y **darles seguimiento**.
 
-Como vemos, estas funcionalidades que describen de manera muy general nuestro sistema brindan muchos beneficios a nuestros clientes. Además de habér beneficios más especificos como lo siguientes: 
+**Funciones clave**
+- **Ingesta desde Sipres** (vía archivos exportados): validación, consolidación y normalización en una base presupuestal única.
+- **Generación automática** de presupuestos por centro de costos, con **versionado** y trazabilidad de cambios.
+- **Envíos por correo** en lote con adjuntos y/o **enlaces seguros** a un portal para líderes.
+- **Portal de líderes** para revisar el presupuesto y **proponer modificaciones** sin cadenas de correos.
+- **Flujo de trabajo** para que contadora y auxiliares gestionen solicitudes con **notificaciones**.
+- **Saneamientos y alertas** sobre cuentas negativas, con filtros y reportes accionables.
+- **Dashboards** por centro (ejecución, margen, rentabilidad y no ejecutados).
+- **Gestión de usuarios y permisos** por rol dentro de la app.
 
-* Contador/a: 70–90% menos trabajo manual (plantillas, envíos, seguimiento); menos errores por consolidación automática.
-* Líder de centro: Revisión desde un link único, sin adjuntos dispersos; trazabilidad de solicitudes.
-* Auxiliar: Archivos personalizados y tablero de pendientes; foco en saneamientos.
-* Administrador: Control de accesos/roles y configuración de fórmulas sin depender de TI.
+**Beneficios por rol**
+- **Contadora:** 70–90% menos trabajo manual (plantillas, envíos, seguimiento) y menos errores por consolidación automática.
+- **Líder de centro:** revisión desde un **único enlace/portal**, sin adjuntos dispersos y con trazabilidad.
+- **Auxiliar:** archivos personalizados, tablero de pendientes y foco en saneamientos.
+- **Administrador:** control de accesos/roles y configuración de parámetros de cálculo sin depender de TI.
 
-## 4.2 Propuesta de Valor
+---
 
-Nuestra propuesta de valor más grande es hacer un software 100% personalizado para nuestros clientes
-y que durante todo nuestro proceso podamos ver con claridad la evolución, nuestra diferenciación y nuestros resultados, a continuación mencionaré algunos puntos claves que agregan valor a nuestro producto.
+## **4.2 Propuesta de Valor**
+- **Antes:** Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
+- **Con Ilumina:** una sola app con **flujos guiados**, automatizaciones (ingesta, cálculo, envíos, alertas) y **trazabilidad de punta a punta**.
+- **Diferencial:** conocimiento del contexto **Sipres**, dashboards y métricas específicas para contabilidad universitaria, y **flujo de aprobación** por rol.
+- **Resultado:** menos tiempo operativo, menos errores, mejor visibilidad y **decisiones más rápidas**.
 
-* Antes: Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
-* Después con Ilumina: Todo en una sola app, flujos guiados, automatizaciones (importación, cálculo, envíos, alertas) y trazabilidad end-to-end.
-* Único y diferencial: Integración con Sipres, dashboards específicos para contabilidad universitaria y flujo de aprobación integrado por rol.
-* Resultado: Menos tiempo operativo, menos errores, mejor visibilidad y decisiones más rápidas.
+---
 
-## 4.3 Ciclo de la Vida del Producto
+## **4.3 Ciclo de Vida del Producto**
+- **Introducción (MVP):** ingesta desde Sipres (archivos), cálculos base por centro, envíos iniciales y portal mínimo para líderes.
+- **Crecimiento:** ampliar reglas/fórmulas, fortalecer reevaluaciones y notificaciones, y pulir UX.
+- **Madurez:** refinar rendimiento, observabilidad, disponibilidad y gobernanza de datos (versionado/histórico).
+- **Extensión/Renovación:** integraciones adicionales y parametrización avanzada para distintos escenarios académicos.
 
-A continuación mostraremos el ciclo de vida de nuestro producto y servicio, dejando
-claro que sí se proponen estrategias para cada etapa del ciclo de vida.
+---
 
-### Introducción (MVP):
+## **4.4 Descripción de los componentes**
+**Nota de seguridad:** **no** usamos JWT. La autenticación será con **Django Auth (sesiones y cookies seguras)**, protecciones **CSRF** y permisos por rol.
 
-* Lograr hacer un sistema sencillo que cubra las acciones más basicas del sistema, como la integración con sipres, cálculos básicos e importantes, envío de correos masivos.
+**1) Interfaz de Usuario (Frontend)**  
+**Función:** UI para contadora, líderes, auxiliares y administrador: carga de archivos, consulta/edición, envíos y revisión de notificaciones.  
+**Tecnologías:** **React** + **Vite**, **Axios**, **TailwindCSS** o **Bootstrap**.
 
-### Crecimiento:
+**2) API de Gestión de Presupuestos (Backend)**  
+**Función:** recibir solicitudes, procesar datos importados, calcular presupuestos por centro y gestionar su ciclo de vida (creación, edición, versiones, estados).  
+**Tecnologías:** **Django**, **Django REST Framework (DRF)**, **Pandas**.
 
-* El objetvio de este ciclo es poder crecer con el mvp hecho, haciendo modificaciones relevantes pactadas con el cliente, mejorando e integrando nuevas funcionalidades a nuestro sistema.
+**3) Módulo de Flujo de Trabajo**  
+**Función:** gestionar propuestas de modificación, revisión por contadora/auxiliares y notificaciones.  
+**Tecnologías:** **Django + DRF**, **Celery** para tareas en background (envíos masivos, recordatorios), **SMTP** o API (Outlook/SendGrid/SES).
 
-### Madurez:
+**4) Módulo de Gestión de Usuarios y Roles**  
+**Función:** autenticación y autorización por rol (Administrador, Contadora, Auxiliar, Líder de Centro).  
+**Tecnologías:** **Django Authentication System** (sesiones/cookies, CSRF), **Permisos/Groups** de Django y **decoradores DRF**. Enlaces firmados y con expiración para acceso de líderes desde correo cuando aplique.
 
-* Una vez tengamos un sistema bien construido, procederemos a darle los últimos retoques a nuestro sistemas, haciéndolo mas escalable y mejorandole requisitos no funcionales como el rendimiento en si del sistema rendimiento.
+**5) Módulo de Importación de Datos**  
+**Función:** cargar y validar Excel exportados desde Sipres, interpretar estructura y mapear a entidades de dominio.  
+**Tecnologías:** **Pandas** (validación/normalización) + **openpyxl** (lectura/escritura), validadores de esquema y reportes de errores descargables.
 
-### Extensión / Renovación:
+**6) Base de Datos**  
+**Función:** persistencia de presupuestos, usuarios, roles, propuestas, notificaciones e importaciones.  
+**Tecnologías:** **PostgreSQL**, **Django ORM** (migraciones y consultas).
 
-* Ya para este punto tendremos un buen sistema y maduro, cumpliendo la funcionalidad a la que fué creada y con un exelente rendimiento en el mercado, para este ciclo buscaremos ampliar el alcance de los clientes que puedan usar esta aplicación, integrandole APIs que puedan ser valiosas a nuestro sistema y haciendo una solución un poco más generica pero útil.
+---
 
-# 5. Sección 5 - Implementación 
-## 5.1 Cronograma
+## **Sección 5 – Implementación**
 
-### Plan sugerido (18 semanas / 9 sprints quincenales):
+## **5.1 Plan de trabajo (enfoque de corto plazo: siguiente incremento)**
+**Evito “9 sprints”.** Presento **fases** con entregables claros y medibles.
 
-* S1 (Sem 1–2): RF14, RNF01, setup proyecto (CI/CD, Docker), modelos base (usuarios/roles), diseño UI núcleo.
-* S2 (Sem 3–4): RF01 Implementación con Sipres.
-* S3 (Sem 5–6): RF02 (generación por centro), versionado básico, descarga/preview.
-* S4 (Sem 7–8): RF03, RF09 implementar el envío automaticos de correos y automatizarlo
-* S5 (Sem 9–10): RF04, RF10, RF12 (gestión de solicitudes, comentarios, alertas), tablero de pendientes de auxiliares.
-* S6 (Sem 11–12): RF06–RF07–RF13 implementar la dashboard con todas sus funcionalidades RF15 (parámetros IPC/licencias).
-* S7 (Sem 13–14): Validación de requisitos no funcionales, en donde nos encargaremos en mejorar el rendimiento de la página.
-* S8 (Sem 15–16): pruebas antes de salir al mercado, con usuarios y datos generados y también con usuario y datos reales.
-* S9 (Sem 17–18): Una vez se tenga seguridad de nuestro sistema se procederá a desplegar, con un nivel de automatización alto, usando docker y técnicas que nos ofrece github como GitHub Container Registry para tener un control muy alto del versionado y los despliegues y actualizaciones de nuestra aplicación.
+**Fase A — Base funcional y seguridad (1–2 semanas)**  
+- Autenticación con **Django Auth** (sesiones/cookies), CSRF y permisos por rol.  
+- Modelos base (usuarios/roles, centros de costo, presupuestos, versiones).  
+- Semillas de datos y **panel de administración** para gestión inicial.
 
-## 5.2 Hitos Clave
+**Fase B — Ingesta y consolidación de datos (2–3 semanas)**  
+- Carga de Excel desde Sipres (hasta ~20 MB), validación de esquema y mapeo a centros.  
+- Reporte de errores descargable y bitácora de importación.  
+- Consolidación en **base presupuestal** consultable.
 
-* H1 – Autenticación & Roles operativos (fin S1): usuarios pueden iniciar sesión y operar según rol (RF14, RNF01).
-* H2 – Ingesta desde Sipres validada (fin S2): 1 archivo de 20 MB se importa y consolida en <10 s con reportes de error (RF01, tiempos objetivo).
-* H3 – Presupuestos por centro generados (fin S3): lote de 30 centros en <60 s, con versionado básico (RF02).
-* H4 – Envío automático por correo (fin S4): lote de 30 correos con adjuntos/links en <5 min vía tareas background; reintentos y tracking (RF03, RNF02).
-* H5 – Flujo de reevaluaciones (fin S5): líder comenta/propone, contador/auxiliar resuelve; alertas automáticas (RF04, RF10, RF12).
-* H6 – Saneamientos & Dashboards (fin S6): filtro de negativos, envío a responsables, dashboard de ejecución/rentabilidad por centro; parámetros editables (RF06–RF08–RF11–RF13–RF15).
-* H7 – Estabilidad & desempeño (fin S7): p95 API <500 ms, 10 usuarios simultáneos sin degradación, observabilidad y disponibilidad simulada (RNF03–RNF04).
-* H8 – UAT/piloto aprobado (fin S8): piloto con usuarios reales (1–2 centros), ≥80% de tareas exitosas, manuales y capacitación por rol cerrados.
-* H9 – Go-live controlado (fin S9): despliegue estable, hypercare 1–2 semanas, post-mortem de salida y backlog v1.1 definido.
+**Fase C — Cálculo y versionado de presupuestos (2 semanas)**  
+- Reglas de cálculo iniciales (configurables por administrador).  
+- **Generación por centro** y **versionado** con auditoría mínima.  
+- Exportación/descarga por centro (Excel/PDF opcional).
 
-## 5.3 Recursos Necesarios
+**Fase D — Envíos y portal de líderes (2 semanas)**  
+- Plantillas de correo, cola con **Celery** y métricas de envío.  
+- Enlaces firmados y caducables para que líderes revisen su presupuesto.  
+- Vista del líder (solo lectura + comentarios/sugerencias).
 
-### Recursos y justificación:
+**Fase E — Reevaluaciones, alertas y saneamientos (2–3 semanas)**  
+- Flujo de comentarios/propuestas y tablero de pendientes para auxiliares.  
+- **Filtros de negativos** y envíos automáticos a responsables.  
+- **Dashboard** inicial de ejecución por centro.
 
-* Humanos (core del equipo actual):
-Backend (1 desarrollador): Django, modelado de dominio e integraciones Sipres → crítico para RF01–RF07–RF15.
+**Fase F — Calidad, rendimiento y piloto (1–2 semanas)**  
+- Pruebas funcionales y de carga (objetivos: **p95 API < 500 ms; concurrencia ≥ 10 usuarios**).  
+- Piloto con datos reales en pocos centros; ajustes y checklist para go-live.
 
-* Frontend (1 desarrollador + apoyo UX): React/Vite, Tailwindcss, estados, tablas editables y dashboards → RF02–RF04, RF08–RF11.
+> Las duraciones son estimadas y se refinan con feedback de la clienta y datos reales.
 
-* Arquitectura/DevOps (1 arquitecto): CI/CD, contenedores, observabilidad, seguridad JWT, despliegue del sistema → RNF01–RNF04.
+---
 
-* QA/Tester (1 tester): pruebas funcionales, carga y UAT con contadora → reduce riesgo de regresiones.
+## **5.2 Hitos clave**
+- **H1 – Autenticación & Roles (Fase A):** ingreso por sesión, permisos por rol y panel admin operativo.  
+- **H2 – Ingesta validada (Fase B):** importar un archivo de ~20 MB en < 10 s con reporte de validación.  
+- **H3 – Presupuestos por centro (Fase C):** lote de 30 centros en < 60 s con versionado básico.  
+- **H4 – Envío por correo (Fase D):** lote de 30 correos en < 5 min vía Celery, con reintentos y tracking.  
+- **H5 – Reevaluaciones y alertas (Fase E):** líder comenta; contadora/auxiliar resuelven con notificaciones.  
+- **H6 – Saneamientos & Dashboard (Fase E):** filtro de negativos + tablero de ejecución/rentabilidad por centro.  
+- **H7 – Piloto aprobado (Fase F):** ≥ 80% de tareas exitosas en 1–2 centros; manuales breves por rol.
 
-### Infra & servicios:
+---
 
-* PostgreSQL gestionado (capacidad ~1 GB inicial) → ACID, consultas eficientes (todas las entidades).
+## **5.3 Recursos necesarios**
 
-* Servicio de correo (SMTP por outlook) → entregabilidad, métricas y reintentos (RF03, RF07).
+**Equipo (núcleo actual)**
+- **Backend (1):** Django/DRF, modelado de dominio, ingesta desde Sipres, reglas de cálculo y Celery.  
+- **Frontend (1 + apoyo UX):** React/Vite, Tailwind/Bootstrap, tablas editables y dashboards.  
+- **Arquitectura/DevOps (1):** CI/CD, contenedores, observabilidad, **seguridad con Django Auth (sesiones, CSRF, cookies seguras)** y despliegue.  
+- **QA/Tester (1):** pruebas funcionales/carga y acompañamiento de UAT con la contadora.
 
-* Almacenamiento de archivos (S3/minio) → Excel fuente, adjuntos y artefactos generados (RF01–RF03).
+**Infra y servicios**
+- **PostgreSQL** gestionado (~1 GB inicial).  
+- **Correo** (SMTP Outlook o API equivalente) con métricas y reintentos.  
+- **Almacenamiento** (S3/MinIO) para Excel fuente, adjuntos y artefactos generados.  
+- **CI/CD** (GitHub Actions/GitLab CI) para despliegues consistentes.
 
-* CI/CD (GitHub Actions/GitLab CI) → despliegues consistentes; calidad y velocidad de iteración.
+**Herramientas de desarrollo**
+- **Pandas + openpyxl** para parseo/validación/escritura de Excel.  
+- **Recharts/Chart.js** para dashboards.  
+- **Sentry/Logging estructurado** (opcional) para observabilidad.
 
-* Autenticación JWT + rotación de claves → seguridad y cumplimiento (RNF01).
-
-### Herramientas de desarrollo:
-
-* Pandas + openpyxl → parseo/validación y escritura de Excel a escala (RF01–RF02–RF06).
-
-* Librería de gráficos (Recharts/Chart.js) → dashboards (RF08–RF11).
 
 # 6. Sección 6 - Desarrollo Sprint 1
 ## 6.1 Cumplimiento Funcional
