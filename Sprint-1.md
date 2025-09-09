@@ -401,3 +401,21 @@ Se evidencia poca interacción las primeras semanas debido a que surgieron dudas
     
 ![second-meeting](https://github.com/user-attachments/assets/9993c850-3787-45dd-aaa8-50be6b2e5fdf)
 
+### Tercera Reunión  
+
+**Fecha y hora**
+- Septiembre 9, 2025 de 09:00 AM a 10:00 AM.  
+  
+**Herramientas o Técnicas**
+- Hicimos uso de teams para la creación de la reunión de manera virtual.  
+  
+**Conflictos o Problemas**
+- Durante la reunión no se presentó ningún tipo de problema. El equipo se encuentra conforme con lo dispuesto a presentar para el Sprint 1 a pesar de que no se lograron implementar todos los requisitos establecidos para este sprint 
+  
+**Asunto**
+- Gracias a la disponibilidad de nuestra cliente, pudimos mostrarle como ibamos y que teniamos para esta entrega, además pudimos aclarar ciertas dudas que podian llegar a entorpecer más adelante el desarrollo.
+  
+**Evidencia**
+    
+![third-meeting](https://github.com/user-attachments/assets/b0f60d65-59ec-4acd-81cb-d88c2f784fac)
+
