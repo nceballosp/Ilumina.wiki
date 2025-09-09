@@ -141,7 +141,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 - **Auxiliar:** archivos personalizados, tablero de pendientes y foco en saneamientos.
 - **Administrador:** control de accesos/roles y configuración de parámetros de cálculo sin depender de TI.
 
----
 
 ## **4.2 Propuesta de Valor**
 - **Antes:** Excel + correo manual → documentos dispersos, duplicidad, errores y seguimiento informal.
@@ -149,7 +148,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 - **Diferencial:** Conocimiento del contexto Sipres, dashboards y métricas específicas para contabilidad universitaria.
 - **Resultado:** Menos tiempo operativo, menos errores, mejor visibilidad y decisiones más rápidas.
 
----
 
 ## **4.3 Ciclo de Vida del Producto**
 - **Introducción (MVP):** ingesta desde Sipres (archivos), cálculos base por centro, envíos iniciales y portal mínimo para líderes.
@@ -157,7 +155,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 - **Madurez:** refinar rendimiento, observabilidad, disponibilidad y gobernanza de datos (versionado/histórico).
 - **Extensión/Renovación:** integraciones adicionales y parametrización avanzada para distintos escenarios académicos.
 
----
 
 ## **4.4 Descripción de los componentes**
 **Nota de seguridad:** **no** usamos JWT. La autenticación será con **Django Auth (sesiones y cookies seguras)**, protecciones **CSRF** y permisos por rol.
@@ -186,7 +183,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 **Función:** persistencia de presupuestos, usuarios, roles, propuestas, notificaciones e importaciones.  
 **Tecnologías:** **PostgreSQL**, **Django ORM** (migraciones y consultas).
 
----
 
 # **Sección 5 – Implementación**
 
@@ -223,7 +219,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 
 > Las duraciones son estimadas y se refinan con feedback de la clienta y datos reales.
 
----
 
 ## **5.2 Hitos clave**
 - **H1 – Autenticación & Roles (Fase A):** ingreso por sesión, permisos por rol y panel admin operativo.  
@@ -234,7 +229,6 @@ Principalmente la falta de posibilidad de integrar los sistemas existentes con l
 - **H6 – Saneamientos & Dashboard (Fase E):** filtro de negativos + tablero de ejecución/rentabilidad por centro.  
 - **H7 – Piloto aprobado (Fase F):** ≥ 80% de tareas exitosas en 1–2 centros; manuales breves por rol.
 
----
 
 ## **5.3 Recursos necesarios**
 
@@ -263,7 +257,7 @@ Los requisitos que teníamos planeadas para este sprint eran los siguientes:
 * RF02: Como contador, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
 * RF03: Como contador, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
 * RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
-* RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+* RF15: Como usuario, quiero poder descargar el archivo del presupuesto generado, para poder tener el archivo guardado en local.
 * RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
 
 No se alcanzaron a completar el RF03, RF14 ni el RNF01, también, consideramos que no era necesario para el MVP. Sin embargo se completo el RNF05: El sistema debe permitir la configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
@@ -278,9 +272,55 @@ El equipo trabajó con un repositorio central en GitHub lo que facilitó la cola
 
 # 7. Sección 7 - Casos de Prueba
 ## 7.1 Casos de Pruebas
-* _Las historias de usuario (HU) del Sprint 1 tienen criterios de aceptación y CP funcional asociados en la herramienta de gestión de proyectos._
-* _Los CP se insertan asociados a las historias de usuario y a sus criterios de aceptación._
-* _Los criterios de aceptación se redactan de forma similar al siguiente ejemplo:“Dada la situación xxxx, cuándo se produce el xxxx acontecimiento debe pasar xxxxx”._
+Todas las historias de usuario tienen sus respectivos criterios de aceptación y casos de prueba, se pueden ver en el backlog.
+
+Específicamente para los requisitos que logramos completar: 
+
+**RF01: Descarga y consolidación de datos de Sipres**
+
+- **Criterios de Aceptación:**
+    - El sistema debe consolidar los datos del rango de años elegido en una sola base estructurada.
+    - Si la descarga falla, el sistema debe mostrar un mensaje de error y reintentar el proceso.
+    - La base debe guardarse en la aplicación y estar disponible para futuras consultas.
+
+- **Casos de Prueba:**
+    - Precondición: Usuario autenticado y archivo válido de Sipres disponible. Acción: Subir archivo y ejecutar la generación. Resultado esperado: Se genera una base consolidada sin duplicados ni errores, guardada en la aplicación para futuras consultas.
+    - Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
+
+
+**RF02: Generar automáticamente archivos de presupuesto por cada centro de costos.**
+
+- **Criterios de Aceptación:**
+
+    - Dado que Kelly tiene cargada la base del presupuesto, cuando se solicite generar archivos, el sistema debe generar uno por cada centro de costos.
+    - Cada archivo debe contener los datos del presupuesto, licencias, IPC proyectado y referencias.
+    - El sistema debe evitar duplicados y nombrar los archivos de forma clara.
+
+- **Casos de Prueba:**
+    - Precondición: Base presupuestal consolidada cargada en el sistema. Acción: Ejecutar la opción “Generar Presupuestos Individuales”. Resultado esperado: Se crea un archivo por cada centro de costos, sin duplicados y con nombres claros
+
+
+**RF15: Exportación del presupuesto a Excel** 
+- **Criterios de Aceptación**
+    - Dado que el presupuesto ya fue generado, cuando el usuario seleccione la opción "Exportar", entonces el sistema debe descargar el archivo en formato válido.
+    - Dado que el archivo se descargue, cuando se guarde en el dispositivo, entonces el usuario debe poder abrirlo sin errores.
+
+- **Casos de Prueba:**
+    - Precondición: Presupuesto generado. Acción: Usuario hace clic en “Exportar”. Resultado esperado: Se descarga un Excel y se guarda en la carpeta de descargas.
+    - Precondición: Archivo descargado. Acción: Usuario abre el archivo con Excel. Resultado esperado: El archivo abre correctamente y muestra los datos del presupuesto.
+
+
+**RNF05: Configuración de fórmulas presupuestales (IPC)**
+- **Criterios de Aceptación**
+  - La interfaz de configuración debe permitir modificar valores como IPC
+  - Los cambios deben aplicarse a nuevos cálculos.
+
+- **Casos de Prueba:**
+  - Precondición: Usuario autenticado. Acción: Ingresar al módulo de generar presupuesto, modificar el valor de IPC y guardar los cambios. Resultado esperado: El nuevo valor de IPC se aplica en los cálculos futuros y se refleja en los reportes generados.
+
+
+[Backlog](https://github.com/users/nceballosp/projects/3/views/1)
+
 
 ## 7.2 Ejecución de Pruebas y Errores
 * _¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado?_
@@ -339,7 +379,6 @@ Estos criterios están documentados en la Wiki para garantizar que cualquier mie
   - `/components` → componentes reutilizables.  
   - `/pages` → vistas principales de la aplicación.    
 
----
 
 ## 8.2 Análisis Estático de Código  
 
