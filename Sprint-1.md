@@ -316,4 +316,48 @@ Se utilizan herramientas de análisis estático para garantizar calidad y consis
 Estas herramientas están integradas al flujo de trabajo y deben ejecutarse antes de hacer commit.  
 La configuración se encuentra documentada en la Wiki para asegurar que todos los miembros del equipo usen la misma base.  
 
+# Sección 9 - Acuerdos con el Cliente y Evidencias de Reuniones
+## 9.1 Acuerdos
+
+Para el Sprint 1 se acordó con el cliente que se llevaría a cabo el desarrollo de la solución para el primer problema, La generación de presupuestos de manera automatica, además de que se le mostraría a este para que estuviera dando la requerida retroalimentación. Aunque con poca disponibilidad, nuestra cliente nos pudo brindar la información necesaria para tener un MVP básico. Durante este Sprint hubo varias reuniones sin evidencia por whatsapp, donde hablabamos de avances y proximos objetivos a completar.
+
+Se evidencia poca interacción las primeras semanas debido a que surgieron dudas con respecto a las tecnologías que se iban a utilizar que no nos permitian avanzar hasta ser solucionadas, ¿Eran compatibles con las tecnologías usadas en la escuela? ¿Había que cambiar de stack?, afortunadamente todas fueron respondidas y aclaradas y esto permitió comenzar con el desarrollo.
+
+## 9.2 Reuniones
+
+### Primera Reunión  
+
+**Fecha y hora**
+- Agosto 31, 2025 de 02:00 PM a 3:00 PM.  
+  
+**Herramientas o Técnicas**
+- Hicimos uso de teams para la creación de la reunión de manera virtual.  
+  
+**Conflictos o Problemas**
+- Poca disponibilidad de nuestra cliente para hacer efectivas retroalimentaciones o adquisición de datos importantes para el desarrollo.
+  
+**Asunto**
+- Sin la cliente, hablamos de los requisitos faltantes, división de tareas restantes y observamos un poco como iba el desarrollo.
+  
+**Evidencia**
+    
+![first-meeting](https://github.com/user-attachments/assets/df8b4a8e-2a3c-463d-8a62-b82fdeb04c22)
+***
+### Segunda Reunión  
+
+**Fecha y hora**
+- Septiembre 5, 2025 de 02:30 PM a 3:30 PM.  
+  
+**Herramientas o Técnicas**
+- Hicimos uso de teams para la creación de la reunión de manera virtual.  
+  
+**Conflictos o Problemas**
+- Durante la reunión no se presentó ningún tipo de problema. El equipo se encuentra conforme con el trabajo que hemos estado haciendo y como lo hemos estado haciendo a pesar de la poca comunicación que al final del sprint se pudo tener con nuestra cliente. 
+  
+**Asunto**
+- Se dejaron claras tareas finales para la presentación y elaboración de documentación del proyecto, quedamos todos al pendiente de una reunión con nuestra cliente para ultimar detalles y mostrar desarrollo.
+  
+**Evidencia**
+    
+![second-meeting](https://github.com/user-attachments/assets/9993c850-3787-45dd-aaa8-50be6b2e5fdf)
 
