@@ -107,7 +107,7 @@ Aunque sí hay aplicaciones que pueden ser usadas para presupuestos, no satisfac
 * _¿Se identifican puntos fuertes y débiles de los competidores?_
 Principalmente la falta de posibilidad de integrar los sistemas existentes con los de la universidad. Pero se pueden usar como complemento a la hora de hacer las tareas necesarias. Por ejemplo, Excel es una herramienta clave para hacer todos los cálculos y almacenar la información. El problema, es que parte de la información debe ser manipulada y organizada a mano, lo cual se puede prestar para muchos errores. 
 
-## **Sección 4 – Producto o Servicio**
+# **Sección 4 – Producto o Servicio**
 
 ## **4.1 Descripción del Producto/Servicio**
 **Ilumina** es una aplicación web enfocada en contabilidad universitaria que centraliza y automatiza el ciclo de **presupuestación por centro de costos**. La contadora deja de depender de múltiples archivos de Excel y correos manuales y pasa a operar desde una sola plataforma: **importar datos desde Sipres**, **calcular y versionar presupuestos**, **enviarlos a cada líder**, **recibir solicitudes de ajuste** y **darles seguimiento**.
