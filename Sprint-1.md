@@ -251,42 +251,69 @@ Manual rápido por rol + sesiones cortas (1–2 h) → reduce resistencia al cam
 * _*Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar_
 
 
-# 8. Sección 8 - Calidad del Software
-## 8.1 Estándar de Nombramiento
-* _El proyecto sigue un estándar oficial del lenguaje/framework/comunidad?_
-* _¿Se documentó en la Wiki el estándar seguido y su justificación?_
+# 8. Sección 8 - Calidad del Software  
 
-### Control de Versiones
-- Los commits deben ser claros sobre que cambios se hicieron.
+## 8.1 Estándar de Nombramiento  
 
-### Estándares de Código
-#### Modelos 
-- Los nombres de las clases deben ir en singular
+El proyecto sigue los **estándares recomendados por Django, Python y la comunidad de React/TypeScript**, además de convenciones propias para mantener el código legible y consistente.  
+Estos criterios están documentados en la Wiki para garantizar que cualquier miembro del equipo pueda seguirlos sin ambigüedades.  
 
-#### Vistas
-- Usar `class-based views`
-- Usar el ORM de Django y `QuerySet`
-- Poner solo CRUD en las vistas, evitar poner mucha lógica de negocio(usar `utils.py`)
+### Control de Versiones  
+- Los **commits** deben ser claros y describir los cambios realizados en presente y de forma breve.  
 
-#### Templates
-- Extender del template `base.html`
-- Evitar hacer consultas a la base de datos
+### Estándares de Código  
 
-#### Rutas
-- No poner logica en las rutas.
+#### Modelos (Django)  
+- Los nombres de las **clases de modelos** deben ir en **singular** (`Account`, `CostCenter`).  
+- Incluir siempre `Meta` con `ordering` e índices cuando aplique.  
 
-#### Variables y Clases
-- Usar nombres claros para las variables.
-- Las variables y clases deben estar en ingles.
-- Usar `PascalCase` para las clases.
-- Usar `snake_case` para las variables.
-- Usar Mayusculas para las constantes
+#### Vistas (Django)  
+- Priorizar el uso de **class-based views**.  
+- Usar el **ORM de Django** y `QuerySet` en lugar de consultas SQL directas.  
+- Mantener las vistas enfocadas en **CRUD básico**; la lógica de negocio debe ir en `utils.py` u otros módulos de soporte.    
 
+#### Rutas (Django)  
+- No incluir lógica de negocio en las rutas (`urls.py`).  
+- Las rutas deben únicamente mapear vistas y organizarse por aplicación.  
 
-### Estructura del Proyecto
-- Seguir la estructura recomendada de Django
+#### Variables y Clases (Python)  
+- Usar **nombres claros y expresivos** para variables, métodos y clases.  
+- Todo el código debe estar escrito en **inglés**.  
+- Convenciones de nombrado:  
+  - Clases → `PascalCase` (`AnnualBudget`).  
+  - Variables y funciones → `snake_case` (`get_budget()`).  
+  - Constantes → `UPPERCASE` (`MAX_FILE_SIZE`).  
 
-## 8.2 Análisis Estático de Código
-* _¿Se utiliza al menos una herramienta de análisis estático correctamente integrada al flujo de trabajo y configurada por el equipo?_
-* _¿Se documentó en la Wiki la configuración usada para la(s) herramienta(s) y su justificación?_
+#### Componentes (React + TSX)  
+- Un componente por archivo, con nombre en **PascalCase** (`Home.tsx`, `Budget.tsx`).  
+- Props tipadas con **TypeScript** usando `interface` o `type`.  
+- Usar **camelCase** para variables, funciones y hooks.  
+- Evitar lógica de negocio en los componentes; mover a **hooks** o **servicios** (`utils/`, `services/`).  
+- Mantener los estilos con **TailwindCSS**, evitando CSS inline innecesario.  
+- Usar `React.FC<Props>` para componentes funcionales cuando aplique.  
+- Nombrar hooks personalizados con prefijo `use` (`useBudgetData`).  
+
+### Estructura del Proyecto  
+- Mantener la **estructura recomendada de Django**: separar `models.py`, `views.py`, `urls.py`, `serializers.py`, `admin.py`, `tests.py`.  
+- Mantener la **estructura recomendada de React**:  
+  - `/components` → componentes reutilizables.  
+  - `/pages` → vistas principales de la aplicación.    
+
+---
+
+## 8.2 Análisis Estático de Código  
+
+Se utilizan herramientas de análisis estático para garantizar calidad y consistencia:  
+
+- **Python / Django**  
+  - `flake8`: validación de estilo según PEP8.  
+  - `mypy`: chequeo de tipos para mayor robustez.  
+
+- **React / TypeScript**  
+  - `eslint`: detección de errores de estilo y convenciones de JS/TS.  
+  - `prettier`: formateo automático de código.  
+
+Estas herramientas están integradas al flujo de trabajo y deben ejecutarse antes de hacer commit.  
+La configuración se encuentra documentada en la Wiki para asegurar que todos los miembros del equipo usen la misma base.  
+
 
