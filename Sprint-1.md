@@ -288,16 +288,16 @@ Específicamente para los requisitos que logramos completar:
     - Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
 
 
-**RF02: Generar automáticamente archivos de presupuesto por cada centro de costos.**
+**RF02: Generar automáticamente archivo de presupuesto.**
 
 - **Criterios de Aceptación:**
 
-    - Dado que Kelly tiene cargada la base del presupuesto, cuando se solicite generar archivos, el sistema debe generar uno por cada centro de costos.
-    - Cada archivo debe contener los datos del presupuesto, licencias, IPC proyectado y referencias.
+    - Dado que se tiene cargada la base del presupuesto, cuando se solicite generar archivos, el sistema debe generar el presupuesto del siguiente año.
+    - El archivo debe contener los datos del presupuesto, licencias, IPC proyectado y referencias.
     - El sistema debe evitar duplicados y nombrar los archivos de forma clara.
 
 - **Casos de Prueba:**
-    - Precondición: Base presupuestal consolidada cargada en el sistema. Acción: Ejecutar la opción “Generar Presupuestos Individuales”. Resultado esperado: Se crea un archivo por cada centro de costos, sin duplicados y con nombres claros
+    - Precondición: Base presupuestal consolidada cargada en el sistema. Acción: Ejecutar la opción “Generar Presupuestos”. Resultado esperado: Se crea un archivo por cada centro de costos, sin duplicados y con nombres claros
 
 
 **RF15: Exportación del presupuesto a Excel** 
@@ -323,13 +323,35 @@ Específicamente para los requisitos que logramos completar:
 
 
 ## 7.2 Ejecución de Pruebas y Errores
-* _¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado?_
-* _Hay reporte de errores? Los errores deben verse reflejados como bugs en la herramienta de gestión de proyectos en caso de encontrar alguno al ejecutar los casos de prueba, cuya ejecución debe estar igualmente documentada_
+- **RF01**
+    - Precondición: Usuario autenticado y archivo válido de Sipres disponible. Acción: Subir archivo y ejecutar la generación. Resultado esperado: Se genera una base consolidada sin duplicados ni errores, guardada en la aplicación para futuras consultas.
+<img width="1863" alt="image" src="https://github.com/user-attachments/assets/e8211d91-d7bb-41cc-9dc6-531708369fbd" />
+<img width="1828" alt="image" src="https://github.com/user-attachments/assets/2bd37cc4-8917-4c2c-8a75-e83b9c30ad8c" />
+
+    - Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
+
+Bug: Se hizo la acción pero no pasa el resultado esperado.
+
+- **RF02:**
+    - Precondición: Base presupuestal consolidada cargada en el sistema. Acción: Ejecutar la opción “Generar Presupuesto”. Resultado esperado: Se crea un archivo por cada centro de costos, sin duplicados y con nombres claros
+<img width="478" alt="image" src="https://github.com/user-attachments/assets/ab60e23e-d612-43ec-a5fd-4e62f7838db5" />
+
+- **RF15:** 
+    - Precondición: Presupuesto generado. Acción: Usuario hace clic en “Exportar”. Resultado esperado: Se descarga un Excel y se guarda en la carpeta de descargas.
+<img width="1850" alt="image" src="https://github.com/user-attachments/assets/c0caa8ee-36d2-4204-b05d-5fd904933adb" />
+
+    - Precondición: Archivo descargado. Acción: Usuario abre el archivo con Excel. Resultado esperado: El archivo abre correctamente y muestra los datos del presupuesto.
+<img width="1425" height="944" alt="image" src="https://github.com/user-attachments/assets/447d104b-471e-442e-acd8-5a631f17b85b" />
+
+
+- **RNF05:**
+  - Precondición: Usuario autenticado. Acción: Ingresar al módulo de generar presupuesto, modificar el valor de IPC y guardar los cambios. Resultado esperado: El nuevo valor de IPC se aplica en los cálculos futuros y se refleja en los reportes generados.
+<img width="1820" alt="image" src="https://github.com/user-attachments/assets/23424b0d-a2a4-43f3-b21f-ea7e23ce76c9" />
+
 
 ## 7.3 Conexión HU-CP-Errores
-* _¿Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error?_
-* _*Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar_
-
+Cada historia de usuario (HU) tiene asociados criterios de aceptación y al menos un caso de prueba (CP) que valida dichos criterios.
+Durante la ejecución de los casos de prueba, si un CP no cumple con el resultado esperado, se genera un bug.
 
 # 8. Sección 8 - Calidad del Software  
 
