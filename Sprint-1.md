@@ -325,10 +325,12 @@ Específicamente para los requisitos que logramos completar:
 ## 7.2 Ejecución de Pruebas y Errores
 - **RF01**
     - Precondición: Usuario autenticado y archivo válido de Sipres disponible. Acción: Subir archivo y ejecutar la generación. Resultado esperado: Se genera una base consolidada sin duplicados ni errores, guardada en la aplicación para futuras consultas.
+
 <img width="1863" alt="image" src="https://github.com/user-attachments/assets/e8211d91-d7bb-41cc-9dc6-531708369fbd" />
 <img width="1828" alt="image" src="https://github.com/user-attachments/assets/2bd37cc4-8917-4c2c-8a75-e83b9c30ad8c" />
 
-    - Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
+
+* * Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
 
 Bug: Se hizo la acción pero no pasa el resultado esperado.
 
