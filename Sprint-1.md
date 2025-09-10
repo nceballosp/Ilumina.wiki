@@ -341,13 +341,12 @@ Bug: Se hizo la acción pero no pasa el resultado esperado.
 <img width="1850" alt="image" src="https://github.com/user-attachments/assets/c0caa8ee-36d2-4204-b05d-5fd904933adb" />
 
     - Precondición: Archivo descargado. Acción: Usuario abre el archivo con Excel. Resultado esperado: El archivo abre correctamente y muestra los datos del presupuesto.
-<img width="1425" height="944" alt="image" src="https://github.com/user-attachments/assets/447d104b-471e-442e-acd8-5a631f17b85b" />
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/447d104b-471e-442e-acd8-5a631f17b85b" />
 
 
 - **RNF05:**
   - Precondición: Usuario autenticado. Acción: Ingresar al módulo de generar presupuesto, modificar el valor de IPC y guardar los cambios. Resultado esperado: El nuevo valor de IPC se aplica en los cálculos futuros y se refleja en los reportes generados.
-<img width="1820" alt="image" src="https://github.com/user-attachments/assets/23424b0d-a2a4-43f3-b21f-ea7e23ce76c9" />
-
+<img width="1825" alt="image" src="https://github.com/user-attachments/assets/08f3e7c9-3629-46b9-9fc9-1e031cac2b7b" />
 
 ## 7.3 Conexión HU-CP-Errores
 Cada historia de usuario (HU) tiene asociados criterios de aceptación y al menos un caso de prueba (CP) que valida dichos criterios.
