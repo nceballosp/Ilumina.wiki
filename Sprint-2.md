@@ -99,21 +99,72 @@ Una vez desarrollado el MVP, se estima un costo mensual de mantenimiento y opera
 
 # 5. Sección 5 - Protocolo Pruebas de Usabilidad
 ## 5.1 Tareas
+Las tareas están redactadas de forma comprensible.
+Las tareas representan objetivos reales del usuario.
+
 ## 5.2 Hipótesis y Preguntas
+Las hipótesis están formuladas con base en el diseño o supuestos
+previos.
+Las preguntas de investigación están alineadas con las tareas.
+Los criterios de evaluación son medibles (p. ej. tiempo, tasa de
+éxito, errores, satisfacción).
+
 
 # 6. Sección 6 - Pruebas Automáticas de Software
+El proyecto debe tener una estrategia de pruebas automáticas que garanticen la
+calidad y el buen funcionamiento de la aplicación.
+Documentar la estrategia que se va a usar usando la siguiente tabla:
+
+La funcionalidad que va a
+ser probada, por ejemplo:
+● Algoritmo
+● Funcionalidad
+● Historia de Usuario
+● Flujo completo
+● Integración entre
+Componentes
+
+Unitarias
+● Propiedades
+● Escenarios
+● Integración
+● E2E
+● Golden
+● Performance
+
+Argumentar por qué se
+escogió el tipo de prueba
+para la funcionalidad en
+particular.
+
+Todas las funcionalidades entregadas deben estar cubiertas por al menos una
+prueba automática.
 
 | Funcionalidad             | Tipo de Prueba          | Justificación         |
 |---------------------------|-------------------------|-----------------------|
-|                            |                       |                 |
-|                            |                     |               |
-|                            |                  |              |
-|                            |                      |                     |
-|                            |                          |       |
+|                           |                         |                       |
+|                           |                         |                       |
+|                           |                         |                       |
+|                           |                         |                       |
+|                           |                         |                       |
 
 
 # 7. Sección 7 - Desarrollo de Código
 ## 7.1 Cumplimiento Funcional
+- HU014: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
+- HU013: Como auxiliar, quiero ver los reportes de ejecución y cuentas negativas de los centros que gestiono, para coordinar con los líderes acciones de saneamiento.
+- HU006: Como contador, quiero poder filtrar los datos para poder visualizar mejor información
+- HU005: Como contador, quiero crear archivos personalizados para cada auxiliar, para facilitar su trabajo.
+- HU007: Como contador, quiero tener un reporte de las cuentas en negativo para facilitar el proceso de saneamiento.
+- HU009: Como líder de centro de costos, quiero acceder a mi presupuesto desde un portal para revisarlo sin depender de múltiples archivos adjuntos.
+
+- HU016: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
+
 ## 7.2 Gestión Técnica del Desarrollo
+Usamos herramientas de control de versiones y prácticas recomendadas de desarrollo colaborativo.
+
+Se utilizó Git como sistema de control de versiones, trabajamos en distintas ramas lo que permitió separar el desarrollo de nuevas funcionalidades y corrección de errores (develop) antes de integrarse a la rama principal (main).
+
+El equipo trabajó con un repositorio central en GitHub lo que facilitó la colaboración y el seguimiento de cambios históricos.
 
 # 8. Sección 8 - Evidencias de Reuniones
