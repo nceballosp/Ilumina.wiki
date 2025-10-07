@@ -42,16 +42,16 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 - RF03: El sistema debe enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes.
 - RF04: El sistema debe permitir gestionar respuestas o solicitudes para reevaluar ciertos presupuestos dentro de la misma aplicación para darle seguimiento de forma organizada.
 - RF05: El sistema debe crear archivos personalizados para cada auxiliar, para facilitar su trabajo.
-- RF06: El sistema debe permitir descargar el reporte acumulado de ejecución de Sipres y filtrar los valores negativos, para poder generar saneamientos rápidamente.
-- RF07: El sistema debe automatizar el envío de correos con las cuentas en negativo para facilitar el proceso de saneamiento.
-- RF08: El sistema debe mostrar un dashboard de análisis presupuestal por centro de costos, para tener claridad sobre ejecución, margen, rentabilidad y cuentas no ejecutadas.
+- RF06: El sistema debe permitir filtrar valores, para poder visualizar mejor los datos.
+- RF07: El sistema debe generar un reporte con las cuentas en negativo para facilitar el proceso de saneamiento.
+- RF08: El sistema debe generar un dashboard de análisis presupuestal por centro de costos, para tener claridad sobre ejecución, margen, rentabilidad y cuentas no ejecutadas.
 - RF09: El sistema debe permitir el acceso a al presupuesto de cada líder de centro de costos desde un portal o correo automático, para revisarlo sin depender de múltiples archivos adjuntos.
 - RF10: El sistema debe permitir a los lideres de centros de costos enviar comentarios o solicitudes de modificación directamente desde la aplicación, para no tener que responder correos individuales.
 - RF11:El sistema debe mostrar un resumen visual (dashboard) de la ejecución presupuestal para cada centro de costo, para darle seguimiento a la ejecución de recursos.
 - RF12: El sistema debe enviar alertas o notificaciones a los auxiliares sobre presupuestos pendientes o solicitudes de modificación, para darle seguimiento rápidamente.
-- RF13: El sistema debe mostrar los reportes de ejecución y cuentas negativas de los centros que gestiono, para coordinar con los líderes acciones de saneamiento.
+- RF13: El sistema debe mostrar los reportes de ejecución y cuentas negativas de los centros, para coordinar con los líderes acciones de saneamiento.
 - RF14: El sistema debe permitir a los administradores gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
-- RF15: El sistema debe permitir configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+- RF15: El sistema debe permitir exportar el presupuesto a Excel.
 
 ## 2.2 Exploración de antecedentes
 
@@ -88,18 +88,18 @@ Nuestro público objetivo son contadores que buscan reducir su carga de trabajo 
 [User Story Mapping](https://docs.google.com/spreadsheets/d/1878aArvhLI_pweJ2R_rwWIpUX14vjD1gjN_NYYu65Y8/edit?usp=sharing)
 
 ## 3.2 Backlog
-<img width="1282" alt="image" src="https://github.com/user-attachments/assets/317c21dc-4552-4c2b-9305-38a6e9332a4d" />
+<img width="1616" alt="image" src="https://github.com/user-attachments/assets/0486e736-ef5d-437d-9fd5-6c8de1070861" />
 
 [Backlog](https://github.com/users/nceballosp/projects/3)
 
 ## 3.2 Sprint 1 planning
 Para el siguiente sprint la idea es completar las siguientes historias de usuario, como se muestra en el Story Mapping.
-- RF01: Como contador, quiero automatizar la descarga y consolidación de datos de Sipres, para crear la base presupuestal del próximo año
-- RF02: Como contador, quiero generar automáticamente un archivo de presupuesto por cada centro de costos para reducir errores manuales y ahorrar tiempo.
+- RF01: Como contador, quiero automatizar la consolidación de datos de Sipres, para crear la base presupuestal del próximo año.
+- RF02: Como contador, quiero generar automáticamente un archivo de presupuesto para reducir errores manuales y ahorrar tiempo.
 - RF03: Como contador, quiero enviar correos automáticamente a los coordinadores de cada centro con su presupuesto adjunto y otros datos relevantes para evitar redactar correos manualmente.
-- RF14: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
-- RF15: Como administrador, quiero configurar los parámetros de cálculo presupuestal (IPC, licencias, fórmulas, etc.), para que el sistema esté alineado con las necesidades del año.
+- RF15: Como contador, quiero poder exportar el presupuesto a un archivo de Excel para que sea mas fácil de manejar
 - RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
+- RNF05: El sistema debe permitir la configuración de fórmulas presupuestales (IPC), deben poder editarse por el administrador desde una interfaz.
 
 Los criterios de aceptación y las personas asignadas están en el backlog.
 
@@ -147,7 +147,7 @@ El producto mínimo viable de Ilumina será una aplicación web que contará con
 ### Requisitos no funcionales
 
 - RNF01: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
-- RNF02: El sistema debe poder generar y enviar los presupuestos por centro de costo por correo en menos de 5 minutos.
+- RNF02: El sistema debe ser fácil e intuitivo para que el usuario tenga una buena experiencia.
 - RNF03: El sistema debe soportar al menos 10 usuarios simultáneos sin degradación del rendimiento.
 - RNF04: El sistema debe estar disponible al menos el 99.9% del tiempo
 - RNF05: La configuración de fórmulas presupuestales (como el IPC o licencias) debe poder editarse por el administrador desde una interfaz.
