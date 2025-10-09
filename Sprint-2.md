@@ -97,17 +97,97 @@ Una vez desarrollado el MVP, se estima un costo mensual de mantenimiento y opera
 # 4. Sección 4 - Balance
 ## 4.1 Balance y Punto de Equilibrio
 
-# 5. Sección 5 - Protocolo Pruebas de Usabilidad
-## 5.1 Tareas
-Las tareas están redactadas de forma comprensible.
-Las tareas representan objetivos reales del usuario.
 
-## 5.2 Hipótesis y Preguntas
-Las hipótesis están formuladas con base en el diseño o supuestos
-previos.
-Las preguntas de investigación están alineadas con las tareas.
-Los criterios de evaluación son medibles (p. ej. tiempo, tasa de
-éxito, errores, satisfacción).
+# 5. Sección 5 - Protocolo Pruebas de Usabilidad
+
+## 5.1 Hipótesis y Preguntas
+
+### Hipótesis 1:
+Si simplificamos el proceso de generación de presupuestos individuales y lo automatizamos, los usuarios (contadores) podrán obtener los archivos de todos los centros de costo en menos de 2 minutos, reduciendo errores manuales y mejorando la productividad.
+
+**Preguntas Previas:**
+- Cómo genera actualmente los presupuestos de cada centro de costos?
+- Qué dificultades ha encontrado al consolidar y generar archivos manualmente?
+
+**Criterios de Evaluación**
+- 3 de 5 usuarios completan la tarea correctamente.
+- 3 de 5 usuarios la completan en menos de 2 minutos.
+
+
+### Hipótesis 2:
+Si el sistema envía los presupuestos automáticamente a cada coordinador, los usuarios evitarán la redacción manual de correos y podrán completar el proceso en menos de 5 minutos.
+
+**Preguntas Previas:**
+- Cómo se envían actualmente los presupuestos a los coordinadores?
+- Qué información considera esencial que acompañe al archivo de presupuesto?
+
+**Criterios de Evaluación**
+- 3 de 5 usuarios completan la tarea correctamente.
+- 3 de 5 usuarios completan el envío en menos de 5 minutos.
+
+
+### Hipótesis 3:
+Si los botones de la aplicación tienen jerarquía visual clara y etiquetas intuitivas, los usuarios los identificarán correctamente dentro de los primeros 5 elementos en la pantalla, reduciendo errores en un 60%.
+
+**Preguntas Previas:**
+- Qué nombres o etiquetas le parecen más claros para identificar acciones como generar o enviar presupuestos?
+- Prefiere que las acciones principales estén resaltadas con color/tamaño o que estén todas en un mismo estilo visual?
+
+**Criterios de Evaluación**
+- 3 de 5 usuarios fijan su atención en los botones clave dentro de los primeros 5 elementos observados.
+- 3 de 5 usuarios hacen clic en los botones correctos sin ayuda.
+
+
+### Hipótesis 4:
+Si el dashboard muestra indicadores clave (ejecución, margen, rentabilidad y cuentas negativas) de manera visual e intuitiva, los usuarios podrán identificar el estado de cada centro de costos en menos de 60 segundos, facilitando la toma de decisiones.
+
+**Preguntas Previas:**
+- Cómo consulta actualmente el estado de ejecución de los presupuestos por centro de costos?
+- Prefiere visualizar la información en tablas o en gráficos?
+
+**Criterios de Evaluación**
+- 3 de 5 usuarios encuentran la información solicitada en menos de 60 segundos.
+
+
+## 5.2 Tareas
+### Tarea 1:
+**Escenario:** Desea generar los presupuestos para los centros de costos individualmente a partir de la base consolidada.
+
+**Instrucción:** Utilice la aplicación para generar automáticamente los archivos de presupuesto para cada centro de costos.
+
+**Preguntas Posteriores:**
+- Se generaron los archivos sin dificultad?
+- La información incluida fue clara y correcta?
+
+
+### Tarea 2:
+**Escenario:** Desea enviar los presupuestos de los centros de costos a los coordinadores responsables.
+
+**Instrucción:** Utilice la aplicación para enviar automáticamente los correos con los presupuestos adjuntos.
+
+**Preguntas Posteriores:**
+- Le resultó claro el proceso de envío?
+- El correo generado incluyó toda la información necesaria?
+
+
+### Tarea 3:
+**Escenario:** 
+
+**Instrucción:** 
+
+**Preguntas Posteriores:**
+
+
+### Tarea 4:
+**Escenario:** Desea revisar el estado de ejecución presupuestal de un centro de costos para identificar si tiene cuentas negativas.
+
+**Instrucción:** Utilice el dashboard de la aplicación para identificar el estado de ejecución, margen y cuentas negativas del centro de costos
+
+**Preguntas Posteriores:**
+- Le resultó fácil encontrar la información que necesitaba?
+- Qué parte del dashboard le pareció más útil?
+
+
 
 
 # 6. Sección 6 - Pruebas Automáticas de Software
