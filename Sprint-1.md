@@ -333,9 +333,9 @@ La configuración se encuentra documentada en la Wiki para asegurar que todos lo
 # Sección 9 - Acuerdos con el Cliente y Evidencias de Reuniones
 ## 9.1 Acuerdos
 
-Para el Sprint 1 se acordó con el cliente que se llevaría a cabo el desarrollo de la solución para el primer problema, La generación de presupuestos de manera automatica, además de que se le mostraría a este para que estuviera dando la requerida retroalimentación. Aunque con poca disponibilidad, nuestra cliente nos pudo brindar la información necesaria para tener un MVP básico. Durante este Sprint hubo varias reuniones sin evidencia por whatsapp, donde hablabamos de avances y proximos objetivos a completar.
+Para el Sprint 1 se acordó con el cliente que se llevaría a cabo el desarrollo de la solución para el primer problema, La generación de presupuestos de manera automática, además de que se le mostraría a este para que estuviera dando la requerida retroalimentación. Aunque con poca disponibilidad, nuestra cliente nos pudo brindar la información necesaria para tener un MVP básico. Durante este Sprint hubo varias reuniones sin evidencia por whatsapp, donde hablábamos de avances y próximos objetivos a completar.
 
-Se evidencia poca interacción las primeras semanas debido a que surgieron dudas con respecto a las tecnologías que se iban a utilizar que no nos permitian avanzar hasta ser solucionadas, ¿Eran compatibles con las tecnologías usadas en la escuela? ¿Había que cambiar de stack?, afortunadamente todas fueron respondidas y aclaradas y esto permitió comenzar con el desarrollo.
+Se evidencia poca interacción las primeras semanas debido a que surgieron dudas con respecto a las tecnologías que se iban a utilizar que no nos permitían avanzar hasta ser solucionadas, ¿Eran compatibles con las tecnologías usadas en la escuela? ¿Había que cambiar de stack?, afortunadamente todas fueron respondidas y aclaradas y esto permitió comenzar con el desarrollo.
 
 ## 9.2 Reuniones
 
@@ -387,7 +387,7 @@ Se evidencia poca interacción las primeras semanas debido a que surgieron dudas
 - Durante la reunión no se presentó ningún tipo de problema. El equipo se encuentra conforme con lo dispuesto a presentar para el Sprint 1 a pesar de que no se lograron implementar todos los requisitos establecidos para este sprint 
   
 **Asunto**
-- Gracias a la disponibilidad de nuestra cliente, pudimos mostrarle como ibamos y que teniamos para esta entrega, además pudimos aclarar ciertas dudas que podian llegar a entorpecer más adelante el desarrollo.
+- Gracias a la disponibilidad de nuestra cliente, pudimos mostrarle como íbamos y que teníamos para esta entrega, además pudimos aclarar ciertas dudas que podían llegar a entorpecer más adelante el desarrollo.
   
 **Evidencia**
     
