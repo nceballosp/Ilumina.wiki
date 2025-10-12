@@ -272,83 +272,12 @@ El equipo trabajó con un repositorio central en GitHub lo que facilitó la cola
 
 # 7. Sección 7 - Casos de Prueba
 ## 7.1 Casos de Pruebas
-Todas las historias de usuario tienen sus respectivos criterios de aceptación y casos de prueba, se pueden ver en el backlog.
-
-Específicamente para los requisitos que logramos completar: 
-
-**RF01: Descarga y consolidación de datos de Sipres**
-
-- **Criterios de Aceptación:**
-    - El sistema debe consolidar los datos del rango de años elegido en una sola base estructurada.
-    - Si la descarga falla, el sistema debe mostrar un mensaje de error y reintentar el proceso.
-    - La base debe guardarse en la aplicación y estar disponible para futuras consultas.
-
-- **Casos de Prueba:**
-    - Precondición: Usuario autenticado y archivo válido de Sipres disponible. Acción: Subir archivo y ejecutar la generación. Resultado esperado: Se genera una base consolidada sin duplicados ni errores, guardada en la aplicación para futuras consultas.
-    - Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
-
-
-**RF02: Generar automáticamente archivo de presupuesto.**
-
-- **Criterios de Aceptación:**
-
-    - Dado que se tiene cargada la base del presupuesto, cuando se solicite generar archivos, el sistema debe generar el presupuesto del siguiente año.
-    - El archivo debe contener los datos del presupuesto, licencias, IPC proyectado y referencias.
-    - El sistema debe evitar duplicados y nombrar los archivos de forma clara.
-
-- **Casos de Prueba:**
-    - Precondición: Base presupuestal consolidada cargada en el sistema. Acción: Ejecutar la opción “Generar Presupuestos”. Resultado esperado: Se crea un archivo por cada centro de costos, sin duplicados y con nombres claros
-
-
-**RF15: Exportación del presupuesto a Excel** 
-- **Criterios de Aceptación**
-    - Dado que el presupuesto ya fue generado, cuando el usuario seleccione la opción "Exportar", entonces el sistema debe descargar el archivo en formato válido.
-    - Dado que el archivo se descargue, cuando se guarde en el dispositivo, entonces el usuario debe poder abrirlo sin errores.
-
-- **Casos de Prueba:**
-    - Precondición: Presupuesto generado. Acción: Usuario hace clic en “Exportar”. Resultado esperado: Se descarga un Excel y se guarda en la carpeta de descargas.
-    - Precondición: Archivo descargado. Acción: Usuario abre el archivo con Excel. Resultado esperado: El archivo abre correctamente y muestra los datos del presupuesto.
-
-
-**RNF05: Configuración de fórmulas presupuestales (IPC)**
-- **Criterios de Aceptación**
-  - La interfaz de configuración debe permitir modificar valores como IPC
-  - Los cambios deben aplicarse a nuevos cálculos.
-
-- **Casos de Prueba:**
-  - Precondición: Usuario autenticado. Acción: Ingresar al módulo de generar presupuesto, modificar el valor de IPC y guardar los cambios. Resultado esperado: El nuevo valor de IPC se aplica en los cálculos futuros y se refleja en los reportes generados.
-
-
-[Backlog](https://github.com/users/nceballosp/projects/3/views/1)
-
+Todas las historias de usuario tienen sus respectivos criterios de aceptación, casos de prueba y bugs , se pueden ver en el backlog.
+[Backlog Sprint 1](https://github.com/users/nceballosp/projects/3/views/8)
 
 ## 7.2 Ejecución de Pruebas y Errores
-- **RF01**
-    - Precondición: Usuario autenticado y archivo válido de Sipres disponible. Acción: Subir archivo y ejecutar la generación. Resultado esperado: Se genera una base consolidada sin duplicados ni errores, guardada en la aplicación para futuras consultas.
-
-<img width="1863" alt="image" src="https://github.com/user-attachments/assets/e8211d91-d7bb-41cc-9dc6-531708369fbd" />
-<img width="1828" alt="image" src="https://github.com/user-attachments/assets/2bd37cc4-8917-4c2c-8a75-e83b9c30ad8c" />
-
-
-* * Precondición: Usuario autenticado y archivo de Sipres corrupto cargado. Acción: Intentar procesar el archivo Resultado esperado: El sistema muestra un mensaje de error y no consolida datos, permitiendo reintentar el proceso.
-
-Bug: Se hizo la acción pero no pasa el resultado esperado.
-
-- **RF02:**
-    - Precondición: Base presupuestal consolidada cargada en el sistema. Acción: Ejecutar la opción “Generar Presupuesto”. Resultado esperado: Se crea un archivo por cada centro de costos, sin duplicados y con nombres claros
-<img width="478" alt="image" src="https://github.com/user-attachments/assets/ab60e23e-d612-43ec-a5fd-4e62f7838db5" />
-
-- **RF15:** 
-    - Precondición: Presupuesto generado. Acción: Usuario hace clic en “Exportar”. Resultado esperado: Se descarga un Excel y se guarda en la carpeta de descargas.
-<img width="1850" alt="image" src="https://github.com/user-attachments/assets/c0caa8ee-36d2-4204-b05d-5fd904933adb" />
-
-    - Precondición: Archivo descargado. Acción: Usuario abre el archivo con Excel. Resultado esperado: El archivo abre correctamente y muestra los datos del presupuesto.
-<img width="1425" alt="image" src="https://github.com/user-attachments/assets/447d104b-471e-442e-acd8-5a631f17b85b" />
-
-
-- **RNF05:**
-  - Precondición: Usuario autenticado. Acción: Ingresar al módulo de generar presupuesto, modificar el valor de IPC y guardar los cambios. Resultado esperado: El nuevo valor de IPC se aplica en los cálculos futuros y se refleja en los reportes generados.
-<img width="1825" alt="image" src="https://github.com/user-attachments/assets/08f3e7c9-3629-46b9-9fc9-1e031cac2b7b" />
+Adentro de cada caso de prueba y cada bug, se puede ver la evidencia de la ejecución.
+[Backlog Sprint 1](https://github.com/users/nceballosp/projects/3/views/8)
 
 ## 7.3 Conexión HU-CP-Errores
 Cada historia de usuario (HU) tiene asociados criterios de aceptación y al menos un caso de prueba (CP) que valida dichos criterios.
@@ -387,21 +316,8 @@ Estos criterios están documentados en la Wiki para garantizar que cualquier mie
   - Variables y funciones → `snake_case` (`get_budget()`).  
   - Constantes → `UPPERCASE` (`MAX_FILE_SIZE`).  
 
-#### Componentes (React + TSX)  
-- Un componente por archivo, con nombre en **PascalCase** (`Home.tsx`, `Budget.tsx`).  
-- Props tipadas con **TypeScript** usando `interface` o `type`.  
-- Usar **camelCase** para variables, funciones y hooks.  
-- Evitar lógica de negocio en los componentes; mover a **hooks** o **servicios** (`utils/`, `services/`).  
-- Mantener los estilos con **TailwindCSS**, evitando CSS inline innecesario.  
-- Usar `React.FC<Props>` para componentes funcionales cuando aplique.  
-- Nombrar hooks personalizados con prefijo `use` (`useBudgetData`).  
-
 ### Estructura del Proyecto  
 - Mantener la **estructura recomendada de Django**: separar `models.py`, `views.py`, `urls.py`, `serializers.py`, `admin.py`, `tests.py`.  
-- Mantener la **estructura recomendada de React**:  
-  - `/components` → componentes reutilizables.  
-  - `/pages` → vistas principales de la aplicación.    
-
 
 ## 8.2 Análisis Estático de Código  
 
@@ -410,10 +326,6 @@ Se utilizan herramientas de análisis estático para garantizar calidad y consis
 - **Python / Django**  
   - `flake8`: validación de estilo según PEP8.  
   - `mypy`: chequeo de tipos para mayor robustez.  
-
-- **React / TypeScript**  
-  - `eslint`: detección de errores de estilo y convenciones de JS/TS.  
-  - `prettier`: formateo automático de código.  
 
 Estas herramientas están integradas al flujo de trabajo y deben ejecutarse antes de hacer commit.  
 La configuración se encuentra documentada en la Wiki para asegurar que todos los miembros del equipo usen la misma base.  
