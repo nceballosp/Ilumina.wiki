@@ -68,6 +68,35 @@ El horizonte temporal considerado es de aproximadamente 5 meses.
 
 ## 2.2 Presupuesto de la Operación
 
+Una vez completado el desarrollo del MVP, se estiman los costos operativos necesarios para **mantener y ofrecer el servicio Ilumina** de manera continua.  
+
+### Costos Fijos (mensuales)
+
+| **Rubro** | **Valor mensual (COP)** | **Descripción** |
+|------------|--------------------------|-----------------|
+| **Infraestructura en la nube (hosting, base de datos, almacenamiento)** | $300.000 | Servidores para backend, base de datos PostgreSQL y archivos adjuntos. |
+| **Soporte técnico y mantenimiento del sistema** | $700.000 | Dedicación parcial de un desarrollador para correcciones, actualizaciones y soporte. |
+| **Licencias de software y herramientas (correo, CI/CD, dominios)** | $250.000 | Renovación de dominio, servicios SMTP, monitoreo y herramientas de despliegue. |
+| **Marketing institucional y soporte de difusión** | $350.000 | Mantenimiento web, diseño de material promocional y presencia digital básica. |
+| **Gestión administrativa y documentación** | $150.000 | Costos de actualización de documentación, reportes y gestión de versiones. |
+| **Total costos fijos mensuales** | **$1.750.000** |  |
+
+---
+
+### Costos Variables (por operación / cliente atendido)
+
+| **Rubro** | **Valor promedio (COP)** | **Descripción** |
+|------------|---------------------------|-----------------|
+| **Horas adicionales de soporte técnico** | $200.000 | Dedicación puntual para resolver incidencias o solicitudes personalizadas. |
+| **Capacitación y acompañamiento inicial** | $250.000 | Sesiones de inducción y guías de uso para nuevos usuarios institucionales. |
+| **Infraestructura adicional por carga (uso intensivo o más usuarios)** | $150.000 | Aumento temporal de capacidad en el servidor o almacenamiento. |
+| **Mantenimiento correctivo y actualizaciones menores** | $200.000 | Ajustes derivados del uso real o retroalimentación del cliente. |
+| **Comisiones de servicios externos (API de correo, integraciones, monitoreo)** | $100.000 | Pagos variables según el uso mensual de herramientas de terceros. |
+| **Total costos variables estimados por cliente / mes** | **$900.000** |  |
+
+
+## 2.2 Presupuesto de la Operación
+
 Una vez desarrollado el MVP, se estima un costo mensual de mantenimiento y operación que incluye infraestructura, soporte técnico y marketing institucional.
 
 ### Costos Fijos (mensuales)
