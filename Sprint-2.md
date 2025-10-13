@@ -128,17 +128,10 @@ Modelo de negocio: SaaS (software as a service) institucional.
 
 # 4. Sección 4 - Balance
 ## 4.1 Balance y Punto de Equilibrio
+![Proyección de Ingresos vs. Egresos - Primer Año de Operación (Ilumina)](images/Ilumina_Balance_PuntoEquilibrio_Corregido.png)
 
-| Indicador | Valor aproximado |
-|-----|------------------------|----------------|----------------|------------------|-------------|
-| Ingreso promedio mensual | $4.9 M |
-| Egreso promedio mensual | $3.25 M |
-| Margen promedio mensual | $1.65 M |
-| Utilidad total primer año | +$20 M COP |
-| Punto de equilibrio | 1.09 clientes (~entre 1 y 2 clientes activos) |
-| Primer mes rentable | Mes 1 |
-
-
+*Figura 1. Proyección financiera del primer año de operación de Ilumina, mostrando el punto de equilibrio entre los meses 1 y 2.  
+Los ingresos (línea azul) superan los egresos (línea amarilla) desde el inicio, indicando una operación rentable y sostenible.*
 
 # 5. Sección 5 - Protocolo Pruebas de Usabilidad
 
