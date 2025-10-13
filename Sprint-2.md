@@ -122,6 +122,7 @@ Una vez desarrollado el MVP, se estima un costo mensual de mantenimiento y opera
 # 3. Sección 3 - Proyección Primer Año de Operación
 ## 3.1 Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
 Nuestro producto: Plataforma web institucional Ilumina, enfocada en automatizar y centralizar los procesos de presupuestación dentro de universidades. Principalmente, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EAFIT. 
+
 Modelo de negocio: SaaS (software as a service) institucional.
 
 | Producto / Servicio | Descripción | Valor por cliente / institución (COP) |
