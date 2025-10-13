@@ -129,13 +129,14 @@ Modelo de negocio: SaaS (software as a service) institucional.
 # 4. Sección 4 - Balance
 ## 4.1 Balance y Punto de Equilibrio
 
-|Indicador | Valor aproximado|
-|Ingreso promedio mensual | $4.9 M|
-|Egreso promedio mensual | $3.25 M|
-|Margen promedio mensual | $1.65 M|
-|Utilidad total primer año | +$20 M COP|
-|Punto de equilibrio | 1.09 clientes (~entre 1 y 2 clientes activos)|
-|Primer mes rentable | Mes 1|
+| Indicador | Valor aproximado |
+|-----|------------------------|----------------|----------------|------------------|-------------|
+| Ingreso promedio mensual | $4.9 M |
+| Egreso promedio mensual | $3.25 M |
+| Margen promedio mensual | $1.65 M |
+| Utilidad total primer año | +$20 M COP |
+| Punto de equilibrio | 1.09 clientes (~entre 1 y 2 clientes activos) |
+| Primer mes rentable | Mes 1 |
 
 
 
