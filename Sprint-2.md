@@ -134,6 +134,22 @@ Modelo de negocio: SaaS (software as a service) institucional.
 | Total | - | $3.600.000 - $4.000.000 |
 
 ## 3.2 Proyección en el primer año de operación:
+| Mes | Instituciones activas | Ingresos (COP) | Egresos (COP) | Resultado mensual | Comentario |
+|-----|------------------------|----------------|----------------|------------------|-------------|
+| 1 | 1 (EAFIT – piloto) | 3.600.000 | 2.900.000 | +700.000 | Inicio piloto y capacitación inicial. |
+| 2 | 1 | 2.800.000 | 2.900.000 | −100.000 | Estabilización técnica y ajustes. |
+| 3 | 1 | 2.800.000 | 2.900.000 | −100.000 | Soporte y mantenimiento. |
+| 4 | 1 | 2.800.000 | 2.900.000 | −100.000 | Optimización del dashboard y nuevas funciones. |
+| 5 | 1 | 2.800.000 | 2.900.000 | −100.000 | Difusión interna en EAFIT. |
+| 6 | 1 | 2.800.000 | 2.900.000 | −100.000 | Mantenimiento y soporte continuo. |
+| 7 | 2 (nueva facultad EAFIT) | 5.600.000 | 4.400.000 | +1.200.000 | Segundo cliente interno. |
+| 8 | 2 | 5.600.000 | 4.400.000 | +1.200.000 | Estabilización de dos clientes. |
+| 9 | 2 | 5.600.000 | 4.400.000 | +1.200.000 | Soporte simultáneo a dos unidades. |
+| 10 | 3 (nueva universidad externa) | 8.400.000 | 5.800.000 | +2.600.000 | Expansión a cliente externo. |
+| 11 | 3 | 8.400.000 | 5.800.000 | +2.600.000 | Consolidación de clientes. |
+| 12 | 3 | 8.400.000 | 5.800.000 | +2.600.000 | Fin del primer año con crecimiento sostenido. |
+| **Total anual** | — | **59.000.000** | **46.800.000** | **+12.200.000** | — |
+
 
 # 4. Sección 4 - Balance
 ## 4.1 Balance y Punto de Equilibrio
