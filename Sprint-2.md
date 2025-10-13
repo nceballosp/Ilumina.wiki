@@ -94,31 +94,6 @@ Una vez completado el desarrollo del MVP, se estiman los costos operativos neces
 | **Comisiones de servicios externos (API de correo, integraciones, monitoreo)** | $100.000 | Pagos variables según el uso mensual de herramientas de terceros. |
 | **Total costos variables estimados por cliente / mes** | **$900.000** |  |
 
-
-## 2.2 Presupuesto de la Operación
-
-Una vez desarrollado el MVP, se estima un costo mensual de mantenimiento y operación que incluye infraestructura, soporte técnico y marketing institucional.
-
-### Costos Fijos (mensuales)
-
-| **Rubro** | **Valor mensual (COP)** |
-|------------|--------------------------|
-| Hosting y base de datos en la nube | $300.000 |
-| Soporte y mantenimiento técnico | $500.000 |
-| Licencias de software y dominios | $200.000 |
-| Marketing digital y mantenimiento web | $400.000 |
-| **Total costos fijos mensuales** | **$1.400.000** |
-
-### Costos Variables (por cliente / institución)
-
-| **Rubro** | **Valor por cliente (COP)** |
-|------------|------------------------------|
-| Implementación personalizada y capacitación | $800.000 |
-| Acompañamiento técnico y soporte premium | $300.000 |
-| Adaptación o integración a sistemas internos | $400.000 |
-| **Total costos variables por cliente** | **$1.500.000** |
-
-
 # 3. Sección 3 - Proyección Primer Año de Operación
 ## 3.1 Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
 Nuestro producto: Plataforma web institucional Ilumina, enfocada en automatizar y centralizar los procesos de presupuestación dentro de universidades. Principalmente, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EAFIT. 
@@ -153,6 +128,15 @@ Modelo de negocio: SaaS (software as a service) institucional.
 
 # 4. Sección 4 - Balance
 ## 4.1 Balance y Punto de Equilibrio
+
+|Indicador | Valor aproximado|
+|Ingreso promedio mensual | $4.9 M|
+|Egreso promedio mensual | $3.25 M|
+|Margen promedio mensual | $1.65 M|
+|Utilidad total primer año | +$20 M COP|
+|Punto de equilibrio | 1.09 clientes (~entre 1 y 2 clientes activos)|
+|Primer mes rentable | Mes 1|
+
 
 
 # 5. Sección 5 - Protocolo Pruebas de Usabilidad
