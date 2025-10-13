@@ -124,6 +124,13 @@ Una vez desarrollado el MVP, se estima un costo mensual de mantenimiento y opera
 Nuestro producto: Plataforma web institucional Ilumina, enfocada en automatizar y centralizar los procesos de presupuestación dentro de universidades. Principalmente, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EAFIT. 
 Modelo de negocio: SaaS (software as a service) institucional.
 
+| Producto / Servicio | Descripción | Valor por cliente / institución (COP) |
+|----------------------|-------------|--------------------------------------|
+| Licencia mensual Ilumina (SaaS) | Acceso a la plataforma con módulos de presupuestación, reportes y dashboards. | $2.500.000 |
+| Implementación y capacitación inicial | Parametrización del sistema, acompañamiento técnico y entrenamiento a usuarios. | $800.000 |
+| Soporte y mantenimiento mensual | Actualizaciones, asistencia técnica y resolución de incidencias. | $300.000 |
+| Integraciones personalizadas (opcional) | Adaptaciones o conexión con otros sistemas internos de la universidad. | $400.000 |
+| Total | - | $4.000.000 |
 
 ## 3.2 Proyección en el primer año de operación:
 
