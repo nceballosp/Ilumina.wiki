@@ -130,7 +130,7 @@ Modelo de negocio: SaaS (software as a service) institucional.
 | Implementación y capacitación inicial | Parametrización del sistema, acompañamiento técnico y entrenamiento a usuarios. | $800.000 |
 | Soporte y mantenimiento mensual | Actualizaciones, asistencia técnica y resolución de incidencias. | $300.000 |
 | Integraciones personalizadas (opcional) | Adaptaciones o conexión con otros sistemas internos de la universidad. | $400.000 |
-| Total | - | $4.000.000 |
+| Total | - | $3.600.000 - $4.000.000 |
 
 ## 3.2 Proyección en el primer año de operación:
 
