@@ -277,7 +277,7 @@ prueba automática.
 
 | Funcionalidad             | Tipo de Prueba          | Justificación         |
 |---------------------------|-------------------------|-----------------------|
-| Historia de usuario: Filtrado de datos|E2E|Se escogió este tipo de prueba ya que es necesario probar y ver el cambio en el frotend de la tabla a filtrar|
+| Historia de usuario: Filtrado de datos|E2E|Se escogió este tipo de prueba ya que es necesario probar y ver el cambio en el frontend de la tabla a filtrar|
 |Historia de usuario: Visualización cuentas negativas|E2E|Se escogió este tipo de prueba ya que es necesario probar la que la tabla se muestre correctamente y con los datos correctos|
 |                           |                         |                       |
 |                           |                         |                       |
