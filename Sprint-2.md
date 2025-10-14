@@ -308,3 +308,39 @@ Se utilizó Git como sistema de control de versiones, trabajamos en distintas ra
 El equipo trabajó con un repositorio central en GitHub lo que facilitó la colaboración y el seguimiento de cambios históricos.
 
 # 8. Sección 8 - Evidencias de Reuniones
+
+## Primera Reunión  
+
+**Fecha y hora**
+- Octubre 1, 2025 de 11:00 AM a 12:00 PM.  
+  
+**Herramientas o Técnicas**
+- Hicimos uso de teams para la creación de la reunión de manera virtual.  
+  
+**Conflictos o Problemas**
+- No hubo problemas durante la reunión, todo marchó con total normalidad.
+  
+**Asunto**
+- Junto a la cliente afianzamos lo que se esperaba tener para el sprint 2, además de que se modificaron algunas cosas a petición de la cliente, como la nueva ventana de ajuste presupuestal la cual no estaba definida anteriormente. También se aclararon algunos calculos con respecto al uso de los archivos. Luego de un tiempo largo de petición por fin pudimos obtener por parte de nuestra clienta los archivos en crudo necesarios para nuestras pruebas.
+  
+**Evidencia**
+
+![first-meeting](https://github.com/user-attachments/assets/198c63c8-7a98-4d5b-800e-d7f8e40c2706)
+
+## Segunda Reunión  
+
+**Fecha y hora**
+- Octubre 5, 2025 de 2:00 PM a 2:30 PM.  
+  
+**Herramientas o Técnicas**
+- En esta ocasión nos comunicamos por medio de nuestro grupo de Whatsapp.  
+  
+**Conflictos o Problemas**
+- No hubo problemas durante la reunión, cada quien estuvo de acuerdo con lo tratado.
+  
+**Asunto**
+- En una reunión sin nuestra cliente por medio de chat nos pusimos de acuerdo para la realización de la entrega, además de analizar el proceso del desarrollo y las pruebas para este sprint 2.
+  
+**Evidencia**
+
+![second-meeting](https://github.com/user-attachments/assets/db4a8140-d3bb-4998-8991-d7291affda02)
