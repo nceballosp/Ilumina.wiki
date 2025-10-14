@@ -287,6 +287,7 @@ prueba automática.
 
 # 7. Sección 7 - Desarrollo de Código
 ## 7.1 Cumplimiento Funcional
+Las Historias de usuario que teníamos para este sprint eran las siguientes:
 - HU014: Como administrador, quiero gestionar usuarios del sistema (crear, editar, eliminar roles), para controlar el acceso a la plataforma.
 - HU013: Como auxiliar, quiero ver los reportes de ejecución y cuentas negativas de los centros que gestiono, para coordinar con los líderes acciones de saneamiento.
 - HU006: Como contador, quiero poder filtrar los datos para poder visualizar mejor información
@@ -294,7 +295,10 @@ prueba automática.
 - HU007: Como contador, quiero tener un reporte de las cuentas en negativo para facilitar el proceso de saneamiento.
 - HU009: Como líder de centro de costos, quiero acceder a mi presupuesto desde un portal para revisarlo sin depender de múltiples archivos adjuntos.
 
+Y del Sprint pasado:
 - HU016: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
+
+Se cumplió con todas las historias de usuario menos la HU005.
 
 ## 7.2 Gestión Técnica del Desarrollo
 Usamos herramientas de control de versiones y prácticas recomendadas de desarrollo colaborativo.
