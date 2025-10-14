@@ -246,42 +246,13 @@ Si el sistema notifica automáticamente a los auxiliares sobre cuentas negativas
 
 
 # 6. Sección 6 - Pruebas Automáticas de Software
-El proyecto debe tener una estrategia de pruebas automáticas que garanticen la
-calidad y el buen funcionamiento de la aplicación.
-Documentar la estrategia que se va a usar usando la siguiente tabla:
-
-La funcionalidad que va a
-ser probada, por ejemplo:
-● Algoritmo
-● Funcionalidad
-● Historia de Usuario
-● Flujo completo
-● Integración entre
-Componentes
-
-Unitarias
-● Propiedades
-● Escenarios
-● Integración
-● E2E
-● Golden
-● Performance
-
-Argumentar por qué se
-escogió el tipo de prueba
-para la funcionalidad en
-particular.
-
-Todas las funcionalidades entregadas deben estar cubiertas por al menos una
-prueba automática.
 
 | Funcionalidad             | Tipo de Prueba          | Justificación         |
 |---------------------------|-------------------------|-----------------------|
 | Historia de usuario: Filtrado de datos|E2E|Se escogió este tipo de prueba ya que es necesario probar y ver el cambio en el frontend de la tabla a filtrar|
 |Historia de usuario: Visualización cuentas negativas|E2E|Se escogió este tipo de prueba ya que es necesario probar la que la tabla se muestre correctamente y con los datos correctos|
-|                           |                         |                       |
-|                           |                         |                       |
-|                           |                         |                       |
+
+<img width="712" height="324" alt="image" src="https://github.com/user-attachments/assets/65072654-273e-4d02-9177-20cee46f5418" />
 
 
 # 7. Sección 7 - Desarrollo de Código
