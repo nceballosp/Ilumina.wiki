@@ -299,6 +299,7 @@ Y del Sprint pasado:
 - HU016: El sistema debe requerir autenticación de usuario con usuario y contraseña para acceder.
 
 Se cumplió con todas las historias de usuario menos la HU005.
+[Backlog Sprint 2](https://github.com/users/nceballosp/projects/3/views/9)
 
 ## 7.2 Gestión Técnica del Desarrollo
 Usamos herramientas de control de versiones y prácticas recomendadas de desarrollo colaborativo.
