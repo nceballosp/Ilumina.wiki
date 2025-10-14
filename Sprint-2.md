@@ -249,8 +249,17 @@ Si el sistema notifica automáticamente a los auxiliares sobre cuentas negativas
 
 | Funcionalidad             | Tipo de Prueba          | Justificación         |
 |---------------------------|-------------------------|-----------------------|
-| Historia de usuario: Filtrado de datos|E2E|Se escogió este tipo de prueba ya que es necesario probar y ver el cambio en el frontend de la tabla a filtrar|
-|Historia de usuario: Visualización cuentas negativas|E2E|Se escogió este tipo de prueba ya que es necesario probar la que la tabla se muestre correctamente y con los datos correctos|
+|HU01: Carga de Archivos | Integración | Se realiza una prueba de integración para verificar que el sistema reciba correctamente los archivos descargados de Sipres, los procese y los consolide sin duplicados ni errores. |
+|HU02: Generar Presupuesto | Unitaria | Se usan pruebas unitarias para validar la generación correcta de archivos. |
+|HU06: Filtrado de Datos | E2E | Se escogió este tipo de prueba ya que es necesario probar y ver el cambio en el frontend de la tabla a filtrar |
+|HU07: Reporte Cuentas Negativas | E2E | Se usa una prueba E2E para asegurar que el sistema descargue correctamente los reportes y los visualice filtrados. |
+|HU09: Acceso desde portal | E2E | Se comprueba que los líderes puedan acceder al portal y visualizar sus presupuestos correctamente. |
+|HU13: Visualización Cuentas Negativas | E2E | Se escogió este tipo de prueba ya que es necesario probar la que la tabla se muestre correctamente y con los datos correctos|
+|HU14: Gestión de Usuarios | Integración | Se valida la creación, edición y eliminación de usuarios y roles en conjunto con el módulo de autenticación. |
+|HU15: Exportar Presupuesto | Integración | Se realiza una prueba de integración para verificar que el sistema genere correctamente el archivo Excel con los datos del presupuesto, conserve el formato esperado (columnas, valores, encabezados) y permita su descarga sin errores. |
+|HU16: Autenticación | E2E | Se comprueba el flujo completo de inicio de sesión, validación de credenciales y acceso según rol. |
+|HU20: Configuración IPC| Unitaria | Se prueban las funciones que actualizan los valores de IPC para garantizar que los nuevos cálculos reflejen los cambios.|
+
 
 <img width="712" height="324" alt="image" src="https://github.com/user-attachments/assets/65072654-273e-4d02-9177-20cee46f5418" />
 
