@@ -130,8 +130,7 @@ Modelo de negocio: SaaS (software as a service) institucional.
 ## 4.1 Balance y Punto de Equilibrio
 <img width="3000" alt="Ilumina_Balance_PuntoEquilibrio_Corregido" src="https://github.com/user-attachments/assets/79bd3494-d87a-451d-ba62-2cd93ebce9b4" />
 
-*Figura 1. Proyección financiera del primer año de operación de Ilumina, mostrando el punto de equilibrio entre los meses 1 y 2.  
-Los ingresos (línea azul) superan los egresos (línea amarilla) desde el inicio, indicando una operación rentable y sostenible.*
+Evidenciamos un flujo positivo desde el inicio. El crecimiento sostenido justifica la viabilidad económica del servicio de Ilumina. Se estima que para la segunda fase, la incorporación del servicio en otra facultad de la universidad, los ingresos crecerán considerablemente. 
 
 # 5. Sección 5 - Protocolo Pruebas de Usabilidad
 
