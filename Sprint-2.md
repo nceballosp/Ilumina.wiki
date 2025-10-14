@@ -256,7 +256,7 @@ Si el sistema notifica automáticamente a los auxiliares sobre cuentas negativas
 |HU09: Acceso desde portal | E2E | Se comprueba que los líderes puedan acceder al portal y visualizar sus presupuestos correctamente. |
 |HU13: Visualización Cuentas Negativas | E2E | Se escogió este tipo de prueba ya que es necesario probar la que la tabla se muestre correctamente y con los datos correctos|
 |HU14: Gestión de Usuarios | Integración | Se valida la creación, edición y eliminación de usuarios y roles en conjunto con el módulo de autenticación. |
-|HU15: Exportar Presupuesto | Integración | Se realiza una prueba de integración para verificar que el sistema genere correctamente el archivo Excel con los datos del presupuesto, conserve el formato esperado (columnas, valores, encabezados) y permita su descarga sin errores. |
+|HU15: Exportar Presupuesto | Integración | Se realiza una prueba de integración para verificar que el sistema genere correctamente el archivo Excel con los datos del presupuesto, conserve el formato esperado |
 |HU16: Autenticación | E2E | Se comprueba el flujo completo de inicio de sesión, validación de credenciales y acceso según rol. |
 |HU20: Configuración IPC| Unitaria | Se prueban las funciones que actualizan los valores de IPC para garantizar que los nuevos cálculos reflejen los cambios.|
 
