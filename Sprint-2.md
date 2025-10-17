@@ -2,7 +2,7 @@
 
 La estrategia de marketing de **Ilumina** se centrará en posicionar la aplicación como una herramienta confiable, eficiente y diseñada específicamente para el contexto contable de universidades. El objetivo principal es que Ilumina se convierta en la solución preferida dentro de la **Escuela de Ciencias Aplicadas e Ingeniería de EAFIT**, y posteriormente escale hacia otras facultades y universidades del país.
 
-## Público objetivo
+## 1.1 Público objetivo
 **Segmento principal:**  
 - Contadores institucionales encargados del cálculo y gestión de presupuestos.  
 - Auxiliares contables que apoyan los procesos de revisión y saneamiento presupuestal.  
@@ -13,14 +13,14 @@ La estrategia de marketing de **Ilumina** se centrará en posicionar la aplicaci
 
 El público objetivo fue elegido por su necesidad de reducir tareas manuales, evitar errores y centralizar el manejo de información presupuestal.
 
-## Propuesta de valor
+## 1.2 Propuesta de valor
 **Antes:** procesos manuales dispersos en múltiples archivos Excel y correos electrónicos.  
 **Con Ilumina:** automatización total del ciclo presupuestal, centralización de información, trazabilidad de cambios y visualización mediante dashboards.  
 
 **Mensaje clave:**  
 > “Con Ilumina, la planeación y ejecución presupuestal se vuelven simples, automatizadas y sin errores.”
 
-## Estrategia de promoción
+## 1.3 Estrategia de promoción
 **Fase 1 – Promoción interna (EAFIT):**  
 - Presentaciones y demostraciones a los equipos contables y administrativos.  
 - Video institucional corto mostrando la automatización del proceso presupuestal.  
@@ -33,7 +33,7 @@ El público objetivo fue elegido por su necesidad de reducir tareas manuales, ev
 - Creación de una página web con demos, precios y testimonios.  
 - Contacto directo con universidades mediante correos institucionales.  
 
-## Estrategia de ventas
+## 1.4 Estrategia de ventas
 **Modelo de negocio:** Software como servicio (SaaS) institucional.  
 
 - **Etapa piloto:** implementación gratuita en la Escuela de Ciencias Aplicadas e Ingeniería (EAFIT).  
