@@ -63,6 +63,24 @@ como Git?
 ● ¿El repositorio contiene todo el código correspondiente al MVP?
 
 
-# 6 Sección 6 - Evidencias de Reuniones
+# 6. Sección 6 - Evidencias de Reuniones
 
+## Primera Reunión  
 
+**Fecha y hora**
+- Octubre 26, 2025 de 11:11 AM a 11:45 AM.  
+  
+**Herramientas o Técnicas**
+- Realizamos la reunión por medio de Whatsapp  
+  
+**Conflictos o Problemas**
+- No hubo problemas durante la reunión, todo marchó con total normalidad.
+  
+**Asunto**
+- Durante esta conversación, repartimos nuestro trabajo para el sprint 3, se dividieron las tareas y todo el grupo estuvo de acuerdo con lo seleccionado.
+- También se dialogó sobre que seguía con respecto al desarrollo y como se iba a hacer ya que nuestra Clienta no ha vuelto a presentar disponibilidad y se ha ido desarrollando con lo "entendido" en anteriores reuniones.
+- También revisamos los comentarios de la anterior entrega para realizar los respectivos ajustes y empezar a desarrollar a partir de esto.
+  
+**Evidencia**
+
+![first-meeting](https://github.com/user-attachments/assets/0d092634-67ca-4826-9122-5b07f6056d16)
