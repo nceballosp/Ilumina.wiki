@@ -84,3 +84,7 @@ como Git?
 **Evidencia**
 
 ![first-meeting](https://github.com/user-attachments/assets/0d092634-67ca-4826-9122-5b07f6056d16)
+
+## Justificación
+
+A modo de justificación por las pocas reuniones, todo se debe a la poca disponibilidad tanto del cliente, como del equipo en general durante estas fechas ya que nos encontramos durante cierre de semestre y todo se ha acumulado, es un punto que todos tenemos en cuenta para intentar mejorar en futuros proyectos que tengamos.
