@@ -20,20 +20,14 @@
 
 
 # 2. Sección 2 - Resultados Pruebas de Usabilidad
-## 2.2 Protocolo
-● ¿Se aplicaron todas las tareas definidas en el protocolo tal como
-estaban planteadas?
-● ¿Se reclutaron y utilizaron participantes que representen al público
-objetivo definido?
-● ¿Se formularon correctamente las preguntas de seguimiento o
-entrevista posterior según el protocolo?
+## 2.1 Protocolo
 
 
-## 2.3 Resultado 
-● ¿Se recopilaron los datos esperados (tiempos, errores,
-satisfacción, observaciones)?
-● ¿Se hizo un correcto análisis de los resultados y se plantearon
-conclusiones congruentes?
+
+## 2.2 Resultado 
+
+
+
 
 # 3. Sección 3 - Manual de Usuario
 ## 3.1 Guía
