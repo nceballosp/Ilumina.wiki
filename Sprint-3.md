@@ -134,6 +134,48 @@ Ve al fondo y guarda los cambios
 En el portal se va a ver la información de los centros de los coordinadores.
  
 
+### Manual Para Coordinador
+1. Como coordinador debes crearte una cuenta, en la pagina de Registrar
+
+<img width="1816" alt="image" src="https://github.com/user-attachments/assets/50c5da7e-e351-4921-b884-17e0c9afdd1c" />
+
+--------------
+
+2. Despues debes iniciar sesion con la cuanta que acabas de crear, en este caso vamos a usar el usuario "Coordinador"
+
+<img width="1776" alt="image" src="https://github.com/user-attachments/assets/a333105f-1fa5-42bd-87ee-d3df8a1e51fd" />
+
+---------------
+
+3. Ya que el contador te asigno tus costos te puedes dirigir a la pagina de Portal y ver el presupuesto de tus centros. (A este usuario se le asignaron los centros de Consultorio Matemático y Núcleo de Matemáticas)
+
+<img width="1796" alt="image" src="https://github.com/user-attachments/assets/059572dc-f841-4ca4-8589-66466b2f247b" />
+
+-----------------------------
+
+A esta tabla se le pueden hacer filtros, guardar cambios y exportar a Excel
+
+<img width="1787" alt="image" src="https://github.com/user-attachments/assets/50cec356-ae58-4117-b5ca-ce9071171f25" />
+
+-------
+
+Además, el coordinador puede hacer comentarios sobre el presupuesto para que el contador resuelva mas adelante.
+
+<img width="788" alt="image" src="https://github.com/user-attachments/assets/cd3db084-0189-4008-a144-69d9a4969baa" />
+
+-------------------
+
+Finalmente, como coordinador puedes visualizar un dashboard con la información de tus centros, hunde el botón de "Dashboard" y podrás ver un resumen.
+
+
+<img width="1821" alt="image" src="https://github.com/user-attachments/assets/bec8cdf5-5785-4a5f-abf2-63ef8cbf91c3" />
+
+<img width="1765" alt="image" src="https://github.com/user-attachments/assets/e2048508-c833-47d3-bc08-4a0164770e21" />
+
+El dashboard es interactivo, se pueden esconder o mostrar las cuentas que quieras.
+
+-------------
+
 # 4. Sección 4 - Despliegue de la Aplicación
 ## 4.1 Despliegue
 ● ¿La aplicación está desplegada correctamente en una nube
