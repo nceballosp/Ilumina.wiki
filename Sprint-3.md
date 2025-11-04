@@ -1,9 +1,22 @@
 # 1. Sección 1 - Plan de Negocios
 ## 1.1 Riesgos y Contingencias
-Principalmente podría ser la dificultad al escalar el proyecto, ya que en este momento es un servicio con funcionalidades bastante específicas. Por lo que, un reto que nos podría frenar, es esa dificultad o ver que hay que cambiar gran parte del proyecto para lograr esa escalabilidad y crecimiento que queremos. 
+- Principalmente podría ser la dificultad al escalar el proyecto, ya que en este momento es un servicio con funcionalidades bastante específicas. Por lo que, un reto que nos podría frenar, es esa dificultad o ver que hay que cambiar gran parte del proyecto para lograr esa escalabilidad y crecimiento que queremos. 
+
+- Dependencia de datos de Sipres, si el sistema Sipres cambia su estructura o formato de exportación, podría afectar la consolidación automática de datos.
+
+- Ya que hay muchos centros de costos y cuentas, a la hora de generar el presupuesto se puede saturar el servidor.
+
+- Resistencia al cambio, puede que los usuarios sigan prefiriendo hacer todo el proceso en Excel.
+
 
 ## 1.2 Conclusión y Viabilidad
 Como explicamos en el sprint pasado, la manera en la que establecimos el presupuesto y tenemos pensado la escalabilidad de este, podremos notar un ingreso positivo en el proyecto en el primer año. Además, al integrar otras escuelas de la universidad, se notará un crecimiento exponencial. Lo cual nos demuestra que el proyecto sí es viable para los próximos años. 
+
+El desarrollo se basa en tecnologías accesibles y ampliamente soportadas. Las funcionalidades son técnicamente implementables con integraciones existentes, lo que lo hace viable técnicamente.
+
+La automatización reduce significativamente la carga de trabajo de las personas que hacen presupuestos, lo que implica ahorro de tiempo, reducción de errores y mejora en la eficiencia operativa, lo que lo hace efectivo económicamente.
+
+El sistema responde directamente a las necesidades, como, automatizar cálculos, consolidar información y facilitar el seguimiento. La interfaz es intuitiva para contadores y otros usuarios acostumbrados a Excel, lo que la hace viable operativamente.
 
 
 # 2. Sección 2 - Resultados Pruebas de Usabilidad
