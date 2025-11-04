@@ -185,29 +185,29 @@ Si el dashboard muestra indicadores clave (ejecución, margen, rentabilidad y cu
 
 ## 5.2 Tareas
 ### Tarea 1:
-**Escenario:** Desea generar los presupuestos para los centros de costos individualmente a partir de la base consolidada.
+**Escenario:** Desea generar el presupuesto del siguiente año.
 
-**Instrucción:** Utilice la aplicación para generar automáticamente los archivos de presupuesto para cada centro de costos.
+**Instrucción:** Utilice la pagina de presupuesto para generar el presupuesto del próximo año.
 
 **Preguntas Posteriores:**
-- Se generaron los archivos sin dificultad?
+- Se generaron el presupuesto sin dificultad?
 - La información incluida fue clara y correcta?
 
 
 ### Tarea 2:
-**Escenario:** Desea enviar los presupuestos de los centros de costos a los coordinadores responsables.
+**Escenario:** Desea exportar el presupuesto con algún filtro a Excel.
 
-**Instrucción:** Utilice la aplicación para enviar automáticamente los correos con los presupuestos adjuntos.
+**Instrucción:** Utilice la aplicación para aplicar filtros al presupuesto y exportar a Excel.
 
 **Preguntas Posteriores:**
-- Le resultó claro el proceso de envío?
-- El correo generado incluyó toda la información necesaria?
+- Le resultó claro el proceso de filtro?
+- El Excel generado tiene toda la información correcta?
 
 
 ### Tarea 3:
-**Escenario:** Desea generar los archivos de presupuesto para los centros de costos y enviarlos a los coordinadores.
+**Escenario:** Desea visualizar los archivos de presupuesto para los centros de costos de cada coordinador.
 
-**Instrucción:** Desde la pantalla principal de la aplicación, localice y utilice los botones para generar los presupuestos individuales y enviar los correos automáticos.
+**Instrucción:** Desde la pantalla principal localice el botón de "Portal" donde va a estar la información del centro de costo del coordinador registrado.
 
 **Preguntas Posteriores:**
 - Pudo identificar rápidamente los botones que debía usar?
@@ -217,11 +217,11 @@ Si el dashboard muestra indicadores clave (ejecución, margen, rentabilidad y cu
 ### Tarea 4:
 **Escenario:** Desea revisar el estado de ejecución presupuestal de un centro de costos para identificar si tiene cuentas negativas.
 
-**Instrucción:** Utilice el dashboard de la aplicación para identificar el estado de ejecución, margen y cuentas negativas del centro de costos
+**Instrucción:** Utilice la pagina de "Reporte Cuentas Negativas" de la aplicación para identificar el estado de ejecución y cuentas negativas del centro de costos
 
 **Preguntas Posteriores:**
 - Le resultó fácil encontrar la información que necesitaba?
-- Qué parte del dashboard le pareció más útil?
+- Qué parte de la pagina de reporte le pareció más útil?
 
 
 # 6. Sección 6 - Pruebas Automáticas de Software
