@@ -201,20 +201,86 @@ El dashboard es interactivo, se pueden esconder o mostrar las cuentas que quiera
 -------------
 
 # 4. Sección 4 - Despliegue de la Aplicación
+
 ## 4.1 Despliegue
-● ¿La aplicación está desplegada correctamente en una nube
-pública?
-● En caso de tener un despliegue automático: ¿Es el proceso
-mantenible y escalable?
-● En caso de tener un despliegue manual: ¿Es el proceso
-seguro y resiliente a errores?
+
+La aplicación **Ilumina** fue desplegada de forma **manual** en una instancia **EC2** (Ubuntu) de **Amazon Web Services (AWS)**.  
+El proceso de despliegue se realizó mediante la **contenedorización completa de la aplicación Django usando Docker**, lo que permite mantener un entorno aislado, portable y reproducible en cualquier servidor compatible.
+
+El flujo de despliegue fue el siguiente:
+
+1. **Construcción del contenedor Docker** en la máquina local:
+   - Se creó un `Dockerfile` basado en `python:3.11-slim`.
+   - Se copiaron los archivos del proyecto y se instalaron las dependencias listadas en `requirements.txt`.
+   - Se definió el comando de ejecución principal con:
+     ```bash
+     CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
+     ```
+
+2. **Despliegue manual en EC2**:
+   - Se instaló Docker en la instancia mediante `apt install docker.io`.
+   - Se clonó el repositorio del proyecto desde GitHub.
+   - Se construyó la imagen directamente en el servidor con:
+     ```bash
+     sudo docker build -t ilumina-app .
+     ```
+   - Finalmente, se ejecutó el contenedor con:
+     ```bash
+     sudo docker run -d -p 8000:8000 --restart=always ilumina-app
+     ```
+
+El proceso de despliegue es **manual**, sin integración con pipelines CI/CD (como GitHub Actions o Jenkins).  
+Aun así, es **mantenible y reproducible** gracias al uso de Docker, ya que todo el entorno de ejecución (dependencias, servidor, librerías y configuraciones) está definido en la imagen.
+
+**Seguridad y resiliencia:**
+- El contenedor se ejecuta con el flag `--restart=always`, garantizando que se reinicie automáticamente si la instancia o el servicio Docker se reinician.
+- El puerto expuesto (8000) se encuentra abierto únicamente para tráfico HTTP entrante en el *Security Group* de AWS.
+- No se manejan credenciales sensibles en el código fuente (por ahora no se usan variables de entorno críticas).
+
+**Escalabilidad:**
+- Actualmente el despliegue es monolítico, pero gracias a Docker se puede escalar fácilmente a múltiples contenedores o servicios con Docker Compose o Kubernetes en etapas posteriores.
+- En la siguiente fase se planea integrar **PostgreSQL en contenedor** y una capa de automatización con **CI/CD**, lo que aumentará la escalabilidad y mantenibilidad.
+
+---
 
 ## 4.2 Accesibilidad
-● ¿La aplicación es accesible desde internet?
+
+La aplicación es **accesible públicamente desde Internet** a través de la **dirección IP pública de la instancia EC2** y el puerto `8000`.
+
+Ejemplo de acceso:
+```
+http://34.198.169.223:8000
+```
+
+El servidor Django está configurado para aceptar peticiones desde la IP pública de la instancia mediante la directiva:
+```python
+ALLOWED_HOSTS = ['34.198.169.223', 'localhost', '127.0.0.1']
+```
+
+Durante etapas de desarrollo y pruebas, se permite también el valor comodín:
+```python
+ALLOWED_HOSTS = ['*']
+```
+
+> En el futuro, cuando se configure un dominio y Nginx, el acceso se realizará por los puertos estándar (80/443) con certificados SSL emitidos mediante Let’s Encrypt.
+
+---
 
 ## 4.3 Documentación
-● ¿La documentación del proceso de despliegue es completa
-y clara?
+
+La documentación del proceso de despliegue es **completa, clara y replicable**.  
+En ella se especifican:
+
+- Dependencias necesarias del sistema (`Docker`, `docker.io`).
+- Estructura del proyecto y configuración del `Dockerfile`.
+- Comandos utilizados para construir y ejecutar la imagen.
+- Configuración de seguridad en el grupo de seguridad de AWS (apertura del puerto 8000).
+- Procedimiento para verificar el funcionamiento del contenedor (`docker ps`, `docker logs`, `curl http://localhost:8000`).
+- Manejo del parámetro `ALLOWED_HOSTS` en Django para permitir acceso externo.
+- Uso del flag `--restart=always` para asegurar disponibilidad continua.
+
+> 💡 Toda la documentación asegura que cualquier miembro del equipo puede replicar el despliegue en una nueva instancia EC2 siguiendo los mismos pasos, sin ambigüedades ni dependencias ocultas.
+
 
 # 5. Sección 5 - Desarrollo Producto Final
 ## 5.1 Cumplimiento Funcional
