@@ -39,7 +39,7 @@ conclusiones congruentes?
 
 3. Al entrar el barra de navegacion se debe poder ver las siguientes paginas:
 
-<img width="1816" alt="image" src="https://github.com/user-attachments/assets/9e4ec82d-bcb5-4bb0-ab79-3e47e0199d26" />
+<img width="1813" alt="image" src="https://github.com/user-attachments/assets/e7699813-35f4-4cd1-be8a-987d099e586a" />
 
 ---------------
 
@@ -79,13 +79,7 @@ Así se debe ver la pagina de Reporte Cuentas Negativas
 
 -----------------------
 
-8: **Portal:** Esta pagina es principalmente para los coordinadores de centros de costos, pero la dejamos visible para que el contador pueda revisar la información. En esta pagina se van a ver los centros que le pertenecen a cada coordinador, el contador debe asignarle los centros que le pertenecen a cada coordinador.
-
-Se debe dirigir a la pagina del administrador, esto se hace añadiéndole "/admin" a la barra de búsqueda.
-
-<img width="237" alt="image" src="https://github.com/user-attachments/assets/3402e437-e916-434c-ba5d-0d9d1dcb7817" />
-
-------------------------
+8: **Admin:** En esta pagina se puede ver toda la información de la aplicación, el contador debe asignarle los centros que le pertenecen a cada coordinador.
 
 Se debe iniciar sesión nuevamente con las credenciales del contador.
 
