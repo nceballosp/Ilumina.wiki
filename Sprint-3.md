@@ -1,13 +1,8 @@
 # 1. Sección 1 - Plan de Negocios
 ## 1.1 Riesgos y Contingencias
-¿Se identificaron de forma clara los principales riesgos que
-podrían afectar la implementación o el éxito del proyecto?
 Principalmente podría ser la dificultad al escalar el proyecto, ya que en este momento es un servicio con funcionalidades bastante específicas. Por lo que, un reto que nos podría frenar, es esa dificultad o ver que hay que cambiar gran parte del proyecto para lograr esa escalabilidad y crecimiento que queremos. 
 
 ## 1.2 Conclusión y Viabilidad
-¿El análisis demuestra que el proyecto es viable técnica,
-económica y operativamente según la información
-presentada?
 Como explicamos en el sprint pasado, la manera en la que establecimos el presupuesto y tenemos pensado la escalabilidad de este, podremos notar un ingreso positivo en el proyecto en el primer año. Además, al integrar otras escuelas de la universidad, se notará un crecimiento exponencial. Lo cual nos demuestra que el proyecto sí es viable para los próximos años. 
 
 
