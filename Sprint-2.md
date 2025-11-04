@@ -183,17 +183,6 @@ Si el dashboard muestra indicadores clave (ejecución, margen, rentabilidad y cu
 - 3 de 5 usuarios encuentran la información solicitada en menos de 60 segundos.
 
 
-### Hipótesis 5:
-Si el sistema notifica automáticamente a los auxiliares sobre cuentas negativas y centraliza las solicitudes en una sola vista, podrán priorizar y dar seguimiento a los saneamientos en menos de 2 minutos, reduciendo errores de coordinación.
-
-**Preguntas Previas:**
-- Cómo se entera actualmente de que un centro de costos tiene cuentas negativas?
-- Qué información considera más relevante al momento de iniciar un saneamiento?
-
-**Criterios de Evaluación**
-- 3 de 5 usuarios gestionan correctamente la solicitud en menos de 2 minutos.
-
-
 ## 5.2 Tareas
 ### Tarea 1:
 **Escenario:** Desea generar los presupuestos para los centros de costos individualmente a partir de la base consolidada.
@@ -233,16 +222,6 @@ Si el sistema notifica automáticamente a los auxiliares sobre cuentas negativas
 **Preguntas Posteriores:**
 - Le resultó fácil encontrar la información que necesitaba?
 - Qué parte del dashboard le pareció más útil?
-
-
-### Tarea 5:
-**Escenario:** Como auxiliar, recibe una notificación sobre cuentas negativas en su centro de costos.
-
-**Instrucción:** Ingrese a la aplicación, revise la notificación y realice el saneamiento.
-
-**Preguntas Posteriores:**
-- Fue clara la notificación recibida?
-- Pudo identificar fácilmente dónde estaba la información necesaria para gestionar la solicitud?
 
 
 # 6. Sección 6 - Pruebas Automáticas de Software
