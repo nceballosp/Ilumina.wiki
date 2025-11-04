@@ -10,13 +10,13 @@
 
 
 ## 1.2 Conclusión y Viabilidad
-Como explicamos en el sprint pasado, la manera en la que establecimos el presupuesto y tenemos pensado la escalabilidad de este, podremos notar un ingreso positivo en el proyecto en el primer año. Además, al integrar otras escuelas de la universidad, se notará un crecimiento exponencial. Lo cual nos demuestra que el proyecto sí es viable para los próximos años. 
+- Como explicamos en el sprint pasado, la manera en la que establecimos el presupuesto y tenemos pensado la escalabilidad de este, podremos notar un ingreso positivo en el proyecto en el primer año. Además, al integrar otras escuelas de la universidad, se notará un crecimiento exponencial. Lo cual nos demuestra que el proyecto sí es viable para los próximos años. 
 
-El desarrollo se basa en tecnologías accesibles y ampliamente soportadas. Las funcionalidades son técnicamente implementables con integraciones existentes, lo que lo hace viable técnicamente.
+- El desarrollo se basa en tecnologías accesibles y ampliamente soportadas. Las funcionalidades son técnicamente implementables con integraciones existentes, lo que lo hace viable técnicamente.
 
-La automatización reduce significativamente la carga de trabajo de las personas que hacen presupuestos, lo que implica ahorro de tiempo, reducción de errores y mejora en la eficiencia operativa, lo que lo hace efectivo económicamente.
+- La automatización reduce significativamente la carga de trabajo de las personas que hacen presupuestos, lo que implica ahorro de tiempo, reducción de errores y mejora en la eficiencia operativa, lo que lo hace efectivo económicamente.
 
-El sistema responde directamente a las necesidades, como, automatizar cálculos, consolidar información y facilitar el seguimiento. La interfaz es intuitiva para contadores y otros usuarios acostumbrados a Excel, lo que la hace viable operativamente.
+- El sistema responde directamente a las necesidades, como, automatizar cálculos, consolidar información y facilitar el seguimiento. La interfaz es intuitiva para contadores y otros usuarios acostumbrados a Excel, lo que la hace viable operativamente.
 
 
 # 2. Sección 2 - Resultados Pruebas de Usabilidad
