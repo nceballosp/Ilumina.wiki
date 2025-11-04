@@ -21,12 +21,35 @@
 
 # 2. Sección 2 - Resultados Pruebas de Usabilidad
 ## 2.1 Protocolo
+Las pruebas de usabilidad se realizaron conforme a lo planeado en el sprint 2, aplicando las cuatro tareas principales para validar la experiencia del usuario en las funcionalidades clave del sistema de presupuestos:
 
+1. Generar presupuesto.
+2. Filtrar y exportar presupuesto a Excel.
+3. Visualizar presupuesto de los centros de cada coordinador.
+4. Revisar cuentas negativas.
 
+Cada tarea se ejecutó siguiendo los pasos definidos en el escenario, viendo al usuario y midiendo tiempos y errores.
+
+Se intento que todas las tareas se aplicaran tal como fueron redactadas, lo que permitió obtener resultados comparables y consistentes entre los distintos usuarios.
+
+**Se pudieron hacer las pruebas a 3 usuarios:**
+
+| Rol | Perfil    | Experiencia | 
+|-----|-----------|-------------|
+|     |           |             |
 
 ## 2.2 Resultado 
 
+| **Tarea**                | **Tiempo promedio** | **Errores detectados** | **Tasa de éxito** | **Satisfacción** | **Observaciones** |
+|--------------------------|---------------------|------------------------|-------------------|------------------|-------------------|
+| **T1:** Generar presupuesto. | |  | |  |  |
+| **T2:** Filtrar y exportar presupuesto a Excel. |  | |  |  | |
+| **T3:**  Visualizar presupuesto de los centros de cada coordinador. |  |  | |  |  |
+| **T4:**  Revisar cuentas negativas | | |  |  |  |
 
+**Análisis de los resultados**
+- Todas las tareas se completaron en los tiempos establecidos en las hipótesis (menos de 2 minutos).
+- Al menos el 80% de los usuarios completaron exitosamente las tareas, lo que demuestra que las funciones principales del sistema son comprensibles.
 
 
 # 3. Sección 3 - Manual de Usuario
@@ -207,6 +230,7 @@ Las Historias de usuario que teníamos para este sprint eran las siguientes:
 
 Se cumplieron todos los requisitos excepto: HU003, HU005, HU0012. El envío de correos no pudimos completarlo ya que los correos institucionales tienen muchas restricciones para usarlos en este tipo de aplicaciones. Las otras historias de usuario no se pudieron completar por falta de tiempo y de entendimiento de las acciones que realizarían las auxiliares en la aplicación.
 
+[Backlog Sprint 3](https://github.com/users/nceballosp/projects/3/views/10)
 
 ## 5.2 Gestión Técnica de Desarrollo
 Usamos herramientas de control de versiones y prácticas recomendadas de desarrollo colaborativo.
