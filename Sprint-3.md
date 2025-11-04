@@ -35,17 +35,18 @@ Se intento que todas las tareas se aplicaran tal como fueron redactadas, lo que 
 **Se pudieron hacer las pruebas a 3 usuarios:**
 
 | Rol | Perfil    | Experiencia | 
-|-----|-----------|-------------|
-|     |           |             |
+|-----------|-----------|-------------|
+| Contador  |   Líder de proceso     |    Experiencia en Excel    |
+| Coordinador |   Reesponsable centro |    Baja experiencia tecnica    |
 
 ## 2.2 Resultado 
 
 | **Tarea**                | **Tiempo promedio** | **Errores detectados** | **Tasa de éxito** | **Satisfacción** | **Observaciones** |
 |--------------------------|---------------------|------------------------|-------------------|------------------|-------------------|
-| **T1:** Generar presupuesto. | |  | |  |  |
-| **T2:** Filtrar y exportar presupuesto a Excel. |  | |  |  | |
-| **T3:**  Visualizar presupuesto de los centros de cada coordinador. |  |  | |  |  |
-| **T4:**  Revisar cuentas negativas | | |  |  |  |
+| **T1:** Generar presupuesto. | 40s | -  | 100% | 90% | Se observa que seria mejor cambiar algunos textos de la pagina, como el de Ingrese IPC y el de Limpiar filtro para que sean mas claros |
+| **T2:** Filtrar y exportar presupuesto a Excel. | 60s | -  | 90% | 80% | A veces no fue claro como aplicar el filtro |
+| **T3:**  Visualizar presupuesto de los centros de cada coordinador. | 10s | - | 100% | 100% | Es claro como hacer esta tarea |
+| **T4:**  Revisar cuentas negativas | 10s | - | 100% | 100% | Esta tarea también es clara. |
 
 **Análisis de los resultados**
 - Todas las tareas se completaron en los tiempos establecidos en las hipótesis (menos de 2 minutos).
@@ -279,7 +280,7 @@ En ella se especifican:
 - Manejo del parámetro `ALLOWED_HOSTS` en Django para permitir acceso externo.
 - Uso del flag `--restart=always` para asegurar disponibilidad continua.
 
-> 💡 Toda la documentación asegura que cualquier miembro del equipo puede replicar el despliegue en una nueva instancia EC2 siguiendo los mismos pasos, sin ambigüedades ni dependencias ocultas.
+> Toda la documentación asegura que cualquier miembro del equipo puede replicar el despliegue en una nueva instancia EC2 siguiendo los mismos pasos, sin ambigüedades ni dependencias ocultas.
 
 
 # 5. Sección 5 - Desarrollo Producto Final
